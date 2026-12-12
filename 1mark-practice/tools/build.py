@@ -63,7 +63,11 @@ def build_app(bank):
     tpl = open(f"{R}/app/template.html", encoding="utf-8").read()
     js = json.dumps(bank, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     assert "/*BANK*/[]" in tpl
-    open(f"{R}/app/index.html", "w", encoding="utf-8").write(tpl.replace("/*BANK*/[]", js))
+    out = tpl.replace("/*BANK*/[]", js)
+    open(f"{R}/app/index.html", "w", encoding="utf-8").write(out)
+    pub = os.path.join(os.path.dirname(R), "1marktest")  # published copy, repo-root folder 1marktest/
+    os.makedirs(pub, exist_ok=True)
+    open(f"{pub}/index.html", "w", encoding="utf-8").write(out)
 
 def opt_lines(q):
     return AR if q["type"] == "ar" else q.get("opts", [])
