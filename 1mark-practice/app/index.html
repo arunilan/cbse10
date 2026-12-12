@@ -165,6 +165,7 @@ function submit(skip){
   T.res.push({id:q.id,sel:skip?null:T.sel,typed:skip?"":T.typed,ok,hint:T.hint,skip:skip||T.sel===null,secs});
   if(T.i<T.qs.length-1){T.i++;showQ()}else finish()}
 function askEnd(){modal(`<h2 style="margin-top:0">End test now?</h2><div class="mut">Questions you have not reached will stay unseen and unaffected.</div><div class="row" style="margin-top:14px"><button class="btn" onclick="modal()">Keep going</button><button class="btn pri" onclick="modal();finish()">End test</button></div>`)}
+function note(title,body,go){modal(`<h2 style="margin-top:0">${title}</h2><div style="font-size:18px;line-height:1.4">${body}</div><button class="btn pri" style="width:100%;margin-top:14px" onclick="modal();${go||'render()'}">OK</button>`)}
 function modal(h){const m=$("#modal");if(!h){m.classList.add("hide");return}m.innerHTML=`<div class="card">${h}</div>`;m.classList.remove("hide")}
 
 /* ---------- FINISH & SAVE ---------- */
@@ -245,17 +246,17 @@ function backup(){const bk=DB.lastBackup?new Date(DB.lastBackup).toLocaleString(
 const fname=()=>`cbse10-progress-${new Date().toISOString().slice(0,10)}.json`;
 function payload(){return JSON.stringify({app:"c10p1",v:1,exported:Date.now(),student:DB.student,testNo:DB.testNo,q:DB.q,tests:DB.tests})}
 function say(m){const e=$("#expmsg");if(e)e.textContent=m}
-function doDownload(){try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([payload()],{type:"application/json"}));a.download=fname();document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);mark();say("Download started. If nothing downloaded, use Copy as text instead.")}catch(e){say("Download is blocked here. Use Copy as text instead.")}}
-async function doCopy(){const s=payload();try{await navigator.clipboard.writeText(s);mark();say("Copied. Paste it into a note or message to keep it safe.");return}catch(e){}
-  try{const t=document.createElement("textarea");t.value=s;t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();t.setSelectionRange(0,s.length);const ok=document.execCommand("copy");t.remove();if(ok){mark();say("Copied. Paste it into a note or message to keep it safe.");return}}catch(e){}
+function doDownload(){try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([payload()],{type:"application/json"}));a.download=fname();document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);mark();say("Download started. If nothing downloaded, use Copy as text instead.");note("Progress file saved","Your browser should now be saving <b>"+fname()+"</b>. If nothing downloaded, use Copy as text instead.","")}catch(e){say("Download is blocked here. Use Copy as text instead.")}}
+async function doCopy(){const s=payload();try{await navigator.clipboard.writeText(s);mark();say("Copied.");note("✅ Copied","Progress text is on your clipboard. Paste it into a note or message to keep it safe.","");return}catch(e){}
+  try{const t=document.createElement("textarea");t.value=s;t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();t.setSelectionRange(0,s.length);const ok=document.execCommand("copy");t.remove();if(ok){mark();say("Copied.");note("✅ Copied","Progress text is on your clipboard. Paste it into a note or message to keep it safe.","");return}}catch(e){}
   say("Copy is blocked here. Open 'Show text to copy by hand', then select all and copy.")}
 async function doShare(){try{await navigator.share({title:fname(),text:payload()});mark()}catch(e){if(!e||e.name!="AbortError")say("Share is not available here. Use Download or Copy.")}}
 function mark(){DB.lastBackup=Date.now();DB.since=0;save()}
-function doImport(inp){const f=inp.files[0];if(!f)return;const rd=new FileReader();rd.onerror=()=>{$("#impmsg").textContent="Could not read that file."};rd.onload=()=>importText(rd.result);rd.readAsText(f)}
+function doImport(inp){const f=inp.files[0];if(!f)return;const rd=new FileReader();rd.onerror=()=>note("⚠️ Could not restore","That file could not be read.","");rd.onload=()=>importText(rd.result);rd.readAsText(f)}
 function importText(txt){try{const d=JSON.parse(String(txt).trim());if(d.app!="c10p1")throw 0;let n=0;
   for(const id in d.q){const a=d.q[id],b=DB.q[id];if(!b||(a.l||0)>(b.l||0)){DB.q[id]=a;n++}}
   const seen=new Set(DB.tests.map(t=>t.ts));(d.tests||[]).forEach(t=>{if(!seen.has(t.ts))DB.tests.push(t)});DB.tests.sort((x,y)=>x.ts-y.ts);
-  DB.testNo=Math.max(DB.testNo,d.testNo||0);if(!DB.student&&d.student)DB.student=d.student;DB.since=0;DB.lastBackup=Date.now();save();$("#impmsg").textContent=`Restored: ${n} question record(s) updated, ${DB.tests.length} test(s) in history.`}catch(e){$("#impmsg").textContent="That is not a valid progress file or text."}}
+  DB.testNo=Math.max(DB.testNo,d.testNo||0);if(!DB.student&&d.student)DB.student=d.student;DB.since=0;DB.lastBackup=Date.now();save();const m=`${n} question record(s) updated. ${DB.tests.length} test(s) in history. Test number is now ${DB.testNo}.`;const e=$("#impmsg");if(e)e.textContent="Restored. "+m;note("✅ Progress restored",m,"tab='assess';render()")}catch(e){const x=$("#impmsg");if(x)x.textContent="That is not a valid progress file or text.";note("⚠️ Could not restore","That is not a valid progress file or text. Nothing was changed.","")}}
 
 function render(){$("#app").innerHTML=home();scrollTo(0,0)}
 render();
