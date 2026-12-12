@@ -138,8 +138,8 @@ function begin(){
 function optsOf(q){return q.type=="ar"?AR:q.opts||[]}
 function showQ(){
   const q=T.qs[T.i];T.sel=null;T.hint=false;T.typed="";T.qt0=Date.now();
-  let h=`<div class="top"><button class="btn sm" onclick="askEnd()">End</button><div class="mut">Q ${T.i+1} / ${T.qs.length}</div><div class="row" style="gap:6px"><span class="timer" id="tq">00:00</span><span class="timer" id="tt">--:--</span></div></div>
-  <div class="bar"><i style="width:${(T.i)/T.qs.length*100}%"></i></div><div class="qwrap">`;
+  let h=`<div class="top"><button class="btn sm" onclick="askEnd()">End</button><div class="mut">Q ${T.i+1} / ${T.qs.length}</div><span class="timer" id="tt">--:--</span></div>
+  <div class="bar"><i style="width:${(T.i)/T.qs.length*100}%"></i></div><div class="row" style="justify-content:flex-end;gap:8px;align-items:center"><span class="mut" style="font-size:13px">This question</span><span class="timer" id="tq">00:00</span></div><div class="qwrap">`;
   h+=`<div class="qmeta">${SUB[q.sub]} · ${esc(CH[q.sub][q.ch])}${q.type=="ar"?" · Assertion–Reason":""}</div>`;
   if(q.type=="ar")h+=`<div class="ar"><b>Assertion (A):</b> ${esc(q.a)}</div><div class="ar"><b>Reason (R):</b> ${esc(q.r)}</div>`;
   else h+=`<div class="qtext">${esc(q.q)}</div>`;
