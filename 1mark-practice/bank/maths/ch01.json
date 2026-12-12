@@ -1,0 +1,104 @@
+[
+ {
+  "sub": "M",
+  "ch": 1,
+  "type": "mcq",
+  "q": "If HCF(98, 28) = m and LCM(98, 28) = n, then the value of n − 7m is",
+  "ans": 2,
+  "diff": "m",
+  "hint": "Find the HCF and LCM by prime factorisation.",
+  "exp": "HCF = 14, LCM = 196. n − 7m = 196 − 98 = 98.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/1/3 · Q9",
+  "opts": [
+   "0",
+   "28",
+   "98",
+   "196"
+  ],
+  "conf": "sec",
+  "calc": true,
+  "id": "M01-001",
+  "est": 90
+ },
+ {
+  "sub": "M",
+  "ch": 1,
+  "type": "mcq",
+  "q": "If (−1)ⁿ + (−1)⁸ = 0, then n is",
+  "ans": 2,
+  "diff": "e",
+  "hint": "(−1)⁸ has a fixed value. What must (−1)ⁿ be?",
+  "exp": "(−1)⁸ = 1, so (−1)ⁿ = −1, which happens only for odd n.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/1/3 · Q15",
+  "opts": [
+   "any positive integer",
+   "any negative integer",
+   "any odd number",
+   "any even number"
+  ],
+  "conf": "sec",
+  "id": "M01-002",
+  "est": 50
+ },
+ {
+  "sub": "M",
+  "ch": 1,
+  "type": "mcq",
+  "q": "√0.4 is a/an",
+  "ans": 3,
+  "diff": "m",
+  "hint": "Write 0.4 as a fraction and look at what is under the root.",
+  "exp": "√0.4 = √(2/5) = √10/5, which is irrational.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/6/1 · Q1",
+  "opts": [
+   "natural number",
+   "integer",
+   "rational number",
+   "irrational number"
+  ],
+  "conf": "sec",
+  "id": "M01-003",
+  "est": 60
+ },
+ {
+  "sub": "M",
+  "ch": 1,
+  "type": "mcq",
+  "q": "Which of the following cannot be the unit digit of 8ⁿ, where n is a natural number?",
+  "ans": 2,
+  "diff": "m",
+  "hint": "List the unit digits of 8¹, 8², 8³, 8⁴ and see the pattern.",
+  "exp": "Unit digits cycle 8, 4, 2, 6. Zero never appears.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/6/1 · Q2",
+  "opts": [
+   "4",
+   "2",
+   "0",
+   "6"
+  ],
+  "conf": "sec",
+  "id": "M01-004",
+  "est": 60
+ },
+ {
+  "sub": "M",
+  "ch": 1,
+  "type": "ar",
+  "q": null,
+  "ans": 3,
+  "diff": "m",
+  "hint": "Work out the LCM of two distinct primes with small examples, e.g. 3 and 5.",
+  "exp": "LCM of two distinct primes is pq, not p + q, so A is false. R is the standard true result.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/6/1 · Q19",
+  "conf": "sec",
+  "a": "For two distinct primes p and q, HCF(p, q) = 1 and LCM(p, q) = p + q.",
+  "r": "For any two natural numbers, HCF × LCM = product of the numbers.",
+  "id": "M01-005",
+  "est": 120
+ }
+]

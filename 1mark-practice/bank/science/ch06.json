@@ -1,0 +1,43 @@
+[
+ {
+  "sub": "S",
+  "ch": 6,
+  "type": "mcq",
+  "q": "A doctor may advise an insulin injection because",
+  "ans": 3,
+  "diff": "e",
+  "hint": "Which organ makes insulin?",
+  "exp": "Insulin comes from the pancreas and controls blood sugar.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science Compartment · Q9",
+  "opts": [
+   "the heart rate is slow",
+   "haemoglobin is low",
+   "the person is very thin",
+   "the pancreas does not produce enough insulin"
+  ],
+  "conf": "low",
+  "id": "S06-001",
+  "est": 50
+ },
+ {
+  "sub": "S",
+  "ch": 6,
+  "type": "mcq",
+  "q": "The part of the brain that maintains posture and balance is the",
+  "ans": 1,
+  "diff": "e",
+  "hint": "Its name means 'little brain'.",
+  "exp": "The cerebellum controls posture and balance.",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "cerebrum",
+   "cerebellum",
+   "medulla",
+   "pituitary"
+  ],
+  "id": "S06-002",
+  "est": 50
+ }
+]

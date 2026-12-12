@@ -1,0 +1,65 @@
+[
+ {
+  "sub": "S",
+  "ch": 11,
+  "type": "mcq",
+  "q": "Several appliances are connected to a single socket with a fixed current rating. As a result,",
+  "ans": 2,
+  "diff": "m",
+  "hint": "Appliances in a socket are in parallel.",
+  "exp": "Parallel branches add currents, so the total can exceed the rating (overloading).",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science Compartment · Q14",
+  "opts": [
+   "the total resistance increases",
+   "the current from the source decreases",
+   "the current exceeds the permitted value",
+   "each appliance draws more current than needed"
+  ],
+  "conf": "low",
+  "id": "S11-001",
+  "est": 60
+ },
+ {
+  "sub": "S",
+  "ch": 11,
+  "type": "mcq",
+  "q": "In the circuit shown, three resistors of 2 Ω, 3 Ω and 5 Ω are connected in series to a 10 V battery. The current in the circuit is",
+  "ans": 1,
+  "diff": "m",
+  "hint": "Add the resistances in series first.",
+  "exp": "R = 2 + 3 + 5 = 10 Ω. I = V/R = 10/10 = 1 A.",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "0.5 A",
+   "1 A",
+   "2 A",
+   "5 A"
+  ],
+  "calc": true,
+  "fig": "<svg viewBox=\"0 0 280 130\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><path d=\"M95,20 H30 V62 M30,75 V110 H250 V20 H201 M121,20 H135 M161,20 H175\"/><rect x=\"95\" y=\"12\" width=\"26\" height=\"16\"/><rect x=\"135\" y=\"12\" width=\"26\" height=\"16\"/><rect x=\"175\" y=\"12\" width=\"26\" height=\"16\"/><line x1=\"16\" y1=\"62\" x2=\"44\" y2=\"62\"/><line x1=\"23\" y1=\"75\" x2=\"37\" y2=\"75\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\"><text x=\"98\" y=\"46\">2Ω</text><text x=\"138\" y=\"46\">3Ω</text><text x=\"178\" y=\"46\">5Ω</text><text x=\"52\" y=\"73\">10 V</text></g></svg>",
+  "id": "S11-002",
+  "est": 110
+ },
+ {
+  "sub": "S",
+  "ch": 11,
+  "type": "mcq",
+  "q": "The length of a wire is doubled and its area of cross-section is halved. Its resistance becomes",
+  "ans": 2,
+  "diff": "h",
+  "hint": "R depends directly on length and inversely on area.",
+  "exp": "R = ρl/A: ×2 for length and ×2 for area gives ×4.",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "the same",
+   "2 times",
+   "4 times",
+   "1/4 times"
+  ],
+  "id": "S11-003",
+  "est": 80
+ }
+]

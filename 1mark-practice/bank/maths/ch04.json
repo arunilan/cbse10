@@ -1,0 +1,23 @@
+[
+ {
+  "sub": "M",
+  "ch": 4,
+  "type": "mcq",
+  "q": "Which of the following quadratic equations has real and equal roots?",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Expand and check the discriminant of each.",
+  "exp": "(x+1)² = 2x+1 gives x² = 0, a repeated root. Others: D = 1, 16, −3.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/6/1 · Q3",
+  "opts": [
+   "(x + 1)² = 2x + 1",
+   "x² + x = 0",
+   "x² − 4 = 0",
+   "x² + x + 1 = 0"
+  ],
+  "conf": "sec",
+  "id": "M04-001",
+  "est": 60
+ }
+]

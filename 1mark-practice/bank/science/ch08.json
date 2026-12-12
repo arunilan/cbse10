@@ -1,0 +1,22 @@
+[
+ {
+  "sub": "S",
+  "ch": 8,
+  "type": "mcq",
+  "q": "A tall pea plant (TT) is crossed with a short plant (tt). The F₂ generation shows a phenotypic ratio of",
+  "ans": 1,
+  "diff": "m",
+  "hint": "Cross the F₁ plants (Tt × Tt) and look at appearance.",
+  "exp": "F₂ genotypes 1TT : 2Tt : 1tt give 3 tall : 1 short.",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "1 : 1",
+   "3 : 1",
+   "1 : 2 : 1",
+   "9 : 3 : 3 : 1"
+  ],
+  "id": "S08-001",
+  "est": 60
+ }
+]

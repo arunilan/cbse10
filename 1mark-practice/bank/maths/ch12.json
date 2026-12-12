@@ -1,0 +1,23 @@
+[
+ {
+  "sub": "M",
+  "ch": 12,
+  "type": "mcq",
+  "q": "The largest possible cone is hollowed out of a solid cylinder of the same base and height. The ratio of the volume of the remaining wood to the volume of the cone is",
+  "ans": 2,
+  "diff": "m",
+  "hint": "Compare cone volume with cylinder volume.",
+  "exp": "Cone = ⅓ of the cylinder, so remaining = ⅔. Remaining : cone = 2 : 1.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/6/1 · Q14",
+  "opts": [
+   "1 : 1",
+   "1 : 3",
+   "2 : 1",
+   "3 : 1"
+  ],
+  "conf": "sec",
+  "id": "M12-001",
+  "est": 60
+ }
+]

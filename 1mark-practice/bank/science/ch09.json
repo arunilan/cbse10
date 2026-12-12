@@ -1,0 +1,44 @@
+[
+ {
+  "sub": "S",
+  "ch": 9,
+  "type": "mcq",
+  "q": "The speed of light in air is 3 × 10⁸ m/s. In a medium of refractive index 1.5, its speed is",
+  "ans": 1,
+  "diff": "m",
+  "hint": "Refractive index = c ÷ v.",
+  "exp": "v = c/n = 3×10⁸ / 1.5 = 2×10⁸ m/s.",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "1.5 × 10⁸ m/s",
+   "2 × 10⁸ m/s",
+   "3 × 10⁸ m/s",
+   "4.5 × 10⁸ m/s"
+  ],
+  "calc": true,
+  "id": "S09-001",
+  "est": 90
+ },
+ {
+  "sub": "S",
+  "ch": 9,
+  "type": "mcq",
+  "q": "The power of a lens of focal length −50 cm is",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Convert the focal length to metres first.",
+  "exp": "P = 1/f(m) = 1/(−0.5) = −2 D.",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "−2 D",
+   "+2 D",
+   "−0.5 D",
+   "+0.5 D"
+  ],
+  "calc": true,
+  "id": "S09-002",
+  "est": 90
+ }
+]

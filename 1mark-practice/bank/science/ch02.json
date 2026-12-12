@@ -1,0 +1,85 @@
+[
+ {
+  "sub": "S",
+  "ch": 2,
+  "type": "mcq",
+  "q": "A few drops of turmeric solution turn a colourless liquid red. The liquid is",
+  "ans": 2,
+  "diff": "m",
+  "hint": "Turmeric is a natural indicator that changes colour in one type of solution.",
+  "exp": "Turmeric turns red with bases; ammonium hydroxide is a base.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science Compartment · Q2",
+  "opts": [
+   "hydrochloric acid",
+   "distilled water",
+   "ammonium hydroxide",
+   "lemon juice"
+  ],
+  "conf": "low",
+  "id": "S02-001",
+  "est": 60
+ },
+ {
+  "sub": "S",
+  "ch": 2,
+  "type": "mcq",
+  "q": "Which acid is present in nettle leaves?",
+  "ans": 1,
+  "diff": "e",
+  "hint": "Think of the acid in ant stings too.",
+  "exp": "Nettle sting contains methanoic (formic) acid.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science Compartment · Q3",
+  "opts": [
+   "Acetic acid",
+   "Methanoic acid",
+   "Tartaric acid",
+   "Citric acid"
+  ],
+  "conf": "low",
+  "id": "S02-002",
+  "est": 50
+ },
+ {
+  "sub": "S",
+  "ch": 2,
+  "type": "mcq",
+  "q": "In the reaction NaCl + NH₃ + H₂O + CO₂ → A + NH₄Cl, the compound A is",
+  "ans": 2,
+  "diff": "m",
+  "hint": "This is the first step in making washing soda.",
+  "exp": "The Solvay process first gives sodium hydrogen carbonate, NaHCO₃.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science Compartment · Q6",
+  "opts": [
+   "sodium carbonate",
+   "ammonium carbonate",
+   "sodium hydrogen carbonate",
+   "ammonium hydrogen carbonate"
+  ],
+  "conf": "low",
+  "id": "S02-003",
+  "est": 60
+ },
+ {
+  "sub": "S",
+  "ch": 2,
+  "type": "mcq",
+  "q": "A solution turns blue litmus red. Its pH is most likely",
+  "ans": 0,
+  "diff": "e",
+  "hint": "Blue litmus turns red in one kind of solution.",
+  "exp": "An acid turns blue litmus red and has pH below 7.",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "3",
+   "7",
+   "10",
+   "13"
+  ],
+  "id": "S02-004",
+  "est": 50
+ }
+]

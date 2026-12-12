@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CBSE10 1-Mark">
+<meta name="theme-color" content="#1d4ed8">
+<title>CBSE 10 · 1-Mark Practice</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#14213d;--mut:#5b6478;--line:#d9deea;--pri:#1d4ed8;--pri2:#e8efff;--ok:#0f9d58;--okbg:#e3f6ec;--bad:#d93025;--badbg:#fde8e6;--warn:#b26a00;--warnbg:#fff1d6}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1424;--card:#172038;--ink:#eef2ff;--mut:#9aa6c4;--line:#2b3656;--pri:#6c8dff;--pri2:#1f2d55;--ok:#46d28b;--okbg:#12362a;--bad:#ff7b70;--badbg:#401c1a;--warn:#ffc15a;--warnbg:#3d2f10}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:18px;touch-action:manipulation}
+.btn,.chip,.opt,.timer,.tabs,.bar,.top{-webkit-user-select:none;user-select:none}
+textarea{width:100%;min-height:110px;font:14px/1.3 monospace;padding:10px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);-webkit-user-select:text;user-select:text}
+.fbtn{display:block;text-align:center;position:relative;overflow:hidden}.fbtn input{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;font-size:100px;cursor:pointer}
+#app{min-height:100%;max-width:880px;margin:0 auto;padding:max(14px,env(safe-area-inset-top)) 14px max(20px,env(safe-area-inset-bottom))}
+h1{font-size:26px;margin:6px 0 2px}h2{font-size:21px;margin:18px 0 8px}
+.mut{color:var(--mut);font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{appearance:none;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:19px;font-weight:600;border-radius:14px;padding:14px 18px;min-height:56px;cursor:pointer}
+.btn:active{transform:scale(.98)}.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}.btn.sm{min-height:44px;padding:8px 14px;font-size:16px}
+.btn[disabled]{opacity:.4}
+.chip{border:2px solid var(--line);border-radius:999px;padding:10px 16px;min-height:46px;font-size:16px;background:var(--card);color:var(--ink);font-weight:600}
+.chip.on{background:var(--pri2);border-color:var(--pri);color:var(--pri)}
+.chip small{font-weight:400;color:var(--mut)}
+.seg{display:flex;gap:8px;margin:8px 0}.seg .btn{flex:1}
+.seg .btn.on{background:var(--pri2);border-color:var(--pri);color:var(--pri)}
+.tabs{display:flex;gap:8px;margin:10px 0}.tabs .btn{flex:1;min-height:48px;font-size:16px}
+.tabs .btn.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+.stepper{display:flex;align-items:center;gap:12px}.stepper b{font-size:28px;min-width:70px;text-align:center}
+.banner{background:var(--warnbg);color:var(--warn);border-radius:12px;padding:12px 14px;margin:10px 0;font-size:16px}
+input[type=text]{font-size:19px;padding:12px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);width:100%;-webkit-user-select:text;user-select:text}
+table{width:100%;border-collapse:collapse;font-size:16px}th,td{padding:9px 6px;text-align:left;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600;font-size:14px}
+.tag{display:inline-block;border-radius:8px;padding:3px 9px;font-size:14px;font-weight:700}
+.t-strong{background:var(--okbg);color:var(--ok)}.t-dev{background:var(--warnbg);color:var(--warn)}.t-weak{background:var(--badbg);color:var(--bad)}.t-na{background:var(--pri2);color:var(--mut)}
+/* test screen */
+#test{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;padding:max(10px,env(safe-area-inset-top)) 14px max(12px,env(safe-area-inset-bottom));max-width:880px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:17px}
+.timer.over{background:var(--badbg);color:var(--bad)}.timer.amber{background:var(--warnbg);color:var(--warn)}
+.bar{height:6px;background:var(--line);border-radius:4px;margin:8px 0}.bar i{display:block;height:100%;background:var(--pri);border-radius:4px}
+.qwrap{flex:1;overflow:auto;padding:4px 2px}
+.qtext{font-size:23px;line-height:1.4;margin:10px 0}
+.qmeta{font-size:14px;color:var(--mut);margin-top:6px}
+.fig{max-width:340px;margin:8px auto;color:var(--ink)}.fig svg{width:100%;height:auto}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:10px 0;min-height:64px;font-size:21px;padding:12px 14px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
+.opt b{min-width:34px;height:34px;border-radius:50%;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:16px}
+.opt.sel{border-color:var(--pri);background:var(--pri2)}.opt.sel b{background:var(--pri);color:#fff;border-color:var(--pri)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.ar{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0;font-size:20px;line-height:1.4}
+.hint{background:var(--warnbg);color:var(--warn);border-radius:12px;padding:12px 14px;margin:10px 0;font-size:18px}
+.foot{display:flex;gap:10px;padding-top:8px}.foot .btn{flex:1}
+.pad{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}.pad .btn{min-height:58px;font-size:22px;padding:6px}
+.ans{font-size:30px;font-weight:700;text-align:center;border:2px solid var(--line);background:var(--card);border-radius:14px;padding:12px;min-height:62px}
+.big{font-size:44px;font-weight:800}.hide{display:none!important}
+.modal{position:fixed;inset:0;background:#0008;display:flex;align-items:center;justify-content:center;padding:20px;z-index:9}.modal .card{max-width:420px;width:100%}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="test" class="hide"></div>
+<div id="modal" class="modal hide"></div>
+<script>
+window.BANK=/*BANK*/[];
+const CH={M:["","Real Numbers","Polynomials","Pair of Linear Equations","Quadratic Equations","Arithmetic Progressions","Coordinate Geometry","Triangles","Circles","Introduction to Trigonometry","Applications of Trigonometry","Areas Related to Circles","Surface Areas and Volumes","Statistics","Probability"],
+S:["","Chemical Reactions","Acids, Bases, Salts","Metals and Non-metals","Carbon Compounds","Life Processes","Control and Coordination","How Organisms Reproduce","Heredity","Light","Human Eye","Electricity","Magnetic Effects","Our Environment"]};
+const SUB={M:"Maths",S:"Science"};
+const AR=["Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true"];
+const GAPS=[2,4,8],KEY="c10p1_v1";
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+let DB=load();
+function load(){try{const d=JSON.parse(localStorage.getItem(KEY));if(d&&d.q)return d}catch(e){}return{v:1,student:"",testNo:0,q:{},tests:[],lastBackup:0,since:0}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(e){}}
+const byId={};BANK.forEach(q=>byId[q.id]=q);
+const fmt=s=>{const a=Math.abs(Math.round(s));return(s<0?"−":"")+String(Math.floor(a/60)).padStart(2,"0")+":"+String(a%60).padStart(2,"0")};
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const nextTest=()=>DB.testNo+1;
+function status(q){const r=DB.q[q.id];if(!r)return"new";if(r.r)return"retired";return r.el<=nextTest()?"due":"waiting"}
+function counts(sub,chs){const c={new:0,due:0,waiting:0,retired:0};BANK.filter(q=>q.sub===sub&&(!chs||chs.has(q.ch))).forEach(q=>c[status(q)]++);return c}
+let cfg={sub:"M",chs:new Set(),n:10,hint:true,draft:null,limit:0};
+let tab="home";
+
+/* ---------- HOME ---------- */
+function home(){
+  const sub=cfg.sub,present=[...new Set(BANK.filter(q=>q.sub===sub).map(q=>q.ch))].sort((a,b)=>a-b);
+  const c=counts(sub,cfg.chs.size?cfg.chs:null),avail=c.new+c.due;
+  if(cfg.n>avail)cfg.n=Math.max(1,Math.min(cfg.n,avail||1));
+  const bk=DB.lastBackup?new Date(DB.lastBackup).toLocaleDateString():"never";
+  let h=`<h1>1-Mark Practice</h1><div class="mut">CBSE Class 10 · ${BANK.length} questions in bank</div>
+  <div class="tabs"><button class="btn ${tab=="home"?"on":""}" onclick="tab='home';render()">Start test</button><button class="btn ${tab=="assess"?"on":""}" onclick="tab='assess';render()">Assessment</button><button class="btn ${tab=="backup"?"on":""}" onclick="tab='backup';render()">Backup</button></div>`;
+  if(DB.since>=1&&tab!="backup")h+=`<div class="banner">${DB.since} test(s) since your last backup (${bk}). <a href="#" onclick="tab='backup';render();return false">Save progress file</a></div>`;
+  if(tab=="assess")return h+assess();
+  if(tab=="backup")return h+backup();
+  if(cfg.draft)return h+confirmScreen();
+  h+=`<div class="card"><div class="mut">Subject</div><div class="seg"><button class="btn ${sub=="M"?"on":""}" onclick="setSub('M')">Maths</button><button class="btn ${sub=="S"?"on":""}" onclick="setSub('S')">Science</button></div>
+  <div class="mut" style="margin-top:12px">Chapters (none selected = mixed, all chapters)</div><div class="row" style="margin-top:8px">`;
+  present.forEach(ch=>{const cc=counts(sub,new Set([ch]));h+=`<button class="chip ${cfg.chs.has(ch)?"on":""}" onclick="togCh(${ch})">${ch}. ${CH[sub][ch]} <small>${cc.new+cc.due} left</small></button>`});
+  h+=`</div></div><div class="card"><div class="mut">Number of questions <span class="mut">(available now: ${avail})</span></div>
+  <div class="stepper" style="margin-top:6px"><button class="btn sm" onclick="setN(-5)">−5</button><button class="btn sm" onclick="setN(-1)">−</button><b>${cfg.n}</b><button class="btn sm" onclick="setN(1)">+</button><button class="btn sm" onclick="setN(5)">+5</button></div>
+  <div class="mut" style="margin-top:14px">Hint</div><div class="seg"><button class="btn ${cfg.hint?"on":""}" onclick="cfg.hint=true;render()">Show hint button</button><button class="btn ${!cfg.hint?"on":""}" onclick="cfg.hint=false;render()">No hints</button></div>
+  <div class="mut" style="margin-top:10px">Student code</div><input type="text" id="stu" value="${esc(DB.student)}" placeholder="e.g. first name" onchange="DB.student=this.value.trim();save()"></div>
+  <div class="mut">Waiting out a gap: ${c.waiting} · Retired: ${c.retired}</div>
+  <button class="btn pri" style="width:100%;margin-top:12px" ${avail?"":"disabled"} onclick="prepare()">Next: set time</button>`;
+  if(!avail)h+=`<div class="banner">No questions are available in this selection right now. Pick other chapters, or come back after more tests.</div>`;
+  return h;
+}
+function setSub(s){cfg.sub=s;cfg.chs=new Set();render()}
+function togCh(c){cfg.chs.has(c)?cfg.chs.delete(c):cfg.chs.add(c);render()}
+function setN(d){const c=counts(cfg.sub,cfg.chs.size?cfg.chs:null);cfg.n=Math.max(1,Math.min(c.new+c.due||1,cfg.n+d));render()}
+function pick(){
+  const pool=BANK.filter(q=>q.sub===cfg.sub&&(!cfg.chs.size||cfg.chs.has(q.ch)));
+  const due=shuffle(pool.filter(q=>status(q)=="due")),nw=shuffle(pool.filter(q=>status(q)=="new"));
+  return due.concat(nw).slice(0,cfg.n);
+}
+function prepare(){const d=shuffle(pick());if(!d.length)return;cfg.draft=d;cfg.base=Math.ceil(d.reduce((s,q)=>s+(q.est||60),0)/60);cfg.limit=cfg.base;render()}
+function confirmScreen(){
+  const d=cfg.draft,short=d.length<cfg.n?`<div class="banner">Only ${d.length} eligible questions were available.</div>`:"";
+  return `<div class="card"><h2 style="margin-top:0">Ready: ${d.length} questions</h2>${short}
+  <div class="mut">Default time is calculated from question type and difficulty: <b>${cfg.base} min</b>. Change it if you like.</div>
+  <div class="stepper" style="margin:12px 0"><button class="btn sm" onclick="setT(-5)">−5</button><button class="btn sm" onclick="setT(-1)">−</button><b>${cfg.limit}</b><span class="mut">min</span><button class="btn sm" onclick="setT(1)">+</button><button class="btn sm" onclick="setT(5)">+5</button></div>
+  <div class="row"><button class="chip" onclick="presetT(0.9)">Exam pace ×0.9</button><button class="chip" onclick="presetT(1)">Default</button><button class="chip" onclick="presetT(1.25)">Relaxed ×1.25</button></div>
+  <div class="mut" style="margin-top:12px">Hints: ${cfg.hint?"on":"off"} · No cut-off: you may finish after time is up and it will be noted in your result.</div></div>
+  <div class="row"><button class="btn" onclick="cfg.draft=null;render()">Back</button><button class="btn pri" style="flex:1" onclick="begin()">Begin test</button></div>`}
+function setT(d){cfg.limit=Math.max(1,cfg.limit+d);render()}
+function presetT(f){cfg.limit=Math.max(1,Math.ceil(cfg.base*f));render()}
+
+/* ---------- TEST ---------- */
+let T=null,tick=null;
+function begin(){
+  T={qs:cfg.draft,i:0,res:[],limit:cfg.limit*60,t0:Date.now(),qt0:Date.now(),sel:null,hint:false,typed:"",hintOn:cfg.hint,no:nextTest(),sub:cfg.sub};
+  cfg.draft=null;$("#app").classList.add("hide");$("#test").classList.remove("hide");
+  clearInterval(tick);tick=setInterval(updTimers,250);showQ()}
+function optsOf(q){return q.type=="ar"?AR:q.opts||[]}
+function showQ(){
+  const q=T.qs[T.i];T.sel=null;T.hint=false;T.typed="";T.qt0=Date.now();
+  let h=`<div class="top"><button class="btn sm" onclick="askEnd()">End</button><div class="mut">Q ${T.i+1} / ${T.qs.length}</div><div class="row" style="gap:6px"><span class="timer" id="tq">00:00</span><span class="timer" id="tt">--:--</span></div></div>
+  <div class="bar"><i style="width:${(T.i)/T.qs.length*100}%"></i></div><div class="qwrap">`;
+  h+=`<div class="qmeta">${SUB[q.sub]} · ${esc(CH[q.sub][q.ch])}${q.type=="ar"?" · Assertion–Reason":""}</div>`;
+  if(q.type=="ar")h+=`<div class="ar"><b>Assertion (A):</b> ${esc(q.a)}</div><div class="ar"><b>Reason (R):</b> ${esc(q.r)}</div>`;
+  else h+=`<div class="qtext">${esc(q.q)}</div>`;
+  if(q.fig)h+=`<div class="fig">${q.fig}</div>`;
+  if(q.type=="num"||q.type=="word"){
+    h+=q.type=="num"?`<div class="ans" id="ans">&nbsp;</div><div class="pad">${["7","8","9","⌫","4","5","6","−","1","2","3",".","0","C"].map(k=>`<button class="btn" onclick="key('${k}')">${k}</button>`).join("")}</div>${q.unit?`<div class="mut" style="margin-top:6px">Unit: ${esc(q.unit)}</div>`:""}`
+      :`<input type="text" id="wi" placeholder="Type your answer" oninput="T.typed=this.value;T.sel=this.value?1:null;upNext()" autocomplete="off" autocapitalize="none">`;
+  }else optsOf(q).forEach((o,i)=>h+=`<button class="opt" id="o${i}" onclick="choose(${i})"><b>${"ABCD"[i]}</b><span>${esc(o)}</span></button>`);
+  h+=`<div id="hintbox"></div></div><div class="foot">${T.hintOn&&q.hint?`<button class="btn" id="hb" onclick="showHint()">Hint</button>`:""}<button class="btn" onclick="submit(true)">Skip</button><button class="btn pri" id="nx" disabled onclick="submit(false)">${T.i==T.qs.length-1?"Finish":"Next"}</button></div>`;
+  $("#test").innerHTML=h;updTimers()}
+function upNext(){const b=$("#nx");if(b)b.disabled=T.sel===null}
+function choose(i){T.sel=i;document.querySelectorAll(".opt").forEach((e,j)=>e.classList.toggle("sel",j===i));upNext()}
+function key(k){if(k=="⌫")T.typed=T.typed.slice(0,-1);else if(k=="C")T.typed="";else if(k=="−"){T.typed=T.typed.startsWith("-")?T.typed.slice(1):"-"+T.typed}else if(k=="."){if(!T.typed.includes("."))T.typed+="."}else T.typed+=k;T.sel=T.typed&&T.typed!="-"&&T.typed!="."?1:null;$("#ans").textContent=T.typed.replace("-","−")||" ";upNext()}
+function showHint(){T.hint=true;const q=T.qs[T.i];$("#hintbox").innerHTML=`<div class="hint"><b>Hint:</b> ${esc(q.hint)}</div>`;const b=$("#hb");if(b)b.disabled=true}
+function updTimers(){if(!T)return;const e=(Date.now()-T.t0)/1000,rem=T.limit-e,qe=(Date.now()-T.qt0)/1000,q=T.qs[T.i];
+  const tt=$("#tt"),tq=$("#tq");if(!tt)return;tt.textContent=fmt(rem);tt.classList.toggle("over",rem<0);tq.textContent=fmt(qe);tq.classList.toggle("amber",qe>(q.est||60))}
+function judge(q,sel,typed){
+  if(q.type=="num"){const v=parseFloat(typed);if(isNaN(v))return false;const tol=q.tol!=null?q.tol:Math.abs(q.ans)*0.01;return Math.abs(v-q.ans)<=tol+1e-9}
+  if(q.type=="word"){const n=s=>String(s).toLowerCase().replace(/[^a-z0-9.]/g,"");return(q.acc||[]).map(n).includes(n(typed))}
+  return sel===q.ans}
+function submit(skip){
+  const q=T.qs[T.i],secs=Math.round((Date.now()-T.qt0)/1000);
+  const ok=!skip&&T.sel!==null&&judge(q,T.sel,T.typed);
+  T.res.push({id:q.id,sel:skip?null:T.sel,typed:skip?"":T.typed,ok,hint:T.hint,skip:skip||T.sel===null,secs});
+  if(T.i<T.qs.length-1){T.i++;showQ()}else finish()}
+function askEnd(){modal(`<h2 style="margin-top:0">End test now?</h2><div class="mut">Questions you have not reached will stay unseen and unaffected.</div><div class="row" style="margin-top:14px"><button class="btn" onclick="modal()">Keep going</button><button class="btn pri" onclick="modal();finish()">End test</button></div>`)}
+function modal(h){const m=$("#modal");if(!h){m.classList.add("hide");return}m.innerHTML=`<div class="card">${h}</div>`;m.classList.remove("hide")}
+
+/* ---------- FINISH & SAVE ---------- */
+let LAST=null;
+function finish(){
+  clearInterval(tick);const used=Math.round((Date.now()-T.t0)/1000);
+  if(!T.res.length){T=null;$("#test").classList.add("hide");$("#app").classList.remove("hide");render();return}
+  const no=T.no,now=Date.now();
+  T.res.forEach(r=>{const q=byId[r.id],o=DB.q[r.id]||{a:0,c:0,w:0,h:0,t:0};
+    o.a++;o.t+=r.secs;o.l=now;r.hint&&o.h++;
+    const clean=r.ok&&!r.hint;
+    if(clean){o.c++;o.r=1;delete o.el}else{o.w++;o.lv=o.lv===undefined?0:Math.min(o.lv+1,2);o.el=no+GAPS[o.lv]+1;o.r=0}
+    DB.q[r.id]=o});
+  DB.testNo=no;DB.since++;
+  const rec={no,ts:now,sub:T.sub,n:T.res.length,ok:T.res.filter(r=>r.ok).length,clean:T.res.filter(r=>r.ok&&!r.hint).length,hints:T.res.filter(r=>r.hint).length,used,limit:T.limit,res:T.res};
+  DB.tests.push(rec);save();LAST={rec,limit:T.limit};T=null;
+  $("#test").classList.add("hide");$("#app").classList.remove("hide");resultScreen(rec)}
+function resultScreen(rec){
+  const over=rec.used-rec.limit,pct=Math.round(rec.ok/rec.n*100);
+  let h=`<h1>Test ${rec.no} result</h1><div class="card"><div class="big">${rec.ok} / ${rec.n}</div><div class="mut">${pct}% correct · ${rec.clean} without hint · ${rec.hints} hint${rec.hints==1?"":"s"} used</div>
+  <div style="margin-top:10px">Time: <b>${fmt(rec.used)}</b> of ${fmt(rec.limit)}</div>`;
+  if(over>0)h+=`<div class="banner" style="margin-top:10px">Time limit exceeded by ${fmt(over)}.</div>`;
+  else h+=`<div class="mut" style="margin-top:6px">Finished within the time limit.</div>`;
+  h+=`</div><div class="row"><button class="btn pri" style="flex:1" onclick="review(0)">Review answers</button><button class="btn" style="flex:1" onclick="tab='backup';render()">Save progress</button></div><button class="btn" style="width:100%;margin-top:10px" onclick="cfg.draft=null;tab='home';render()">Home</button>`;
+  $("#app").innerHTML=h;scrollTo(0,0)}
+
+/* ---------- REVIEW ---------- */
+function review(i){
+  const rec=LAST.rec,r=rec.res[i],q=byId[r.id];let h=`<div class="top"><button class="btn sm" onclick="resultScreen(LAST.rec)">Back</button><div class="mut">Review ${i+1} / ${rec.res.length}</div><span></span></div>`;
+  const badge=r.skip?`<span class="tag t-weak">Skipped</span>`:r.ok?(r.hint?`<span class="tag t-dev">Correct with hint</span>`:`<span class="tag t-strong">Correct</span>`):`<span class="tag t-weak">Wrong</span>`;
+  h+=`<div class="card"><div>${badge} <span class="tag t-na">${esc(srcLabel(q))}</span></div>`;
+  h+=q.type=="ar"?`<div class="ar"><b>Assertion (A):</b> ${esc(q.a)}</div><div class="ar"><b>Reason (R):</b> ${esc(q.r)}</div>`:`<div class="qtext">${esc(q.q)}</div>`;
+  if(q.fig)h+=`<div class="fig">${q.fig}</div>`;
+  if(q.type=="num"||q.type=="word"){h+=`<div class="opt right"><b>✓</b><span>Correct answer: ${esc(q.type=="num"?q.ans:(q.acc||[])[0])} ${esc(q.unit||"")}</span></div><div class="opt ${r.ok?"right":"wrong"}"><b>${r.ok?"✓":"✗"}</b><span>Your answer: ${esc(r.typed||"—")}</span></div>`}
+  else optsOf(q).forEach((o,j)=>{const cls=j===q.ans?"right":(j===r.sel?"wrong":"");h+=`<div class="opt ${cls}"><b>${"ABCD"[j]}</b><span>${esc(o)}</span></div>`});
+  h+=`<div class="ar" style="margin-top:12px"><b>Explanation:</b> ${esc(q.exp)}</div>${q.src=="PYQ"?`<div class="mut" style="margin-top:8px">Board-question wording is taken from secondary copies of the paper and lightly normalised.</div>`:""}<div class="mut" style="margin-top:8px">Time ${fmt(r.secs)} (estimate ${fmt(q.est||60)}) · difficulty (estimated): ${{e:"easy",m:"medium",h:"hard"}[q.diff]}</div></div>
+  <div class="foot"><button class="btn" ${i==0?"disabled":""} onclick="review(${i-1})">Previous</button><button class="btn pri" ${i==rec.res.length-1?"disabled":""} onclick="review(${i+1})">Next</button></div>`;
+  $("#app").innerHTML=h;scrollTo(0,0)}
+function srcLabel(q){return q.src=="PYQ"?"Board question · "+q.ref+(q.conf=="low"?" (paper code unconfirmed)":""):q.src+(q.ref&&q.ref!=q.src?" · "+q.ref:"")}
+
+/* ---------- ASSESSMENT ---------- */
+function chapStats(sub){
+  const m={};BANK.filter(q=>q.sub===sub).forEach(q=>{const x=m[q.ch]=m[q.ch]||{total:0,att:0,clean:0,h:0,t:0,est:0,due:0,wait:0,ret:0,nw:0};x.total++;const r=DB.q[q.id];
+    if(r){x.att+=r.a;x.clean+=r.c;x.h+=r.h;x.t+=r.t;x.est+=(q.est||60)*r.a}
+    const s=status(q);s=="due"?x.due++:s=="waiting"?x.wait++:s=="retired"?x.ret++:x.nw++});return m}
+function label(x){if(x.att<5)return["Not enough data","t-na"];const p=x.clean/x.att*100;return p>=90?["Strong","t-strong"]:p>=70?["Developing","t-dev"]:["Weak","t-weak"]}
+function assess(){
+  let h="";["M","S"].forEach(sub=>{const st=chapStats(sub);h+=`<h2>${SUB[sub]}</h2><div class="card" style="overflow:auto"><table><tr><th>Chapter</th><th>Tried</th><th>Clean ✓</th><th>Hints</th><th>Pending</th><th>Status</th></tr>`;
+    Object.keys(st).sort((a,b)=>a-b).forEach(ch=>{const x=st[ch],l=label(x);h+=`<tr><td>${ch}. ${CH[sub][ch]}</td><td>${x.att}</td><td>${x.att?Math.round(x.clean/x.att*100)+"%":"–"}</td><td>${x.h}</td><td>${x.nw+x.due}<span class="mut"> (+${x.wait} waiting)</span></td><td><span class="tag ${l[1]}">${l[0]}</span></td></tr>`});
+    h+=`</table><div class="mut" style="margin-top:8px">Strong = 90%+ clean-correct (no hint) with 5+ attempts · Developing 70–89% · Weak below 70%.</div></div>`;h+=coach(sub,st)});
+  h+=`<h2>Test history</h2><div class="card">`+(DB.tests.length?[...DB.tests].reverse().slice(0,15).map(t=>`<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0"><span>#${t.no} · ${SUB[t.sub]} · ${new Date(t.ts).toLocaleDateString()}</span><span><b>${t.ok}/${t.n}</b> · ${fmt(t.used)}${t.used>t.limit?` <span class="tag t-weak">over time</span>`:""}</span></div>`).join(""):`<div class="mut">No tests yet.</div>`)+`</div>`;
+  return h}
+function coach(sub,st){
+  const ch=Object.keys(st).map(k=>({k,x:st[k]})),ok=ch.filter(c=>c.x.att>=5),L=[];
+  if(!ch.some(c=>c.x.att)){return`<div class="card"><b>Coaching note</b><div class="mut">Take your first ${SUB[sub]} test to get a plan.</div></div>`}
+  const weak=ok.filter(c=>c.x.clean/c.x.att<.7).sort((a,b)=>a.x.clean/a.x.att-b.x.clean/b.x.att).slice(0,2);
+  weak.forEach(c=>L.push(`Revise <b>${CH[sub][c.k]}</b> first (${Math.round(c.x.clean/c.x.att*100)}% clean-correct).`));
+  ok.filter(c=>c.x.h/c.x.att>=.4).slice(0,2).forEach(c=>L.push(`In <b>${CH[sub][c.k]}</b> you used the hint on ${Math.round(c.x.h/c.x.att*100)}% of attempts. Try those with the hint off.`));
+  ok.filter(c=>c.x.t>c.x.est*1.3&&c.x.est).slice(0,2).forEach(c=>L.push(`<b>${CH[sub][c.k]}</b> is slow: more than 30% over the time estimate. Practise for speed.`));
+  const due=ch.reduce((s,c)=>s+c.x.due,0);if(due)L.push(`${due} question(s) are ready to come back — take a test soon.`);
+  const strong=ok.filter(c=>c.x.clean/c.x.att>=.9);if(strong.length)L.push(`Strong: ${strong.map(c=>CH[sub][c.k]).join(", ")}.`);
+  if(!L.length)L.push("Keep going: more attempts will sharpen the picture.");
+  return`<div class="card"><b>Coaching note · ${SUB[sub]}</b><ul style="padding-left:20px;margin:8px 0">${L.map(x=>`<li style="margin:6px 0">${x}</li>`).join("")}</ul></div>`}
+
+/* ---------- BACKUP ---------- */
+function backup(){const bk=DB.lastBackup?new Date(DB.lastBackup).toLocaleString():"never";
+  return`<div class="card"><h2 style="margin-top:0">Save progress</h2><div class="mut">Last backup: ${bk}. Save after each session. Pick whichever works on your device.</div>
+  <button class="btn pri" style="width:100%;margin-top:12px" onclick="doDownload()">Download progress file</button>
+  <button class="btn" style="width:100%;margin-top:10px" onclick="doCopy()">Copy progress as text</button>
+  ${navigator.share?`<button class="btn" style="width:100%;margin-top:10px" onclick="doShare()">Share…</button>`:""}
+  <div id="expmsg" class="mut" style="margin-top:10px"></div>
+  <details style="margin-top:8px"><summary class="mut">Show text to copy by hand</summary><textarea readonly onfocus="this.select()">${esc(payload())}</textarea></details></div>
+  <div class="card"><h2 style="margin-top:0">Restore progress</h2><div class="mut">Newest record for each question wins; nothing newer is overwritten.</div>
+  <label class="btn fbtn" style="margin-top:12px">Choose progress file<input type="file" accept=".json,application/json,text/plain" onchange="doImport(this)"></label>
+  <div class="mut" style="margin-top:14px">Or paste the copied text:</div><textarea id="pst" placeholder="Paste progress text here"></textarea>
+  <button class="btn" style="width:100%;margin-top:8px" onclick="importText($('#pst').value)">Restore from text</button><div id="impmsg" class="mut" style="margin-top:10px"></div></div>
+  <div class="mut">Tip: on iPad, use Share → Add to Home Screen so Safari keeps your data.</div>`}
+const fname=()=>`cbse10-progress-${new Date().toISOString().slice(0,10)}.json`;
+function payload(){return JSON.stringify({app:"c10p1",v:1,exported:Date.now(),student:DB.student,testNo:DB.testNo,q:DB.q,tests:DB.tests})}
+function say(m){const e=$("#expmsg");if(e)e.textContent=m}
+function doDownload(){try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([payload()],{type:"application/json"}));a.download=fname();document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);mark();say("Download started. If nothing downloaded, use Copy as text instead.")}catch(e){say("Download is blocked here. Use Copy as text instead.")}}
+async function doCopy(){const s=payload();try{await navigator.clipboard.writeText(s);mark();say("Copied. Paste it into a note or message to keep it safe.");return}catch(e){}
+  try{const t=document.createElement("textarea");t.value=s;t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();t.setSelectionRange(0,s.length);const ok=document.execCommand("copy");t.remove();if(ok){mark();say("Copied. Paste it into a note or message to keep it safe.");return}}catch(e){}
+  say("Copy is blocked here. Open 'Show text to copy by hand', then select all and copy.")}
+async function doShare(){try{await navigator.share({title:fname(),text:payload()});mark()}catch(e){if(!e||e.name!="AbortError")say("Share is not available here. Use Download or Copy.")}}
+function mark(){DB.lastBackup=Date.now();DB.since=0;save()}
+function doImport(inp){const f=inp.files[0];if(!f)return;const rd=new FileReader();rd.onerror=()=>{$("#impmsg").textContent="Could not read that file."};rd.onload=()=>importText(rd.result);rd.readAsText(f)}
+function importText(txt){try{const d=JSON.parse(String(txt).trim());if(d.app!="c10p1")throw 0;let n=0;
+  for(const id in d.q){const a=d.q[id],b=DB.q[id];if(!b||(a.l||0)>(b.l||0)){DB.q[id]=a;n++}}
+  const seen=new Set(DB.tests.map(t=>t.ts));(d.tests||[]).forEach(t=>{if(!seen.has(t.ts))DB.tests.push(t)});DB.tests.sort((x,y)=>x.ts-y.ts);
+  DB.testNo=Math.max(DB.testNo,d.testNo||0);if(!DB.student&&d.student)DB.student=d.student;DB.since=0;DB.lastBackup=Date.now();save();$("#impmsg").textContent=`Restored: ${n} question record(s) updated, ${DB.tests.length} test(s) in history.`}catch(e){$("#impmsg").textContent="That is not a valid progress file or text."}}
+
+function render(){$("#app").innerHTML=home();scrollTo(0,0)}
+render();
+</script>
+</body>
+</html>

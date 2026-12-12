@@ -1,0 +1,60 @@
+[
+ {
+  "sub": "S",
+  "ch": 13,
+  "type": "mcq",
+  "q": "Biomagnification is the",
+  "ans": 2,
+  "diff": "e",
+  "hint": "It is about harmful chemicals in a food chain.",
+  "exp": "Non-degradable chemicals build up at successive trophic levels.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science Compartment · Q16",
+  "opts": [
+   "increase in body weight",
+   "increase in plant tissue growth",
+   "increase in the concentration of harmful chemicals at each trophic level",
+   "increase in the number of plants and animals"
+  ],
+  "conf": "low",
+  "id": "S13-001",
+  "est": 50
+ },
+ {
+  "sub": "S",
+  "ch": 13,
+  "type": "ar",
+  "q": null,
+  "ans": 1,
+  "diff": "m",
+  "hint": "Is R the reason the molecule has three atoms?",
+  "exp": "Both statements are true, but R does not explain how ozone is formed.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science Compartment · Q20",
+  "conf": "low",
+  "a": "An ozone molecule is formed from three oxygen atoms.",
+  "r": "Ozone protects life on Earth from harmful ultraviolet radiation.",
+  "id": "S13-002",
+  "est": 120
+ },
+ {
+  "sub": "S",
+  "ch": 13,
+  "type": "mcq",
+  "q": "Which of the following is non-biodegradable?",
+  "ans": 1,
+  "diff": "e",
+  "hint": "Which one do microbes not break down?",
+  "exp": "Plastic cannot be decomposed by microbes.",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "vegetable peels",
+   "plastic bag",
+   "cotton cloth",
+   "dry leaves"
+  ],
+  "id": "S13-003",
+  "est": 50
+ }
+]

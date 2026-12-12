@@ -1,0 +1,44 @@
+[
+ {
+  "sub": "M",
+  "ch": 3,
+  "type": "mcq",
+  "q": "If x = 1 and y = 2 is a solution of 2x − 3y + a = 0 and 2x + 3y − b = 0, then",
+  "ans": 1,
+  "diff": "m",
+  "hint": "Substitute x and y to find a and b separately.",
+  "exp": "2 − 6 + a = 0 gives a = 4; 2 + 6 − b = 0 gives b = 8. So b = 2a.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/1/3 · Q12",
+  "opts": [
+   "a = 2b",
+   "2a = b",
+   "a + 2b = 0",
+   "2a + b = 0"
+  ],
+  "conf": "sec",
+  "id": "M03-001",
+  "est": 60
+ },
+ {
+  "sub": "M",
+  "ch": 3,
+  "type": "mcq",
+  "q": "The system of equations 2x + 1 = 0 and 3y − 5 = 0 has",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Solve each equation separately and see what you get.",
+  "exp": "x = −1/2 and y = 5/3: exactly one pair, so a unique solution.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/6/1 · Q17",
+  "opts": [
+   "a unique solution",
+   "two solutions",
+   "no solution",
+   "infinitely many solutions"
+  ],
+  "conf": "sec",
+  "id": "M03-002",
+  "est": 60
+ }
+]

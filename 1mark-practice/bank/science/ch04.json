@@ -1,0 +1,77 @@
+[
+ {
+  "sub": "S",
+  "ch": 4,
+  "type": "mcq",
+  "q": "Which hydrocarbon has one carbon–carbon triple bond and one carbon–carbon single bond?",
+  "ans": 1,
+  "diff": "m",
+  "hint": "Draw the structures; count the C–C links.",
+  "exp": "Propyne CH₃–C≡CH has one C≡C and one C–C.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science Compartment · Q4",
+  "opts": [
+   "Ethyne",
+   "Propyne",
+   "Butyne",
+   "Benzene"
+  ],
+  "conf": "low",
+  "id": "S04-001",
+  "est": 60
+ },
+ {
+  "sub": "S",
+  "ch": 4,
+  "type": "ar",
+  "q": null,
+  "ans": 0,
+  "diff": "m",
+  "hint": "What is the scum made of?",
+  "exp": "Both true; the scum formation is why no lather forms.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science Compartment · Q17",
+  "conf": "low",
+  "a": "Soap does not lather with hard water.",
+  "r": "Calcium and magnesium salts present in hard water react with soap to form scum.",
+  "id": "S04-002",
+  "est": 120
+ },
+ {
+  "sub": "S",
+  "ch": 4,
+  "type": "ar",
+  "q": null,
+  "ans": 0,
+  "diff": "m",
+  "hint": "What makes a good fuel?",
+  "exp": "Both true; releasing heat and light on burning is why they are used as fuels.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science · Outside Delhi Set 1 · Section A",
+  "conf": "low",
+  "a": "Carbon and its compounds are our major sources of fuels.",
+  "r": "Most of the carbon compounds on burning release a large amount of heat and light.",
+  "id": "S04-003",
+  "est": 120
+ },
+ {
+  "sub": "S",
+  "ch": 4,
+  "type": "mcq",
+  "q": "The general formula of the alkene series is",
+  "ans": 1,
+  "diff": "e",
+  "hint": "Ethene is C₂H₄.",
+  "exp": "Alkenes have one double bond: CₙH₂ₙ.",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "CₙH₂ₙ₊₂",
+   "CₙH₂ₙ",
+   "CₙH₂ₙ₋₂",
+   "CₙHₙ"
+  ],
+  "id": "S04-004",
+  "est": 50
+ }
+]

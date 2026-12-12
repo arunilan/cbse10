@@ -1,0 +1,39 @@
+[
+ {
+  "sub": "S",
+  "ch": 12,
+  "type": "ar",
+  "q": null,
+  "ans": 0,
+  "diff": "m",
+  "hint": "What does the needle show at any point?",
+  "exp": "Both true; a single point has only one field direction, so lines cannot cross.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science 31/1/3 · Section A",
+  "conf": "low",
+  "a": "No two magnetic field lines are found to cross each other.",
+  "r": "The compass needle cannot point towards two directions at the point of intersection of two field lines.",
+  "id": "S12-001",
+  "est": 120
+ },
+ {
+  "sub": "S",
+  "ch": 12,
+  "type": "mcq",
+  "q": "The direction of force on a current-carrying conductor placed in a magnetic field is given by",
+  "ans": 1,
+  "diff": "e",
+  "hint": "This rule is used for motors.",
+  "exp": "Fleming's left-hand rule gives the force direction.",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "Fleming's right-hand rule",
+   "Fleming's left-hand rule",
+   "Right-hand thumb rule",
+   "Ampere's rule"
+  ],
+  "id": "S12-002",
+  "est": 50
+ }
+]
