@@ -155,7 +155,7 @@ function choose(i){T.sel=i;document.querySelectorAll(".opt").forEach((e,j)=>e.cl
 function key(k){if(k=="⌫")T.typed=T.typed.slice(0,-1);else if(k=="C")T.typed="";else if(k=="−"){T.typed=T.typed.startsWith("-")?T.typed.slice(1):"-"+T.typed}else if(k=="."){if(!T.typed.includes("."))T.typed+="."}else T.typed+=k;T.sel=T.typed&&T.typed!="-"&&T.typed!="."?1:null;$("#ans").textContent=T.typed.replace("-","−")||" ";upNext()}
 function showHint(){T.hint=true;const q=T.qs[T.i];$("#hintbox").innerHTML=`<div class="hint"><b>Hint:</b> ${esc(q.hint)}</div>`;const b=$("#hb");if(b)b.disabled=true}
 function updTimers(){if(!T)return;const e=(Date.now()-T.t0)/1000,rem=T.limit-e,qe=(Date.now()-T.qt0)/1000,q=T.qs[T.i];
-  const tt=$("#tt"),tq=$("#tq");if(!tt)return;tt.textContent=fmt(rem);tt.classList.toggle("over",rem<0);tq.textContent=fmt(qe);tq.classList.toggle("amber",qe>(q.est||60))}
+  const tt=$("#tt"),tq=$("#tq");if(!tt)return;tt.textContent=fmt(rem);tt.classList.toggle("over",rem<0);const sc=T.limit/(T.qs.reduce((a,x)=>a+(x.est||60),0)||1),qr=(q.est||60)*sc-qe;tq.textContent=fmt(qr);tq.classList.toggle("over",qr<0);tq.classList.toggle("amber",qr>=0&&qr<=10)}
 function judge(q,sel,typed){
   if(q.type=="num"){const v=parseFloat(typed);if(isNaN(v))return false;const tol=q.tol!=null?q.tol:Math.abs(q.ans)*0.01;return Math.abs(v-q.ans)<=tol+1e-9}
   if(q.type=="word"){const n=s=>String(s).toLowerCase().replace(/[^a-z0-9.]/g,"");return(q.acc||[]).map(n).includes(n(typed))}
