@@ -1,0 +1,81 @@
+[
+ {
+  "sub": "S",
+  "ch": 5,
+  "type": "mcq",
+  "q": "The correct path of air during inhalation is",
+  "ans": 0,
+  "diff": "e",
+  "hint": "Air travels from the throat downward to the smallest air sacs.",
+  "exp": "The sequence of passages leads from the nose to the alveoli.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science Compartment · Q8",
+  "opts": [
+   "Nasal cavity → Pharynx → Larynx → Trachea → Bronchi → Alveoli",
+   "Nasal cavity → Trachea → Larynx → Bronchi → Alveoli",
+   "Nasal cavity → Bronchi → Pharynx → Trachea → Alveoli",
+   "Nasal cavity → Larynx → Bronchi → Trachea → Alveoli"
+  ],
+  "conf": "low",
+  "id": "S05-001",
+  "est": 50
+ },
+ {
+  "sub": "S",
+  "ch": 5,
+  "type": "mcq",
+  "q": "In plants, waste products such as resins and gums are stored in",
+  "ans": 1,
+  "diff": "m",
+  "hint": "Resins and gums are stored in dead, non-living tissue.",
+  "exp": "NCERT: resins and gums are stored in old xylem.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science Compartment · Q12",
+  "opts": [
+   "falling leaves",
+   "old xylem",
+   "phloem",
+   "cellular vacuoles"
+  ],
+  "conf": "low",
+  "id": "S05-002",
+  "est": 60
+ },
+ {
+  "sub": "S",
+  "ch": 5,
+  "type": "ar",
+  "q": null,
+  "ans": 2,
+  "diff": "m",
+  "hint": "Where does xylem run besides roots?",
+  "exp": "A is true; R is false because xylem also runs through stems and leaves.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science · Outside Delhi Set 1 · Section A",
+  "conf": "low",
+  "a": "Xylem tissue moves water and minerals obtained from the soil by the roots.",
+  "r": "Xylem tissue is found only in the roots of a plant.",
+  "id": "S05-003",
+  "est": 120
+ },
+ {
+  "sub": "S",
+  "ch": 5,
+  "type": "mcq",
+  "q": "The enzyme present in saliva that begins the digestion of starch is",
+  "ans": 1,
+  "diff": "e",
+  "hint": "Its name ends like the word for starch.",
+  "exp": "Salivary amylase breaks starch into sugar.",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "pepsin",
+   "amylase",
+   "trypsin",
+   "lipase"
+  ],
+  "id": "S05-004",
+  "est": 50
+ }
+]

@@ -1,0 +1,45 @@
+[
+ {
+  "sub": "M",
+  "ch": 6,
+  "type": "mcq",
+  "q": "The end points of a diameter of a circle are (2, 4) and (−3, −1). The radius of the circle is",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Find the diameter with the distance formula, then halve it.",
+  "exp": "Diameter = √(5² + 5²) = 5√2, so radius = 5√2/2.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/1/3 · Q16",
+  "opts": [
+   "(5√2)/2 units",
+   "5√2 units",
+   "3√2 units",
+   "±(5√2)/2 units"
+  ],
+  "conf": "sec",
+  "calc": true,
+  "id": "M06-001",
+  "est": 90
+ },
+ {
+  "sub": "M",
+  "ch": 6,
+  "type": "mcq",
+  "q": "The distance of the point A(−3, −4) from the x-axis is",
+  "ans": 1,
+  "diff": "e",
+  "hint": "Which coordinate measures the distance from the x-axis?",
+  "exp": "Distance from the x-axis = |y| = 4.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/6/1 · Q5",
+  "opts": [
+   "3",
+   "4",
+   "5",
+   "7"
+  ],
+  "conf": "sec",
+  "id": "M06-002",
+  "est": 50
+ }
+]

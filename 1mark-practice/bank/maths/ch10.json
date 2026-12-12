@@ -1,0 +1,44 @@
+[
+ {
+  "sub": "M",
+  "ch": 10,
+  "type": "mcq",
+  "q": "A kite is flying at a height of 150 m from the ground. The string makes 30° with the horizontal. The length of the string is",
+  "ans": 1,
+  "diff": "e",
+  "hint": "Height ÷ string length gives a trigonometric ratio of 30°.",
+  "exp": "sin 30° = 150 / L, so L = 150 ÷ ½ = 300 m.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/1/3 · Q3",
+  "opts": [
+   "100√3 m",
+   "300 m",
+   "150√2 m",
+   "150√3 m"
+  ],
+  "conf": "sec",
+  "id": "M10-001",
+  "est": 50
+ },
+ {
+  "sub": "M",
+  "ch": 10,
+  "type": "mcq",
+  "q": "A peacock sitting on the top of a 10 m tree sees a snake on the ground 10√3 m from the base of the tree. The angle of depression of the snake is",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Angle of depression equals the angle of elevation from the snake.",
+  "exp": "tan θ = 10/(10√3) = 1/√3, so θ = 30°.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/6/1 · Q13",
+  "opts": [
+   "30°",
+   "45°",
+   "60°",
+   "90°"
+  ],
+  "conf": "sec",
+  "id": "M10-002",
+  "est": 60
+ }
+]

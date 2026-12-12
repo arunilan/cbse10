@@ -1,0 +1,64 @@
+[
+ {
+  "sub": "S",
+  "ch": 1,
+  "type": "mcq",
+  "q": "When barium chloride solution is added to sodium sulphate solution, an insoluble product forms. This reaction is a",
+  "ans": 3,
+  "diff": "e",
+  "hint": "Two compounds swap partners.",
+  "exp": "BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl exchanges ions: double displacement.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Science Compartment · Q5",
+  "opts": [
+   "combination reaction",
+   "decomposition reaction",
+   "displacement reaction",
+   "double displacement reaction"
+  ],
+  "conf": "low",
+  "id": "S01-001",
+  "est": 50
+ },
+ {
+  "sub": "S",
+  "ch": 1,
+  "type": "mcq",
+  "q": "The reaction Fe + CuSO₄ → FeSO₄ + Cu is an example of a",
+  "ans": 2,
+  "diff": "e",
+  "hint": "One element replaces another in a compound.",
+  "exp": "Iron displaces copper from its salt solution.",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "combination reaction",
+   "decomposition reaction",
+   "displacement reaction",
+   "double displacement reaction"
+  ],
+  "id": "S01-002",
+  "est": 50
+ },
+ {
+  "sub": "S",
+  "ch": 1,
+  "type": "mcq",
+  "q": "When propane (C₃H₈) burns completely, the balanced equation is C₃H₈ + x O₂ → 3CO₂ + 4H₂O. The value of x is",
+  "ans": 2,
+  "diff": "m",
+  "hint": "Count the oxygen atoms on the right side.",
+  "exp": "Right side: 3×2 + 4 = 10 O atoms, so x = 5.",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "3",
+   "4",
+   "5",
+   "7"
+  ],
+  "calc": true,
+  "id": "S01-003",
+  "est": 90
+ }
+]

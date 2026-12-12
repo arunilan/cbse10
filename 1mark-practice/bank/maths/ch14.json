@@ -1,0 +1,44 @@
+[
+ {
+  "sub": "M",
+  "ch": 14,
+  "type": "mcq",
+  "q": "A card is drawn at random from a well-shuffled deck of 52 cards. The probability that it is a spade or a king is",
+  "ans": 2,
+  "diff": "m",
+  "hint": "The king of spades belongs to both groups; count it once.",
+  "exp": "Spades 13 + kings 4 − king of spades 1 = 16. P = 16/52 = 4/13.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/1/3 · Q18",
+  "opts": [
+   "1/13",
+   "2/13",
+   "4/13",
+   "9/13"
+  ],
+  "conf": "sec",
+  "id": "M14-001",
+  "est": 60
+ },
+ {
+  "sub": "M",
+  "ch": 14,
+  "type": "mcq",
+  "q": "Two coins are tossed together. The probability of getting at least one head is",
+  "ans": 2,
+  "diff": "e",
+  "hint": "List all outcomes, or use the complement of 'no heads'.",
+  "exp": "1 − P(TT) = 1 − 1/4 = 3/4.",
+  "src": "PYQ",
+  "ref": "CBSE 2025 · Maths Std · 30/6/1 · Q8",
+  "opts": [
+   "1/4",
+   "1/2",
+   "3/4",
+   "1"
+  ],
+  "conf": "sec",
+  "id": "M14-002",
+  "est": 50
+ }
+]

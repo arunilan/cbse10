@@ -1,0 +1,39 @@
+# STATUS
+Target: 1000 per subject. Counts per chapter (PYQ / other).
+
+## Mathematics (Standard): 34 / 1000 · PYQ 31 · other 3
+| Ch | Name | PYQ | Other |
+|---|---|---|---|
+| 1 | Real Numbers | 5 | 0 |
+| 2 | Polynomials | 2 | 0 |
+| 3 | Pair of Linear Equations | 2 | 0 |
+| 4 | Quadratic Equations | 1 | 0 |
+| 5 | Arithmetic Progressions | 1 | 1 |
+| 6 | Coordinate Geometry | 2 | 0 |
+| 7 | Triangles | 2 | 1 |
+| 8 | Circles | 0 | 0 |
+| 9 | Introduction to Trigonometry | 5 | 0 |
+| 10 | Applications of Trigonometry | 2 | 0 |
+| 11 | Areas Related to Circles | 2 | 1 |
+| 12 | Surface Areas and Volumes | 1 | 0 |
+| 13 | Statistics | 4 | 0 |
+| 14 | Probability | 2 | 0 |
+
+## Science: 30 / 1000 · PYQ 15 · other 15
+| Ch | Name | PYQ | Other |
+|---|---|---|---|
+| 1 | Chemical Reactions | 1 | 2 |
+| 2 | Acids, Bases, Salts | 3 | 1 |
+| 3 | Metals and Non-metals | 0 | 0 |
+| 4 | Carbon Compounds | 3 | 1 |
+| 5 | Life Processes | 3 | 1 |
+| 6 | Control and Coordination | 1 | 1 |
+| 7 | How Organisms Reproduce | 0 | 1 |
+| 8 | Heredity | 0 | 1 |
+| 9 | Light | 0 | 2 |
+| 10 | Human Eye | 0 | 1 |
+| 11 | Electricity | 1 | 2 |
+| 12 | Magnetic Effects | 1 | 1 |
+| 13 | Our Environment | 2 | 1 |
+
+Notes: PYQ wording comes from third-party copies of board papers (conf sec) or unconfirmed paper code (conf low); official CBSE PDFs were unreachable.

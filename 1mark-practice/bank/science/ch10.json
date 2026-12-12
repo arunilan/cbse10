@@ -1,0 +1,22 @@
+[
+ {
+  "sub": "S",
+  "ch": 10,
+  "type": "mcq",
+  "q": "The vision defect that is corrected using a concave lens is",
+  "ans": 1,
+  "diff": "e",
+  "hint": "Distant objects look blurred.",
+  "exp": "A concave lens corrects short-sightedness (myopia).",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "hypermetropia",
+   "myopia",
+   "presbyopia",
+   "cataract"
+  ],
+  "id": "S10-001",
+  "est": 50
+ }
+]

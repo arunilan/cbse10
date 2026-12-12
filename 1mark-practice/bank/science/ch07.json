@@ -1,0 +1,22 @@
+[
+ {
+  "sub": "S",
+  "ch": 7,
+  "type": "mcq",
+  "q": "In human beings, fertilisation normally takes place in the",
+  "ans": 2,
+  "diff": "e",
+  "hint": "The egg meets the sperm in the tube leading from the ovary.",
+  "exp": "Fertilisation occurs in the oviduct (fallopian tube).",
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "opts": [
+   "uterus",
+   "ovary",
+   "fallopian tube",
+   "vagina"
+  ],
+  "id": "S07-001",
+  "est": 50
+ }
+]
