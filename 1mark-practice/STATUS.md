@@ -1,7 +1,7 @@
 # STATUS
 Target: 1000 per subject. Counts per chapter (PYQ / other).
 
-## Mathematics (Standard): 258 / 1000 · PYQ 31 · other 227
+## Mathematics (Standard): 324 / 1000 · PYQ 31 · other 293
 | Ch | Name | PYQ | Other |
 |---|---|---|---|
 | 1 | Real Numbers | 5 | 12 |
@@ -15,9 +15,9 @@ Target: 1000 per subject. Counts per chapter (PYQ / other).
 | 9 | Introduction to Trigonometry | 5 | 25 |
 | 10 | Applications of Trigonometry | 2 | 22 |
 | 11 | Areas Related to Circles | 2 | 24 |
-| 12 | Surface Areas and Volumes | 1 | 0 |
-| 13 | Statistics | 4 | 0 |
-| 14 | Probability | 2 | 0 |
+| 12 | Surface Areas and Volumes | 1 | 22 |
+| 13 | Statistics | 4 | 21 |
+| 14 | Probability | 2 | 23 |
 
 ## Science: 30 / 1000 · PYQ 15 · other 15
 | Ch | Name | PYQ | Other |
