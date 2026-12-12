@@ -1,7 +1,7 @@
 # STATUS
 Target: 1000 per subject. Counts per chapter (PYQ / other).
 
-## Mathematics (Standard): 166 / 1000 · PYQ 31 · other 135
+## Mathematics (Standard): 213 / 1000 · PYQ 31 · other 182
 | Ch | Name | PYQ | Other |
 |---|---|---|---|
 | 1 | Real Numbers | 5 | 12 |
@@ -11,8 +11,8 @@ Target: 1000 per subject. Counts per chapter (PYQ / other).
 | 5 | Arithmetic Progressions | 1 | 30 |
 | 6 | Coordinate Geometry | 2 | 27 |
 | 7 | Triangles | 2 | 28 |
-| 8 | Circles | 0 | 0 |
-| 9 | Introduction to Trigonometry | 5 | 0 |
+| 8 | Circles | 0 | 22 |
+| 9 | Introduction to Trigonometry | 5 | 25 |
 | 10 | Applications of Trigonometry | 2 | 0 |
 | 11 | Areas Related to Circles | 2 | 1 |
 | 12 | Surface Areas and Volumes | 1 | 0 |
