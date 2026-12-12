@@ -1198,5 +1198,119 @@
   "ref": "CBSE-style",
   "id": "S03-065",
   "est": 90
+ },
+ {
+  "type": "mcq",
+  "q": "Which statement about the thermite reaction is correct?",
+  "opts": [
+   "It is used to join railway tracks",
+   "It is endothermic",
+   "Fe is oxidised",
+   "It involves electrolysis"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Al + Fe₂O₃.",
+  "exp": "Molten iron is produced.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-066",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Zinc is used for galvanising iron because …",
+  "opts": [
+   "zinc is more reactive than iron and protects it even if the coating is scratched",
+   "zinc is lighter",
+   "zinc is cheaper than iron",
+   "zinc is a non-metal"
+  ],
+  "ans": 0,
+  "diff": "h",
+  "hint": "Sacrificial protection.",
+  "exp": "Zn corrodes first.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-067",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A metal that burns with a dazzling white flame in air and forms a white powder is …",
+  "opts": [
+   "zinc",
+   "copper",
+   "iron",
+   "magnesium"
+  ],
+  "ans": 3,
+  "diff": "e",
+  "hint": "Flame.",
+  "exp": "Magnesium.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-068",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "Electrolytic refining of copper uses a … as anode.",
+  "opts": [
+   "pure copper",
+   "block of impure copper",
+   "silver",
+   "carbon"
+  ],
+  "ans": 1,
+  "diff": "h",
+  "hint": "Refining.",
+  "exp": "Impure Cu dissolves and pure Cu deposits on the cathode.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-069",
+  "est": 80
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Sodium and potassium are stored under oil.",
+  "r": "They react vigorously with air and water.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Reactive.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-070",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the process of extracting a metal from its ore by electrolysis of its molten chloride; give the metal commonly obtained by it (one answer: sodium).",
+  "acc": [
+   "sodium",
+   "na"
+  ],
+  "ans": "sodium",
+  "diff": "h",
+  "hint": "Highly reactive.",
+  "exp": "Sodium.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-071",
+  "est": 115
  }
 ]

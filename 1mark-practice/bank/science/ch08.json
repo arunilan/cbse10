@@ -1028,5 +1028,99 @@
   "ref": "CBSE-style",
   "id": "S08-056",
   "est": 90
+ },
+ {
+  "type": "mcq",
+  "q": "The F₁ plants of a cross between a pure tall and a pure dwarf are all tall. When F₁ is self-pollinated, dwarf plants reappear because …",
+  "opts": [
+   "tall plants became dwarf",
+   "mutation occurred",
+   "the recessive allele was present but masked",
+   "the dwarf gene was lost"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Heterozygous.",
+  "exp": "Alleles segregate.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-057",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A man with blood group A (IᴬIᴼ) marries a woman with blood group B (IᴮIᴼ). The probability that a child has blood group O is …",
+  "opts": [
+   "1/4",
+   "1/2",
+   "0",
+   "3/4"
+  ],
+  "ans": 0,
+  "diff": "h",
+  "hint": "Cross.",
+  "exp": "IᴼIᴼ = 1/4.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-058",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "The probability that a child born is a girl is …",
+  "opts": [
+   "1/2",
+   "0",
+   "1/4",
+   "1"
+  ],
+  "ans": 0,
+  "diff": "e",
+  "hint": "XX.",
+  "exp": "50%.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-059",
+  "est": 50
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "A heterozygous tall plant has the genotype Tt.",
+  "r": "It shows the dominant phenotype.",
+  "ans": 1,
+  "diff": "m",
+  "hint": "Both true.",
+  "exp": "R is true but does not explain the genotype statement.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-060",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "What is the ratio of the genotypes in the F₂ of a monohybrid cross?",
+  "acc": [
+   "1:2:1",
+   "1 : 2 : 1"
+  ],
+  "ans": "1:2:1",
+  "diff": "m",
+  "hint": "TT, Tt, tt.",
+  "exp": "1 : 2 : 1.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-061",
+  "est": 90
  }
 ]

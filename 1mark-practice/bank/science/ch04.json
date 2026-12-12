@@ -1344,5 +1344,119 @@
   "ref": "CBSE-style",
   "id": "S04-073",
   "est": 115
+ },
+ {
+  "type": "mcq",
+  "q": "The number of structural isomers of pentane (C₅H₁₂) is …",
+  "opts": [
+   "5",
+   "2",
+   "4",
+   "3"
+  ],
+  "ans": 3,
+  "diff": "h",
+  "hint": "Chains.",
+  "exp": "n-pentane, isopentane, neopentane.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-074",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "In the structure CH₃–CH=CH–CH₃, the number of sigma bonds is …",
+  "opts": [
+   "12",
+   "11",
+   "10",
+   "9"
+  ],
+  "ans": 1,
+  "diff": "h",
+  "hint": "Count each single and the sigma of the double.",
+  "exp": "3 C–C (one is the sigma of C=C) + 8 C–H = 11.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-075",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A student burns a hydrocarbon and obtains a luminous, smoky flame. This suggests the hydrocarbon is …",
+  "opts": [
+   "an alcohol",
+   "unsaturated with a high carbon percentage",
+   "an acid",
+   "saturated"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Incomplete combustion.",
+  "exp": "Soot.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-076",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following can distinguish between soap and detergent?",
+  "opts": [
+   "Colour",
+   "Its behaviour in hard water",
+   "Boiling point only",
+   "Smell only"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Scum.",
+  "exp": "Soap forms scum.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-077",
+  "est": 60
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Carbon compounds generally have low melting points.",
+  "r": "Intermolecular forces in covalent compounds are weak.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Weak forces.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-078",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the gas evolved when ethanol reacts with sodium.",
+  "acc": [
+   "hydrogen",
+   "h2"
+  ],
+  "ans": "hydrogen",
+  "diff": "m",
+  "hint": "Active metal.",
+  "exp": "Hydrogen.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-079",
+  "est": 90
  }
 ]

@@ -1136,5 +1136,98 @@
   "ref": "CBSE-style",
   "id": "S07-062",
   "est": 70
+ },
+ {
+  "type": "mcq",
+  "q": "After fertilisation in humans, the zygote implants in the …",
+  "opts": [
+   "fallopian tube",
+   "uterus",
+   "vagina",
+   "ovary"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Lining.",
+  "exp": "Uterus.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-063",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following is the correct sequence in a flowering plant?",
+  "opts": [
+   "fertilisation → pollination → seed",
+   "seed → pollination → fertilisation",
+   "pollination → seed → fertilisation",
+   "pollination → fertilisation → seed formation"
+  ],
+  "ans": 3,
+  "diff": "e",
+  "hint": "Order.",
+  "exp": "Standard.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-064",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "Which of these animals reproduces by regeneration?",
+  "opts": [
+   "Planaria",
+   "Amoeba",
+   "Paramecium",
+   "Yeast"
+  ],
+  "ans": 0,
+  "diff": "e",
+  "hint": "Body parts.",
+  "exp": "Planaria.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-065",
+  "est": 50
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Cross-pollination leads to variation.",
+  "r": "Pollen from a different plant brings different genes.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Gene mixing.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-066",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the structure that connects the fetus to the placenta.",
+  "acc": [
+   "umbilical cord"
+  ],
+  "ans": "umbilical cord",
+  "diff": "e",
+  "hint": "Pregnancy.",
+  "exp": "Umbilical cord.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-067",
+  "est": 70
  }
 ]

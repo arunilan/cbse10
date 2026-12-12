@@ -19,21 +19,21 @@ Target: 1000 per subject. Counts per chapter (PYQ / other).
 | 13 | Statistics | 4 | 77 |
 | 14 | Probability | 2 | 75 |
 
-## Science: 952 / 1000 · PYQ 15 · other 937
+## Science: 1024 / 1000 · PYQ 15 · other 1009
 | Ch | Name | PYQ | Other |
 |---|---|---|---|
-| 1 | Chemical Reactions | 1 | 74 |
-| 2 | Acids, Bases, Salts | 3 | 67 |
-| 3 | Metals and Non-metals | 0 | 65 |
-| 4 | Carbon Compounds | 3 | 70 |
-| 5 | Life Processes | 3 | 72 |
-| 6 | Control and Coordination | 1 | 63 |
-| 7 | How Organisms Reproduce | 0 | 62 |
-| 8 | Heredity | 0 | 56 |
-| 9 | Light | 0 | 101 |
-| 10 | Human Eye | 0 | 62 |
-| 11 | Electricity | 1 | 120 |
-| 12 | Magnetic Effects | 1 | 66 |
-| 13 | Our Environment | 2 | 59 |
+| 1 | Chemical Reactions | 1 | 80 |
+| 2 | Acids, Bases, Salts | 3 | 73 |
+| 3 | Metals and Non-metals | 0 | 71 |
+| 4 | Carbon Compounds | 3 | 76 |
+| 5 | Life Processes | 3 | 78 |
+| 6 | Control and Coordination | 1 | 69 |
+| 7 | How Organisms Reproduce | 0 | 67 |
+| 8 | Heredity | 0 | 61 |
+| 9 | Light | 0 | 106 |
+| 10 | Human Eye | 0 | 67 |
+| 11 | Electricity | 1 | 126 |
+| 12 | Magnetic Effects | 1 | 71 |
+| 13 | Our Environment | 2 | 64 |
 
 Notes: PYQ wording comes from third-party copies of board papers (conf sec) or unconfirmed paper code (conf low); official CBSE PDFs were unreachable.

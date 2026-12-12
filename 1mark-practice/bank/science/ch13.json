@@ -1124,5 +1124,99 @@
   "ref": "CBSE-style",
   "id": "S13-061",
   "est": 90
+ },
+ {
+  "type": "mcq",
+  "q": "Which one of the following is a primary consumer?",
+  "opts": [
+   "Tiger",
+   "Eagle",
+   "Fox",
+   "Rabbit"
+  ],
+  "ans": 3,
+  "diff": "e",
+  "hint": "Herbivore.",
+  "exp": "Rabbit.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-062",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "Ozone is formed in the stratosphere from …",
+  "opts": [
+   "nitrogen",
+   "hydrogen",
+   "carbon dioxide",
+   "oxygen molecules by UV radiation"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "O₂ → O₃.",
+  "exp": "UV splits O₂.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-063",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "The best practice for disposing of kitchen waste is …",
+  "opts": [
+   "composting",
+   "burning",
+   "dumping in a drain",
+   "burying plastics"
+  ],
+  "ans": 0,
+  "diff": "e",
+  "hint": "Biodegradable.",
+  "exp": "Compost.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-064",
+  "est": 50
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Cutting trees reduces rainfall in a region.",
+  "r": "Trees help in transpiration and cloud formation.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Water cycle.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-065",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the three Rs of waste management.",
+  "acc": [
+   "reduce reuse recycle",
+   "reduce, reuse, recycle"
+  ],
+  "ans": "reduce reuse recycle",
+  "diff": "e",
+  "hint": "Sustainability.",
+  "exp": "Reduce, reuse, recycle.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-066",
+  "est": 70
  }
 ]

@@ -1142,5 +1142,98 @@
   "ref": "CBSE-style",
   "id": "S10-062",
   "est": 90
+ },
+ {
+  "type": "mcq",
+  "q": "The smallest distance at which a normal eye can see an object clearly is …",
+  "opts": [
+   "25 m",
+   "25 cm",
+   "2.5 cm",
+   "infinity"
+  ],
+  "ans": 1,
+  "diff": "e",
+  "hint": "Near point.",
+  "exp": "25 cm.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-063",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "Which colour of light is scattered the most by air molecules?",
+  "opts": [
+   "Orange",
+   "Red",
+   "Violet / blue",
+   "Yellow"
+  ],
+  "ans": 2,
+  "diff": "e",
+  "hint": "Short wavelength.",
+  "exp": "Blue.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-064",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "A person has myopia and wears glasses of −2.5 D. The focal length of the lens is …",
+  "opts": [
+   "+2.5 cm",
+   "−25 cm",
+   "−40 cm",
+   "+40 cm"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "f = 1/P.",
+  "exp": "1/−2.5 = −0.4 m.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-065",
+  "est": 60
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "People with normal vision can see the sun a few minutes after it is below the horizon.",
+  "r": "Rays bend due to atmospheric refraction.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Apparent position.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-066",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the defect of vision in which the eye lens becomes cloudy in old age.",
+  "acc": [
+   "cataract"
+  ],
+  "ans": "cataract",
+  "diff": "e",
+  "hint": "Surgery.",
+  "exp": "Cataract.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-067",
+  "est": 70
  }
 ]

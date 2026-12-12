@@ -1178,5 +1178,118 @@
   "ref": "CBSE-style",
   "id": "S06-064",
   "est": 70
+ },
+ {
+  "type": "mcq",
+  "q": "A person is hit on the back of the head, and loses balance and coordination. The injured region is most likely …",
+  "opts": [
+   "the cerebrum",
+   "the pituitary",
+   "the cerebellum",
+   "the spinal cord"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Hindbrain.",
+  "exp": "Cerebellum.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-065",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following is NOT a role of auxin?",
+  "opts": [
+   "Cell elongation",
+   "Geotropism",
+   "Phototropism",
+   "Ripening of fruits"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Ethylene.",
+  "exp": "Ripening is by ethylene.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-066",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A child's growth is stunted but he is mentally normal. The deficiency is most likely of …",
+  "opts": [
+   "adrenaline",
+   "insulin",
+   "thyroxine",
+   "growth hormone"
+  ],
+  "ans": 3,
+  "diff": "h",
+  "hint": "Pituitary.",
+  "exp": "Dwarfism.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-067",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "An impulse travels in a neuron in the order …",
+  "opts": [
+   "synapse → axon → dendrite",
+   "cell body → dendrite → axon",
+   "axon → cell body → dendrite",
+   "dendrite → cell body → axon → synapse"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Direction.",
+  "exp": "Standard.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-068",
+  "est": 60
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Hormones act as chemical messengers.",
+  "r": "They are carried to target organs through blood.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Endocrine.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-069",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the hormone secreted by the thyroid that regulates metabolism.",
+  "acc": [
+   "thyroxine"
+  ],
+  "ans": "thyroxine",
+  "diff": "e",
+  "hint": "Iodine.",
+  "exp": "Thyroxine.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-070",
+  "est": 70
  }
 ]

@@ -1380,5 +1380,119 @@
   "ref": "CBSE-style",
   "id": "S01-075",
   "est": 115
+ },
+ {
+  "type": "mcq",
+  "q": "A strip of magnesium is burnt in a closed jar of air. The mass of the jar with contents before and after burning is …",
+  "opts": [
+   "the same",
+   "less after burning",
+   "greater after burning",
+   "zero after burning"
+  ],
+  "ans": 0,
+  "diff": "h",
+  "hint": "Closed system.",
+  "exp": "Mass is conserved in a closed system.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-076",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "The reaction 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O is a …",
+  "opts": [
+   "double displacement (neutralisation) reaction",
+   "decomposition",
+   "combination",
+   "single displacement"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Ions exchange.",
+  "exp": "Acid + base.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-077",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "On dropping a piece of marble in dilute HCl, the marble disappears slowly with a gas. The balanced equation shows …",
+  "opts": [
+   "Ca + 2HCl → CaCl₂ + H₂",
+   "CaCO₃ + HCl → CaCl + H₂ + CO₂",
+   "CaCO₃ → CaO + CO₂",
+   "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂"
+  ],
+  "ans": 3,
+  "diff": "h",
+  "hint": "Carbonate + acid.",
+  "exp": "Salt, water and CO₂.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-078",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A student mixes sodium sulphate and barium chloride solutions and sees a white precipitate. Increasing the amount of sodium sulphate gives …",
+  "opts": [
+   "more precipitate until all Ba²⁺ is used",
+   "no change",
+   "colour change to blue",
+   "a gas"
+  ],
+  "ans": 0,
+  "diff": "h",
+  "hint": "Limiting reagent.",
+  "exp": "Precipitation continues till Ba²⁺ is exhausted.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-079",
+  "est": 80
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "In a balanced equation, the number of atoms of each element is equal on both sides.",
+  "r": "The law of conservation of mass holds in chemical reactions.",
+  "ans": 0,
+  "diff": "e",
+  "hint": "Why balance?",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-080",
+  "est": 95
+ },
+ {
+  "type": "word",
+  "q": "Name the type of reaction when a more reactive halogen displaces a less reactive one from its salt.",
+  "acc": [
+   "displacement",
+   "single displacement"
+  ],
+  "ans": "displacement",
+  "diff": "m",
+  "hint": "Cl₂ + 2KBr.",
+  "exp": "Displacement.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-081",
+  "est": 90
  }
 ]

@@ -1299,5 +1299,118 @@
   "ref": "CBSE-style",
   "id": "S02-070",
   "est": 90
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following salts, on dissolving in water, will not change the pH of pure water?",
+  "opts": [
+   "NH₄Cl",
+   "CH₃COONa",
+   "KNO₃",
+   "Na₂CO₃"
+  ],
+  "ans": 2,
+  "diff": "h",
+  "hint": "Strong acid/strong base salt.",
+  "exp": "Neutral.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-071",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A solution of NaHCO₃ is heated. The gas released can be tested with …",
+  "opts": [
+   "iodine solution",
+   "red litmus",
+   "burning splinter",
+   "lime water"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "CO₂.",
+  "exp": "Turns lime water milky.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-072",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Why does a sting of a bee get relieved by rubbing baking soda?",
+  "opts": [
+   "Baking soda is an acid",
+   "It cools the skin",
+   "Formic acid is neutralised by the base",
+   "It kills bacteria"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Bee sting contains acid.",
+  "exp": "Neutralisation.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-073",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "The pH of a solution drops from 7 to 4 when a gas is dissolved. The gas is most likely …",
+  "opts": [
+   "N₂",
+   "CO₂",
+   "H₂",
+   "He"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Acidic oxide.",
+  "exp": "Carbonic acid forms.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-074",
+  "est": 60
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Tooth enamel is corroded when pH in the mouth falls below 5.5.",
+  "r": "Enamel is made of calcium phosphate, the hardest substance in the body.",
+  "ans": 1,
+  "diff": "h",
+  "hint": "Does R explain the corrosion?",
+  "exp": "Both true; the reason is acid attacking calcium phosphate, but R states only hardness, so it does not explain A.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-075",
+  "est": 155
+ },
+ {
+  "type": "word",
+  "q": "Name the acid present in curd.",
+  "acc": [
+   "lactic acid"
+  ],
+  "ans": "lactic acid",
+  "diff": "e",
+  "hint": "Natural acids.",
+  "exp": "Lactic acid.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-076",
+  "est": 70
  }
 ]

@@ -1379,5 +1379,119 @@
   "ref": "CBSE-style",
   "id": "S05-075",
   "est": 70
+ },
+ {
+  "type": "mcq",
+  "q": "In a plant, the movement of food from leaves to other parts is called …",
+  "opts": [
+   "absorption",
+   "transpiration",
+   "diffusion",
+   "translocation"
+  ],
+  "ans": 3,
+  "diff": "e",
+  "hint": "Phloem.",
+  "exp": "Translocation.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-076",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "The thick muscular wall of the left ventricle is mainly because …",
+  "opts": [
+   "it pumps blood to lungs",
+   "it stores blood",
+   "it pumps blood to the whole body under high pressure",
+   "it receives blood from lungs"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Pressure.",
+  "exp": "Systemic circulation.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-077",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "If the Bowman's capsule of a nephron is blocked, the immediate effect is …",
+  "opts": [
+   "reduced filtration of blood",
+   "reduced reabsorption of glucose only",
+   "reduced absorption of water only",
+   "no effect"
+  ],
+  "ans": 0,
+  "diff": "h",
+  "hint": "First step.",
+  "exp": "Ultrafiltration fails.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-078",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A student finds that an enzyme works best at 37 °C and fails at 80 °C. The most likely reason is …",
+  "opts": [
+   "decrease in oxygen",
+   "increase in substrate",
+   "denaturation of the enzyme at high temperature",
+   "increase in pH"
+  ],
+  "ans": 2,
+  "diff": "h",
+  "hint": "Proteins.",
+  "exp": "Heat destroys structure.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-079",
+  "est": 80
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Xylem and phloem together form the vascular tissue.",
+  "r": "Xylem transports water and phloem transports food.",
+  "ans": 1,
+  "diff": "m",
+  "hint": "R describes functions, not why they together form vascular tissue.",
+  "exp": "Both true; R does not explain A.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-080",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the organ where bile is stored.",
+  "acc": [
+   "gall bladder",
+   "gallbladder"
+  ],
+  "ans": "gall bladder",
+  "diff": "e",
+  "hint": "Digestion.",
+  "exp": "Gall bladder.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-081",
+  "est": 70
  }
 ]

@@ -1227,5 +1227,98 @@
   "ref": "CBSE-style",
   "id": "S12-067",
   "est": 90
+ },
+ {
+  "type": "mcq",
+  "q": "The north pole of a compass needle points towards the Earth's geographic north because …",
+  "opts": [
+   "the Earth behaves like a magnet with its south pole in the north",
+   "the compass is attracted by the sun",
+   "the needle is heavy",
+   "magnetic poles are the same as geographic poles"
+  ],
+  "ans": 0,
+  "diff": "h",
+  "hint": "Earth's field.",
+  "exp": "Opposite poles attract.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-068",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following would increase the strength of an electromagnet?",
+  "opts": [
+   "Decrease turns",
+   "Decrease current",
+   "Use a copper core",
+   "Increase the number of turns and current"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Solenoid.",
+  "exp": "B ∝ nI.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-069",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "The principle of an electric generator is …",
+  "opts": [
+   "electromagnetic induction",
+   "chemical effect",
+   "magnetic effect of current",
+   "heating effect"
+  ],
+  "ans": 0,
+  "diff": "e",
+  "hint": "Faraday.",
+  "exp": "Induction.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-070",
+  "est": 50
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "A compass needle is deflected when a current is passed through a nearby wire.",
+  "r": "The current-carrying wire produces a magnetic field.",
+  "ans": 0,
+  "diff": "e",
+  "hint": "Oersted.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-071",
+  "est": 95
+ },
+ {
+  "type": "word",
+  "q": "Name the device that steps up or steps down AC voltage.",
+  "acc": [
+   "transformer"
+  ],
+  "ans": "transformer",
+  "diff": "e",
+  "hint": "Mutual induction.",
+  "exp": "Transformer.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-072",
+  "est": 70
  }
 ]

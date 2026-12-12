@@ -1807,5 +1807,100 @@
   "ref": "CBSE-style",
   "id": "S09-101",
   "est": 70
+ },
+ {
+  "type": "mcq",
+  "q": "An object 4 cm tall is placed 30 cm from a concave mirror of focal length 20 cm. The image is …",
+  "opts": [
+   "virtual and erect",
+   "at 15 cm",
+   "real, inverted and magnified, formed at 60 cm",
+   "real and diminished"
+  ],
+  "ans": 2,
+  "diff": "h",
+  "hint": "Mirror formula.",
+  "exp": "1/v = −1/20 + 1/30 gives v = −60 cm; m = −2.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-102",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A converging lens is used to focus the sun's rays on paper. The paper burns when it is placed …",
+  "opts": [
+   "at 2F",
+   "very far away",
+   "at the lens",
+   "at the focus"
+  ],
+  "ans": 3,
+  "diff": "e",
+  "hint": "Focal point.",
+  "exp": "Focus.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-103",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "Light travels from medium A to B and bends towards the normal. The speed of light in B is …",
+  "opts": [
+   "more than in A",
+   "less than in A",
+   "same",
+   "zero"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Optical density.",
+  "exp": "B is denser.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-104",
+  "est": 60
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "A concave lens cannot form a real image.",
+  "r": "A concave lens diverges the rays of light.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Diverging.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-105",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "What is the SI unit of focal length?",
+  "acc": [
+   "metre",
+   "meter",
+   "m"
+  ],
+  "ans": "metre",
+  "diff": "e",
+  "hint": "Length.",
+  "exp": "Metre.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-106",
+  "est": 70
  }
 ]

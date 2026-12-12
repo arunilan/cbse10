@@ -2154,5 +2154,121 @@
   "ref": "CBSE-style",
   "id": "S11-121",
   "est": 115
+ },
+ {
+  "type": "mcq",
+  "q": "Three resistors of 6 Ω each are connected in parallel. The equivalent resistance is …",
+  "opts": [
+   "6 Ω",
+   "3 Ω",
+   "2 Ω",
+   "18 Ω"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "1/R.",
+  "exp": "6/3 = 2.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-122",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "The unit of electrical energy used by electricity boards is …",
+  "opts": [
+   "ampere",
+   "watt",
+   "joule only",
+   "kWh"
+  ],
+  "ans": 3,
+  "diff": "e",
+  "hint": "Commercial.",
+  "exp": "kWh.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-123",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "A 100 W bulb is operated for 10 hours. The energy consumed is …",
+  "opts": [
+   "0.1 kWh",
+   "10 kWh",
+   "1 kWh",
+   "100 kWh"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "P×t.",
+  "exp": "0.1 × 10.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-124",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "If the temperature of a metallic conductor rises, its resistance …",
+  "opts": [
+   "decreases",
+   "increases",
+   "stays the same",
+   "becomes zero"
+  ],
+  "ans": 1,
+  "diff": "e",
+  "hint": "Collisions.",
+  "exp": "More vibration.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-125",
+  "est": 50
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Two bulbs of different wattages connected in parallel to the same supply have the same voltage across them.",
+  "r": "In parallel connection the potential difference across each branch is the same.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Parallel.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-126",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the material used to make fuse wires.",
+  "acc": [
+   "tin-lead alloy",
+   "lead-tin alloy",
+   "tin and lead",
+   "solder"
+  ],
+  "ans": "tin-lead alloy",
+  "diff": "m",
+  "hint": "Low melting point.",
+  "exp": "Alloy.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-127",
+  "est": 90
  }
 ]
