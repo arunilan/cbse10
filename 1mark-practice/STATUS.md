@@ -1,23 +1,23 @@
 # STATUS
 Target: 1000 per subject. Counts per chapter (PYQ / other).
 
-## Mathematics (Standard): 623 / 1000 · PYQ 31 · other 592
+## Mathematics (Standard): 1093 / 1000 · PYQ 31 · other 1062
 | Ch | Name | PYQ | Other |
 |---|---|---|---|
 | 1 | Real Numbers | 5 | 86 |
 | 2 | Polynomials | 2 | 92 |
 | 3 | Pair of Linear Equations | 2 | 81 |
 | 4 | Quadratic Equations | 1 | 89 |
-| 5 | Arithmetic Progressions | 1 | 30 |
-| 6 | Coordinate Geometry | 2 | 27 |
-| 7 | Triangles | 2 | 28 |
-| 8 | Circles | 0 | 22 |
-| 9 | Introduction to Trigonometry | 5 | 25 |
-| 10 | Applications of Trigonometry | 2 | 22 |
-| 11 | Areas Related to Circles | 2 | 24 |
-| 12 | Surface Areas and Volumes | 1 | 22 |
-| 13 | Statistics | 4 | 21 |
-| 14 | Probability | 2 | 23 |
+| 5 | Arithmetic Progressions | 1 | 88 |
+| 6 | Coordinate Geometry | 2 | 78 |
+| 7 | Triangles | 2 | 68 |
+| 8 | Circles | 0 | 68 |
+| 9 | Introduction to Trigonometry | 5 | 62 |
+| 10 | Applications of Trigonometry | 2 | 65 |
+| 11 | Areas Related to Circles | 2 | 67 |
+| 12 | Surface Areas and Volumes | 1 | 66 |
+| 13 | Statistics | 4 | 77 |
+| 14 | Probability | 2 | 75 |
 
 ## Science: 253 / 1000 · PYQ 15 · other 238
 | Ch | Name | PYQ | Other |
