@@ -56,7 +56,7 @@ Per chapter, from clean-correct answers (correct, no hint):
 
 ## 8. Progress storage
 - Saved in the browser (local storage) on the device. Works on iPad Safari. Safari can clear site data after about 7 days of non-use, or if history is cleared or Private Browsing is used; installing to the Home Screen reduces this risk.
-- Export / Import: a button saves a progress file; Import merges by timestamp per question (newest record wins), never overwriting newer results with older ones.
+- Backup tab offers: Download progress file, Copy progress as text, optional Share, and a manual-copy text box. Restore works from a chosen file or pasted text. No dependence on the share sheet or hidden file inputs, because those can hang on iPad Safari and in embedded previews. Import merges by timestamp per question (newest record wins), never overwriting newer results with older ones.
 - The home screen shows "last backed up" and prompts to save after a test.
 - Online sync (Supabase / Google Sheets) is a possible later step, not in scope now.
 - Student is identified by a simple code only; no personal details are stored.
