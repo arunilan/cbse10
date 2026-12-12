@@ -19,17 +19,17 @@ Target: 1000 per subject. Counts per chapter (PYQ / other).
 | 13 | Statistics | 4 | 21 |
 | 14 | Probability | 2 | 23 |
 
-## Science: 99 / 1000 · PYQ 15 · other 84
+## Science: 163 / 1000 · PYQ 15 · other 148
 | Ch | Name | PYQ | Other |
 |---|---|---|---|
 | 1 | Chemical Reactions | 1 | 21 |
 | 2 | Acids, Bases, Salts | 3 | 18 |
 | 3 | Metals and Non-metals | 0 | 14 |
 | 4 | Carbon Compounds | 3 | 20 |
-| 5 | Life Processes | 3 | 1 |
-| 6 | Control and Coordination | 1 | 1 |
-| 7 | How Organisms Reproduce | 0 | 1 |
-| 8 | Heredity | 0 | 1 |
+| 5 | Life Processes | 3 | 19 |
+| 6 | Control and Coordination | 1 | 17 |
+| 7 | How Organisms Reproduce | 0 | 16 |
+| 8 | Heredity | 0 | 16 |
 | 9 | Light | 0 | 2 |
 | 10 | Human Eye | 0 | 1 |
 | 11 | Electricity | 1 | 2 |
