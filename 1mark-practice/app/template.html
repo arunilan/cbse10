@@ -7,6 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="CBSE10 1-Mark">
 <meta name="theme-color" content="#1d4ed8">
+<meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <title>CBSE 10 · 1-Mark Practice</title>
 <style>
 :root{--bg:#f6f7fb;--card:#fff;--ink:#14213d;--mut:#5b6478;--line:#d9deea;--pri:#1d4ed8;--pri2:#e8efff;--ok:#0f9d58;--okbg:#e3f6ec;--bad:#d93025;--badbg:#fde8e6;--warn:#b26a00;--warnbg:#fff1d6}
@@ -65,7 +66,7 @@ table{width:100%;border-collapse:collapse;font-size:16px}th,td{padding:9px 6px;t
 <div id="test" class="hide"></div>
 <div id="modal" class="modal hide"></div>
 <script>
-window.BANK=/*BANK*/[];
+window.BANK=/*BANK*/[];window.BUILD=/*BUILD*/"dev";
 const CH={M:["","Real Numbers","Polynomials","Pair of Linear Equations","Quadratic Equations","Arithmetic Progressions","Coordinate Geometry","Triangles","Circles","Introduction to Trigonometry","Applications of Trigonometry","Areas Related to Circles","Surface Areas and Volumes","Statistics","Probability"],
 S:["","Chemical Reactions","Acids, Bases, Salts","Metals and Non-metals","Carbon Compounds","Life Processes","Control and Coordination","How Organisms Reproduce","Heredity","Light","Human Eye","Electricity","Magnetic Effects","Our Environment"]};
 const SUB={M:"Maths",S:"Science"};
@@ -89,7 +90,7 @@ function home(){
   const sub=cfg.sub,present=[...new Set(BANK.filter(q=>q.sub===sub).map(q=>q.ch))].sort((a,b)=>a-b);
   const c=counts(sub,cfg.chs.size?cfg.chs:null),avail=c.new+c.due;
   const bk=DB.lastBackup?new Date(DB.lastBackup).toLocaleDateString():"never";
-  let h=`<h1>1-Mark Practice</h1><div class="mut">CBSE Class 10 · ${BANK.length} questions in bank</div>
+  let h=`<h1>1-Mark Practice</h1><div class="mut">CBSE Class 10 · ${BANK.length} questions in bank · app version ${BUILD}</div>
   <div class="tabs"><button class="btn ${tab=="home"?"on":""}" onclick="tab='home';render()">Start test</button><button class="btn ${tab=="assess"?"on":""}" onclick="tab='assess';render()">Assessment</button><button class="btn ${tab=="backup"?"on":""}" onclick="tab='backup';render()">Backup</button></div>`;
   if(DB.since>=1&&tab!="backup")h+=`<div class="banner">${DB.since} test(s) since your last backup (${bk}). <a href="#" onclick="tab='backup';render();return false">Save progress file</a></div>`;
   if(tab=="assess")return h+assess();

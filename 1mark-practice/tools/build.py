@@ -63,7 +63,9 @@ def build_app(bank):
     tpl = open(f"{R}/app/template.html", encoding="utf-8").read()
     js = json.dumps(bank, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     assert "/*BANK*/[]" in tpl
-    out = tpl.replace("/*BANK*/[]", js)
+    import datetime
+    stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    out = tpl.replace("/*BANK*/[]", js).replace('/*BUILD*/"dev"', json.dumps(stamp))
     open(f"{R}/app/index.html", "w", encoding="utf-8").write(out)
     pub = os.path.join(os.path.dirname(R), "1marktest")  # published copy, repo-root folder 1marktest/
     os.makedirs(pub, exist_ok=True)
