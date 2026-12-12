@@ -134,7 +134,7 @@
   "unit": "m",
   "diff": "h",
   "hint": "Let the tree height be h. Write the two distances from the foot of the tree in terms of h.",
-  "exp": "Distances are h√3 and h/√3, whose difference is 40: 2h/√3 = 40, h = 20√3. River width = h√3 = 60 m (distance from the second point to the tree is 20).",
+  "exp": "Let the tree height be h. Distances from the foot of the tree: h√3 (at 30°) and h/√3 (at 60°). Their difference is 40: 2h/√3 = 40, so h = 20√3. The river is as wide as the first distance: h√3 = 60 m.",
   "calc": true,
   "sub": "M",
   "ch": 10,
