@@ -1169,5 +1169,216 @@
   "ref": "CBSE-style",
   "id": "S01-064",
   "est": 145
+ },
+ {
+  "type": "mcq",
+  "q": "A student adds zinc granules to copper sulphate solution and iron nails to zinc sulphate solution. She will see a change only in …",
+  "opts": [
+   "both test tubes",
+   "neither test tube",
+   "the first test tube",
+   "the second test tube"
+  ],
+  "ans": 2,
+  "diff": "h",
+  "hint": "Compare reactivity: Zn > Fe > Cu.",
+  "exp": "Zn displaces Cu, but Fe cannot displace the more reactive Zn.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-065",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A baker notices that a bright shiny copper-bottomed pan develops a black coating on heating in a flame. The coating is …",
+  "opts": [
+   "copper sulphate",
+   "copper carbonate",
+   "copper(II) oxide",
+   "soot only"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Copper heated in air.",
+  "exp": "2Cu + O₂ → 2CuO, which is black.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-066",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A chips packet is flushed with nitrogen. If the same packet is instead filled with air, the chips will become rancid faster because …",
+  "opts": [
+   "oxygen in air oxidises the fats and oils",
+   "nitrogen preserves the colour",
+   "air is heavier",
+   "air contains moisture only"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Role of oxygen.",
+  "exp": "Oxidation of oils causes rancidity.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-067",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Which observation would prove that a gas evolved in a reaction is hydrogen?",
+  "opts": [
+   "It turns moist red litmus blue",
+   "It burns with a pop sound near a flame",
+   "It relights a glowing splinter",
+   "It turns lime water milky"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Test for H₂.",
+  "exp": "Hydrogen burns with a pop.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-068",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "When ferrous sulphate crystals are heated, the colour changes from green to … and finally to …",
+  "opts": [
+   "white; brown",
+   "brown; green",
+   "blue; white",
+   "white; black"
+  ],
+  "ans": 0,
+  "diff": "h",
+  "hint": "First loss of water, then decomposition.",
+  "exp": "FeSO₄·7H₂O → FeSO₄ (white) → Fe₂O₃ (brown).",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-069",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A reaction in which 2 g of hydrogen combines with 16 g of oxygen shows that mass of water formed is …",
+  "opts": [
+   "18 g, as mass is conserved",
+   "16 g",
+   "14 g",
+   "less than 18 g"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Law of conservation of mass.",
+  "exp": "2 + 16 = 18 g.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-070",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following is both a combination and an exothermic reaction?",
+  "opts": [
+   "Decomposition of CaCO₃",
+   "Electrolysis of water",
+   "Burning of magnesium ribbon",
+   "Heating of FeSO₄"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Joins and releases heat.",
+  "exp": "2Mg + O₂ → 2MgO + heat.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-071",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "The reaction Pb₃O₄ + 4H₂ → 3Pb + 4H₂O shows that hydrogen is acting as a …",
+  "opts": [
+   "catalyst",
+   "oxidising agent",
+   "solvent",
+   "reducing agent"
+  ],
+  "ans": 3,
+  "diff": "h",
+  "hint": "H₂ takes the oxygen.",
+  "exp": "Hydrogen is oxidised to water.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-072",
+  "est": 80
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "An iron knife dipped in copper sulphate solution for some time gets a brownish coating while the blue solution fades.",
+  "r": "Iron is more reactive than copper and displaces it from its salt solution.",
+  "ans": 0,
+  "diff": "h",
+  "hint": "Displacement.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-073",
+  "est": 155
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "The reaction CaO + H₂O → Ca(OH)₂ is both a combination and an exothermic reaction.",
+  "r": "Heat is released when quicklime reacts with water.",
+  "ans": 1,
+  "diff": "h",
+  "hint": "Is R an explanation of 'combination'?",
+  "exp": "Both true; R explains only the exothermic part, not the combination part.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-074",
+  "est": 155
+ },
+ {
+  "type": "word",
+  "q": "Name the compound formed when carbon dioxide is passed through lime water for a long time? (formula of the soluble salt)",
+  "acc": [
+   "ca(hco3)2",
+   "calcium hydrogencarbonate",
+   "calcium bicarbonate"
+  ],
+  "ans": "ca(hco3)2",
+  "diff": "h",
+  "hint": "Milky turns clear.",
+  "exp": "Ca(HCO₃)₂.",
+  "sub": "S",
+  "ch": 1,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S01-075",
+  "est": 115
  }
 ]

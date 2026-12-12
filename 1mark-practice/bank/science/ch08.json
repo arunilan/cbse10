@@ -858,5 +858,175 @@
   "ref": "CBSE-style",
   "id": "S08-047",
   "est": 100
+ },
+ {
+  "type": "mcq",
+  "q": "A tall pea plant TT is crossed with a dwarf tt. In F₂, if 1200 plants are obtained, about how many are expected to be dwarf?",
+  "opts": [
+   "300",
+   "1200",
+   "600",
+   "900"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "1/4.",
+  "exp": "1200/4.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-048",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A woman with blood group O and a man with blood group AB can have children with blood groups …",
+  "opts": [
+   "A, B, AB or O",
+   "AB only",
+   "A or B only",
+   "O only"
+  ],
+  "ans": 2,
+  "diff": "h",
+  "hint": "Genotypes.",
+  "exp": "IᴼIᴼ × IᴬIᴮ → IᴬIᴼ or IᴮIᴼ.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-049",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A round yellow pea plant (RrYy) is self-crossed. The fraction of offspring that are wrinkled and green is …",
+  "opts": [
+   "1/16",
+   "1/4",
+   "3/16",
+   "9/16"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Double recessive.",
+  "exp": "rryy = 1/16.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-050",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "In a cross between Tt and Tt, the probability that an offspring is heterozygous is …",
+  "opts": [
+   "3/4",
+   "1",
+   "1/2",
+   "1/4"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Tt.",
+  "exp": "2 of 4.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-051",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following statements about sex determination in humans is correct?",
+  "opts": [
+   "Temperature decides",
+   "Mother decides",
+   "The egg decides",
+   "The sperm decides whether the child is a boy or a girl"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "XY.",
+  "exp": "The father's gamete.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-052",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A characteristic acquired during the lifetime of an individual …",
+  "opts": [
+   "is not inherited",
+   "is always inherited",
+   "changes DNA of germ cells",
+   "is dominant"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Lamarck.",
+  "exp": "Not passed.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-053",
+  "est": 60
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "F₂ progeny of a monohybrid cross shows a 3 : 1 phenotypic ratio.",
+  "r": "The dominant trait appears in 3/4 of the offspring.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Mendel.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-054",
+  "est": 120
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Two parents with a trait can have a child without the trait.",
+  "r": "The parents may be heterozygous carriers.",
+  "ans": 0,
+  "diff": "h",
+  "hint": "Recessive.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-055",
+  "est": 155
+ },
+ {
+  "type": "word",
+  "q": "What is the term for a gene pair with two identical alleles?",
+  "acc": [
+   "homozygous",
+   "homozygote"
+  ],
+  "ans": "homozygous",
+  "diff": "m",
+  "hint": "Genotype.",
+  "exp": "Homozygous.",
+  "sub": "S",
+  "ch": 8,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S08-056",
+  "est": 90
  }
 ]

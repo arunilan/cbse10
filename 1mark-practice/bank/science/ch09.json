@@ -1596,5 +1596,216 @@
   "ref": "CBSE-style",
   "id": "S09-090",
   "est": 70
+ },
+ {
+  "type": "mcq",
+  "q": "Rays parallel to the principal axis fall on a convex mirror. After reflection, they appear to come from …",
+  "opts": [
+   "a point in front of the mirror",
+   "infinity",
+   "the pole",
+   "a point behind the mirror"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Virtual focus.",
+  "exp": "Diverging.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-091",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A student sees a magnified, erect image of her face in a mirror held close. The mirror must be …",
+  "opts": [
+   "convex",
+   "none",
+   "plane",
+   "concave"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Shaving mirror.",
+  "exp": "Within focus.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-092",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A coin at the bottom of a glass of water appears to be raised. This is due to …",
+  "opts": [
+   "refraction",
+   "reflection",
+   "scattering",
+   "dispersion"
+  ],
+  "ans": 0,
+  "diff": "e",
+  "hint": "Apparent depth.",
+  "exp": "Light bends at surface.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-093",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "To get a real image twice the size of the object using a convex lens of focal length f, the object should be placed …",
+  "opts": [
+   "at 2f",
+   "between f and 2f",
+   "between f and the lens",
+   "beyond 2f"
+  ],
+  "ans": 1,
+  "diff": "h",
+  "hint": "Magnification.",
+  "exp": "Image beyond 2f.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-094",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A thin lens has power +5 D. Its focal length and nature are …",
+  "opts": [
+   "5 m, concave",
+   "5 cm, convex",
+   "20 cm, concave",
+   "20 cm, convex"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "P = 1/f.",
+  "exp": "+ means converging.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-095",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "If a ray goes from glass (n = 1.5) to air, then at the critical angle the angle of refraction is …",
+  "opts": [
+   "30°",
+   "45°",
+   "0°",
+   "90°"
+  ],
+  "ans": 3,
+  "diff": "h",
+  "hint": "Definition.",
+  "exp": "At critical angle r = 90°.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-096",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following is NOT true for a real image?",
+  "opts": [
+   "It is inverted",
+   "It can be obtained on a screen",
+   "It is formed by actual convergence of rays",
+   "It can be formed in a plane mirror"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Mirror.",
+  "exp": "Plane mirror gives virtual image.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-097",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A lens produces a magnification of −0.5. The image is …",
+  "opts": [
+   "virtual and diminished",
+   "real and enlarged",
+   "virtual and erect",
+   "real, inverted and diminished"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Sign.",
+  "exp": "Negative → inverted.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-098",
+  "est": 60
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "A concave mirror is used as a head-light reflector.",
+  "r": "The bulb is placed at the focus to give a parallel beam.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Reflector.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-099",
+  "est": 120
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "A convex lens is called a converging lens.",
+  "r": "It always converges a parallel beam to a point.",
+  "ans": 0,
+  "diff": "e",
+  "hint": "Convex.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-100",
+  "est": 95
+ },
+ {
+  "type": "word",
+  "q": "Name the type of lens used to correct hypermetropia.",
+  "acc": [
+   "convex",
+   "convex lens",
+   "converging lens"
+  ],
+  "ans": "convex",
+  "diff": "e",
+  "hint": "Eye defects.",
+  "exp": "Convex.",
+  "sub": "S",
+  "ch": 9,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S09-101",
+  "est": 70
  }
 ]

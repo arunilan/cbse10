@@ -1945,5 +1945,214 @@
   "ref": "CBSE-style",
   "id": "S11-110",
   "est": 90
+ },
+ {
+  "type": "mcq",
+  "q": "Two bulbs of 40 W and 100 W are rated 220 V. When connected in series to a 220 V supply …",
+  "opts": [
+   "both glow equally",
+   "the 100 W bulb glows brighter",
+   "neither glows",
+   "the 40 W bulb glows brighter"
+  ],
+  "ans": 3,
+  "diff": "h",
+  "hint": "Higher resistance.",
+  "exp": "R = V²/P is larger for the 40 W bulb, so I²R is more.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-111",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A wire is cut into 3 equal pieces and the pieces are connected in parallel. The equivalent resistance becomes …",
+  "opts": [
+   "same",
+   "3 times",
+   "1/3",
+   "1/9 of the original"
+  ],
+  "ans": 3,
+  "diff": "h",
+  "hint": "Each R/3; parallel of three.",
+  "exp": "(R/3)/3 = R/9.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-112",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A 2 kW heater is used for 2 hours daily. The energy used in 5 days is …",
+  "opts": [
+   "20 kWh",
+   "4 kWh",
+   "10 kWh",
+   "40 kWh"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "P×t.",
+  "exp": "2×2×5 = 20.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-113",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "The brightness of a bulb in a circuit decreases when a rheostat is adjusted. This shows that the current …",
+  "opts": [
+   "has increased",
+   "has decreased as the resistance increased",
+   "is zero",
+   "remains same"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Variable.",
+  "exp": "I = V/R.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-114",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "The electric fuse rated 5 A will blow when the current exceeds …",
+  "opts": [
+   "1 A",
+   "5 A",
+   "10 A",
+   "0.5 A"
+  ],
+  "ans": 1,
+  "diff": "e",
+  "hint": "Rating.",
+  "exp": "Safe limit.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-115",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "Which graph represents Ohm's law for a metallic conductor?",
+  "opts": [
+   "A curve",
+   "A vertical line",
+   "A horizontal line",
+   "A straight line through the origin in V–I graph"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Linear.",
+  "exp": "V ∝ I.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-116",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A battery supplies 2 A to a resistance for 5 min. The charge that flows is …",
+  "opts": [
+   "10 C",
+   "300 C",
+   "120 C",
+   "600 C"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Q = It.",
+  "exp": "2 × 300 = 600.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-117",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "An electric kettle labelled 220 V, 1100 W is used. Its resistance is …",
+  "opts": [
+   "20 Ω",
+   "5 Ω",
+   "44 Ω",
+   "50 Ω"
+  ],
+  "ans": 2,
+  "diff": "h",
+  "hint": "R = V²/P.",
+  "exp": "220²/1100 = 44.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-118",
+  "est": 80
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Series connection is not used for house wiring.",
+  "r": "If one appliance fails, all would stop working.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Domestic.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-119",
+  "est": 120
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "The thin wire has more resistance than the thick wire of the same material and length.",
+  "r": "Resistance is inversely proportional to the cross-sectional area.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "R = ρL/A.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-120",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the device used to maintain a constant potential difference across a component and measure current in a lab (with a rheostat).",
+  "acc": [
+   "ammeter"
+  ],
+  "ans": "ammeter",
+  "diff": "h",
+  "hint": "Current measurement.",
+  "exp": "Ammeter.",
+  "sub": "S",
+  "ch": 11,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S11-121",
+  "est": 115
  }
 ]

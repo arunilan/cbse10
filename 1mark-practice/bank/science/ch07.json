@@ -967,5 +967,174 @@
   "ref": "CBSE-style",
   "id": "S07-053",
   "est": 100
+ },
+ {
+  "type": "mcq",
+  "q": "A farmer wants to grow a banana plant that is identical to the parent. He should use …",
+  "opts": [
+   "seeds",
+   "vegetative propagation",
+   "pollination",
+   "spores"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Clones.",
+  "exp": "Asexual method.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-054",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A pollen grain falls on a stigma. The correct order of events is …",
+  "opts": [
+   "entry → fusion → germination",
+   "germination of the pollen tube → entry into the ovule → fusion of gametes",
+   "fusion → germination → entry",
+   "germination → fusion → entry"
+  ],
+  "ans": 1,
+  "diff": "h",
+  "hint": "Order.",
+  "exp": "Pollen tube reaches ovule and delivers male gametes.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-055",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following methods would NOT lead to genetic variation?",
+  "opts": [
+   "Sexual reproduction in humans",
+   "Fertilisation of an ovum by a sperm",
+   "Seed formation after cross-pollination",
+   "Budding in Hydra"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Parents.",
+  "exp": "Budding is asexual.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-056",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A couple wishes to delay pregnancy but also protect against infection. The most suitable method is …",
+  "opts": [
+   "condom",
+   "tubectomy",
+   "copper-T",
+   "oral pills"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Barrier.",
+  "exp": "Prevents STDs also.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-057",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A planarian cut into two pieces regenerates two organisms. This shows that …",
+  "opts": [
+   "it is sexual",
+   "regeneration is a type of asexual reproduction",
+   "pollination occurs",
+   "gametes form"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Regeneration.",
+  "exp": "Each piece develops.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-058",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "The embryo in humans receives nutrition from the mother through …",
+  "opts": [
+   "the amnion",
+   "the umbilicus only",
+   "the placenta",
+   "the oviduct"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Link.",
+  "exp": "Placenta.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-059",
+  "est": 60
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Offspring of sexually reproducing organisms show variation.",
+  "r": "Gametes are formed by meiosis, which shuffles genes.",
+  "ans": 0,
+  "diff": "h",
+  "hint": "Recombination.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-060",
+  "est": 155
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Yeast reproduces rapidly in a sugar-rich medium.",
+  "r": "Yeast reproduces by budding.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Asexual.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-061",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the male reproductive part of a flower that bears pollen grains.",
+  "acc": [
+   "anther"
+  ],
+  "ans": "anther",
+  "diff": "e",
+  "hint": "Stamen.",
+  "exp": "Anther.",
+  "sub": "S",
+  "ch": 7,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S07-062",
+  "est": 70
  }
 ]

@@ -1089,5 +1089,215 @@
   "ref": "CBSE-style",
   "id": "S02-059",
   "est": 145
+ },
+ {
+  "type": "mcq",
+  "q": "A student tests the pH of milk of magnesia and lemon juice. The values are most likely …",
+  "opts": [
+   "both about 7",
+   "about 2 and 10",
+   "about 10 and about 2",
+   "both about 13"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Base and acid.",
+  "exp": "Milk of magnesia is basic, lemon juice acidic.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-060",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A gardener finds hydrangea flowers turn blue in acidic soil and pink in basic soil. To get pink flowers, he should add …",
+  "opts": [
+   "slaked lime to the soil",
+   "vinegar",
+   "citric acid",
+   "dilute sulphuric acid"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Raise the pH.",
+  "exp": "Slaked lime is basic.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-061",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Dilute HCl is added to a test tube of sodium carbonate and the gas passed through lime water. The lime water first turns milky and then clear on passing excess gas because …",
+  "opts": [
+   "calcium chloride is formed",
+   "the gas escapes",
+   "calcium oxide is formed",
+   "soluble calcium hydrogencarbonate is formed"
+  ],
+  "ans": 3,
+  "diff": "h",
+  "hint": "CaCO₃ + CO₂ + H₂O.",
+  "exp": "CaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-062",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following will give a salt solution with pH greater than 7?",
+  "opts": [
+   "Sodium carbonate in water",
+   "Sodium chloride in water",
+   "Potassium nitrate in water",
+   "Ammonium chloride in water"
+  ],
+  "ans": 0,
+  "diff": "h",
+  "hint": "Strong base + weak acid.",
+  "exp": "Na₂CO₃ is basic.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-063",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A solution X turns blue litmus red and gives a brisk effervescence with NaHCO₃. X could be …",
+  "opts": [
+   "ethanol",
+   "sodium hydroxide",
+   "ethanoic acid",
+   "glucose solution"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Acid test.",
+  "exp": "Acids release CO₂ from carbonates.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-064",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Why is plaster of Paris stored in a moisture-proof container?",
+  "opts": [
+   "It sets to gypsum on contact with moisture",
+   "It turns blue",
+   "It becomes a liquid",
+   "It evaporates"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Reaction with water.",
+  "exp": "CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-065",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "When a few drops of acid are added to a tube of NaOH containing phenolphthalein, the pink colour disappears because …",
+  "opts": [
+   "the solution becomes neutral",
+   "the base becomes acid-forming only",
+   "the base is removed",
+   "the indicator breaks down"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Neutralisation.",
+  "exp": "pH falls below 8.2.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-066",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A solution has pH 1. Its [H⁺] is how many times that of a solution of pH 3?",
+  "opts": [
+   "2",
+   "1000",
+   "100",
+   "10"
+  ],
+  "ans": 2,
+  "diff": "h",
+  "hint": "Two units.",
+  "exp": "10² = 100 times.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-067",
+  "est": 80
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "A solution of pH 5 is diluted tenfold. Its pH becomes 6.",
+  "r": "On dilution [H⁺] becomes one-tenth.",
+  "ans": 0,
+  "diff": "h",
+  "hint": "pH scale.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-068",
+  "est": 155
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Antacids are not taken in large amounts.",
+  "r": "Excess of a base can make the stomach contents too alkaline.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Overdosing.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-069",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the salt that is used to remove permanent hardness and whose formula is Na₂CO₃·10H₂O.",
+  "acc": [
+   "washing soda",
+   "sodium carbonate decahydrate"
+  ],
+  "ans": "washing soda",
+  "diff": "m",
+  "hint": "Hydrated.",
+  "exp": "Washing soda.",
+  "sub": "S",
+  "ch": 2,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S02-070",
+  "est": 90
  }
 ]

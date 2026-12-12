@@ -933,5 +933,196 @@
   "ref": "CBSE-style",
   "id": "S13-051",
   "est": 100
+ },
+ {
+  "type": "mcq",
+  "q": "In the food chain grass → insect → frog → snake, if the DDT concentration in grass is 1 unit, the highest concentration is expected in the …",
+  "opts": [
+   "frog",
+   "grass",
+   "insect",
+   "snake"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Biomagnification.",
+  "exp": "Top.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-052",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "If all the decomposers in an ecosystem were removed, the likely result would be …",
+  "opts": [
+   "accumulation of dead matter and loss of nutrient recycling",
+   "no change",
+   "more producers",
+   "more oxygen"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Role.",
+  "exp": "Nutrients locked.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-053",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A farmer burns paddy stubble in the field. The most serious environmental effect is …",
+  "opts": [
+   "ozone formation in the stratosphere",
+   "greater rainfall",
+   "air pollution with smoke and CO₂",
+   "higher soil fertility only"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Pollution.",
+  "exp": "Smoke, CO₂.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-054",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A forest in which tigers have been removed will show …",
+  "opts": [
+   "fall in herbivores",
+   "rise in producers",
+   "no change",
+   "a rise in herbivores and overgrazing"
+  ],
+  "ans": 3,
+  "diff": "h",
+  "hint": "Balance.",
+  "exp": "Population changes.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-055",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "The 10% law implies that a food chain cannot have many trophic levels because …",
+  "opts": [
+   "producers are few",
+   "animals are scarce",
+   "very little energy is left at higher levels",
+   "decomposers consume it"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Energy.",
+  "exp": "Lost as heat.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-056",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following contributes least to reduction of non-biodegradable waste?",
+  "opts": [
+   "Using cloth bags",
+   "Burning plastics in the open",
+   "Recycling",
+   "Reusing containers"
+  ],
+  "ans": 1,
+  "diff": "e",
+  "hint": "3Rs.",
+  "exp": "Burning pollutes.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-057",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "A pond ecosystem has algae, small fish, big fish and bacteria. The bacteria are …",
+  "opts": [
+   "decomposers",
+   "secondary consumers",
+   "primary consumers",
+   "producers"
+  ],
+  "ans": 0,
+  "diff": "e",
+  "hint": "Role.",
+  "exp": "Decomposers.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-058",
+  "est": 50
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Top carnivores are fewer in number.",
+  "r": "Energy available at higher trophic levels is much less.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Pyramid.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-059",
+  "est": 120
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Using paper bags is better than plastic bags.",
+  "r": "Paper is biodegradable.",
+  "ans": 0,
+  "diff": "e",
+  "hint": "Waste.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-060",
+  "est": 95
+ },
+ {
+  "type": "word",
+  "q": "Name the term for the increase in concentration of toxic chemicals along a food chain.",
+  "acc": [
+   "biomagnification",
+   "bioaccumulation",
+   "biological magnification"
+  ],
+  "ans": "biomagnification",
+  "diff": "m",
+  "hint": "DDT.",
+  "exp": "Biomagnification.",
+  "sub": "S",
+  "ch": 13,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S13-061",
+  "est": 90
  }
 ]

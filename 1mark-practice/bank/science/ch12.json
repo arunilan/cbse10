@@ -1016,5 +1016,216 @@
   "ref": "CBSE-style",
   "id": "S12-056",
   "est": 70
+ },
+ {
+  "type": "mcq",
+  "q": "A current-carrying wire is placed perpendicular to a magnetic field. If the current is reversed, the force …",
+  "opts": [
+   "reverses direction",
+   "is zero",
+   "doubles",
+   "is unchanged"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Left hand.",
+  "exp": "Force reverses.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-057",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "In a DC motor, if the number of turns of the coil is increased, the speed …",
+  "opts": [
+   "decreases",
+   "does not change",
+   "becomes zero",
+   "increases"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Torque.",
+  "exp": "More force.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-058",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A coil is connected to a galvanometer. When a bar magnet is moved into the coil, the needle deflects. The deflection becomes zero when …",
+  "opts": [
+   "the magnet is reversed",
+   "the magnet is at rest in the coil",
+   "the coil is rotated",
+   "the magnet is moving faster"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Induction.",
+  "exp": "No change in flux.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-059",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "The role of the split ring in a motor is to …",
+  "opts": [
+   "increase the voltage",
+   "reduce friction",
+   "reverse the current every half rotation",
+   "stop the rotation"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Commutator.",
+  "exp": "Keeps torque in same sense.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-060",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "The magnetic field is strongest where the field lines are …",
+  "opts": [
+   "parallel only",
+   "farthest apart",
+   "closest together",
+   "straight"
+  ],
+  "ans": 2,
+  "diff": "e",
+  "hint": "Density.",
+  "exp": "Crowding.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-061",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following is NOT a source of a magnetic field?",
+  "opts": [
+   "A stationary charge",
+   "A current-carrying wire",
+   "A moving charge",
+   "A bar magnet"
+  ],
+  "ans": 0,
+  "diff": "h",
+  "hint": "Moving charges.",
+  "exp": "Stationary charge has none.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-062",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A fuse is connected to the …",
+  "opts": [
+   "live wire",
+   "neutral wire",
+   "all wires",
+   "earth wire"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Safety.",
+  "exp": "Live wire.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-063",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A transformer works only on …",
+  "opts": [
+   "direct current",
+   "alternating current",
+   "both AC and DC",
+   "neither"
+  ],
+  "ans": 1,
+  "diff": "h",
+  "hint": "Changing flux.",
+  "exp": "AC.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-064",
+  "est": 80
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "An electric motor can be reversed by reversing the current.",
+  "r": "The force on a conductor depends on the direction of the current.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Left hand.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-065",
+  "est": 120
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "The earth wire is connected to the metal body of appliances.",
+  "r": "It provides a low resistance path for leakage current.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Safety.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-066",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the effect due to which a current-carrying conductor in a magnetic field experiences a force.",
+  "acc": [
+   "motor effect",
+   "magnetic effect",
+   "force on current"
+  ],
+  "ans": "motor effect",
+  "diff": "m",
+  "hint": "Left hand rule.",
+  "exp": "Motor effect.",
+  "sub": "S",
+  "ch": 12,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S12-067",
+  "est": 90
  }
 ]

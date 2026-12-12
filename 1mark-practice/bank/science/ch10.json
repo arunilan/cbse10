@@ -952,5 +952,195 @@
   "ref": "CBSE-style",
   "id": "S10-052",
   "est": 145
+ },
+ {
+  "type": "mcq",
+  "q": "A student cannot read the board from the last bench but can read a book comfortably. He should use …",
+  "opts": [
+   "a concave lens",
+   "a bifocal convex lens",
+   "a convex lens",
+   "a plane glass"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Myopia.",
+  "exp": "Concave.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-053",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Colour of the sky at noon is blue, but the sun looks white because …",
+  "opts": [
+   "red is absorbed",
+   "the sun is white",
+   "only a small fraction of blue is scattered out and the rest reaches directly",
+   "blue is absorbed"
+  ],
+  "ans": 2,
+  "diff": "h",
+  "hint": "Scattering.",
+  "exp": "Direct beam has all colours.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-054",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "Why does a star appear to twinkle while a planet does not?",
+  "opts": [
+   "Planets are brighter",
+   "Stars are bigger",
+   "The star is a point source, planets are extended sources",
+   "Planets emit more light"
+  ],
+  "ans": 2,
+  "diff": "h",
+  "hint": "Atmospheric refraction.",
+  "exp": "Averaging.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-055",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "When white light passes through a glass slab with parallel faces, it …",
+  "opts": [
+   "becomes red",
+   "emerges as white light with a lateral shift",
+   "splits into colours",
+   "gets absorbed"
+  ],
+  "ans": 1,
+  "diff": "h",
+  "hint": "Slab.",
+  "exp": "Dispersion cancels.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-056",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A person who has had cataract surgery loses the eye lens. Which defect would be noticed most?",
+  "opts": [
+   "Difficulty in accommodation",
+   "Colour blindness",
+   "Night blindness",
+   "Squint"
+  ],
+  "ans": 0,
+  "diff": "h",
+  "hint": "Lens.",
+  "exp": "Cannot change focal length.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-057",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "If the ciliary muscles relax, the lens becomes …",
+  "opts": [
+   "thicker",
+   "opaque",
+   "thinner and the focal length increases",
+   "smaller"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Distant objects.",
+  "exp": "Thin.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-058",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following is true about the eyeball in myopia?",
+  "opts": [
+   "It is shortened",
+   "It has a smaller pupil",
+   "It has no lens",
+   "It is elongated"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Image falls short.",
+  "exp": "Eyeball too long.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-059",
+  "est": 60
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "A rainbow is seen after a shower when the sun shines.",
+  "r": "Water droplets act as tiny prisms.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Dispersion.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-060",
+  "est": 120
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Danger signal lights are red.",
+  "r": "Red light is least scattered by fog and smoke.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Visibility.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-061",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the phenomenon due to which the sun is seen a few minutes before actual sunrise.",
+  "acc": [
+   "atmospheric refraction",
+   "refraction"
+  ],
+  "ans": "atmospheric refraction",
+  "diff": "m",
+  "hint": "Bent rays.",
+  "exp": "Atmospheric refraction.",
+  "sub": "S",
+  "ch": 10,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S10-062",
+  "est": 90
  }
 ]

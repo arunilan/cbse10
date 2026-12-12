@@ -988,5 +988,195 @@
   "ref": "CBSE-style",
   "id": "S06-054",
   "est": 145
+ },
+ {
+  "type": "mcq",
+  "q": "A child touches a hot object and pulls away before feeling pain. Which part decides the action first?",
+  "opts": [
+   "Eyes",
+   "Cerebrum",
+   "Spinal cord",
+   "Cerebellum"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Reflex.",
+  "exp": "Spinal cord.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-055",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A plant placed near a window grows bending toward the window. The hormone concentration will be highest on the …",
+  "opts": [
+   "side away from the window",
+   "tip of the root",
+   "leaf",
+   "side near the window"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Auxin.",
+  "exp": "Auxin moves to the shaded side.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-056",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "If the pancreas of a person does not secrete enough insulin, which test result is expected?",
+  "opts": [
+   "Low blood glucose",
+   "Low pulse",
+   "High blood glucose",
+   "High blood pressure"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Diabetes.",
+  "exp": "High glucose.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-057",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "The stimulus for the secretion of insulin is …",
+  "opts": [
+   "sight of food",
+   "a high blood sugar level",
+   "stress",
+   "a low blood sugar level"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Feedback.",
+  "exp": "High sugar triggers insulin.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-058",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A person has damaged cerebellum. Which activity will be affected most?",
+  "opts": [
+   "Sleeping",
+   "Riding a bicycle",
+   "Heartbeat",
+   "Memory"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Coordination.",
+  "exp": "Cerebellum.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-059",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Why do we feel a sudden heartbeat increase when frightened?",
+  "opts": [
+   "Thyroxine rises slowly",
+   "Adrenaline is released into the blood",
+   "Oestrogen is released",
+   "Insulin is released"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Emergency hormone.",
+  "exp": "Adrenaline.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-060",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following is correct about the nervous and the endocrine systems?",
+  "opts": [
+   "Nervous responses are faster but shorter-lasting",
+   "Nervous responses are chemical only",
+   "Endocrine is faster",
+   "Both act equally fast"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Compare.",
+  "exp": "Electrical signals are quick.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-061",
+  "est": 60
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Growth of a shoot toward light is advantageous to a plant.",
+  "r": "It enables it to receive more light for photosynthesis.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Phototropism.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-062",
+  "est": 120
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "The brain is protected by the cranium and cerebrospinal fluid.",
+  "r": "The brain is a delicate organ.",
+  "ans": 0,
+  "diff": "e",
+  "hint": "Protection.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-063",
+  "est": 95
+ },
+ {
+  "type": "word",
+  "q": "Name the hormone that is called the emergency hormone.",
+  "acc": [
+   "adrenaline",
+   "epinephrine"
+  ],
+  "ans": "adrenaline",
+  "diff": "e",
+  "hint": "Stress.",
+  "exp": "Adrenaline.",
+  "sub": "S",
+  "ch": 6,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S06-064",
+  "est": 70
  }
 ]

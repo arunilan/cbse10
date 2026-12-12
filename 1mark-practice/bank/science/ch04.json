@@ -1131,5 +1131,218 @@
   "ref": "CBSE-style",
   "id": "S04-062",
   "est": 120
+ },
+ {
+  "type": "mcq",
+  "q": "A compound burns with a sooty flame and decolourises bromine water. It is …",
+  "opts": [
+   "ionic",
+   "an alcohol only",
+   "saturated",
+   "unsaturated"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "C=C.",
+  "exp": "Unsaturated hydrocarbon.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-063",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Which pair are structural isomers?",
+  "opts": [
+   "Propane and propene",
+   "Butane and 2-methylpropane",
+   "Methanol and ethanol",
+   "Ethane and ethene"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Same formula.",
+  "exp": "Both C₄H₁₀.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-064",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A student finds that one liquid mixes with water and turns acidified dichromate green, while another liquid does not mix. The first is most likely …",
+  "opts": [
+   "ethanol",
+   "ethane",
+   "paraffin",
+   "hexane"
+  ],
+  "ans": 0,
+  "diff": "h",
+  "hint": "Oxidation.",
+  "exp": "Cr₂O₇²⁻ is reduced to green Cr³⁺.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-065",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A soap solution is tested with 1 mL each of distilled water and hard water. Which will give less foam?",
+  "opts": [
+   "Hard water",
+   "Neither forms foam",
+   "Both equal",
+   "Distilled water"
+  ],
+  "ans": 0,
+  "diff": "e",
+  "hint": "Scum.",
+  "exp": "Ca²⁺ and Mg²⁺ form scum.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-066",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "The reaction of ethanol with sodium produces …",
+  "opts": [
+   "oxygen",
+   "ethene",
+   "hydrogen gas and sodium ethoxide",
+   "carbon dioxide"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Active metal reaction.",
+  "exp": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-067",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Ethanol is heated with excess conc. H₂SO₄ at 443 K. The product is …",
+  "opts": [
+   "ethanoic acid",
+   "ethyl ethanoate",
+   "ethane",
+   "ethene"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Dehydration.",
+  "exp": "C₂H₅OH → C₂H₄ + H₂O.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-068",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Which statement correctly explains why diamond and graphite have different properties?",
+  "opts": [
+   "Different atomic numbers",
+   "Different number of electrons",
+   "Different arrangement of carbon atoms",
+   "Different elements"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Allotropes.",
+  "exp": "Both carbon.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-069",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A vegetable oil is converted to ghee by …",
+  "opts": [
+   "adding oxygen",
+   "adding hydrogen in the presence of nickel",
+   "adding water",
+   "removing carbon"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Hydrogenation.",
+  "exp": "Unsaturated → saturated.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-070",
+  "est": 60
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Ethanoic acid is a weak acid.",
+  "r": "It ionises only partially in water.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Weak acid.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-071",
+  "est": 120
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Cooking gas has a smell although LPG is odourless.",
+  "r": "A foul-smelling substance (ethanethiol) is added to detect leaks.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Safety.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-072",
+  "est": 120
+ },
+ {
+  "type": "word",
+  "q": "Name the reagent used to distinguish ethanol from ethanoic acid by the evolution of CO₂.",
+  "acc": [
+   "sodium carbonate",
+   "sodium hydrogencarbonate",
+   "sodium bicarbonate",
+   "nahco3",
+   "na2co3"
+  ],
+  "ans": "sodium carbonate",
+  "diff": "h",
+  "hint": "Effervescence.",
+  "exp": "Carbonates react with acids.",
+  "sub": "S",
+  "ch": 4,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S04-073",
+  "est": 115
  }
 ]

@@ -1169,5 +1169,215 @@
   "ref": "CBSE-style",
   "id": "S05-064",
   "est": 120
+ },
+ {
+  "type": "mcq",
+  "q": "A potted plant is kept in a dark room for 2 days and then placed in sunlight for 4 hours. A leaf tested with iodine will …",
+  "opts": [
+   "turn colourless",
+   "stay brown",
+   "turn blue-black",
+   "turn red"
+  ],
+  "ans": 2,
+  "diff": "m",
+  "hint": "Starch.",
+  "exp": "Photosynthesis resumes in light.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-065",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A person with a damaged left ventricle will have the most difficulty in …",
+  "opts": [
+   "pumping oxygenated blood to the body",
+   "filtering urine",
+   "absorbing glucose",
+   "sending blood to the lungs"
+  ],
+  "ans": 0,
+  "diff": "h",
+  "hint": "Left ventricle.",
+  "exp": "It pumps through the aorta.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-066",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A leaf from a variegated plant (green and white patches) is tested for starch after sunlight exposure. Starch is found only in …",
+  "opts": [
+   "white patches",
+   "both equally",
+   "neither",
+   "green patches"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Chlorophyll.",
+  "exp": "Photosynthesis occurs only in green patches.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-067",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "The correct sequence of the path of air in respiration is …",
+  "opts": [
+   "nostrils → pharynx → larynx → trachea → bronchi → alveoli",
+   "larynx → alveoli → trachea",
+   "pharynx → nostrils → larynx",
+   "nostrils → trachea → pharynx → bronchi"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Respiratory path.",
+  "exp": "Standard path.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-068",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "A yeast culture is placed in a closed flask with sugar. A balloon on top inflates because of …",
+  "opts": [
+   "carbon dioxide",
+   "hydrogen",
+   "nitrogen",
+   "oxygen"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Fermentation.",
+  "exp": "CO₂.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-069",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "In the nephron, which substance is NOT filtered in the glomerulus normally?",
+  "opts": [
+   "Salts",
+   "Urea",
+   "Blood cells and large proteins",
+   "Glucose"
+  ],
+  "ans": 2,
+  "diff": "h",
+  "hint": "Filter.",
+  "exp": "Too large.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-070",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A man climbs a mountain and gets tired quickly because the …",
+  "opts": [
+   "air has less oxygen",
+   "air is warmer",
+   "pressure is higher",
+   "gravity is stronger"
+  ],
+  "ans": 0,
+  "diff": "e",
+  "hint": "Altitude.",
+  "exp": "Oxygen supply is lower.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-071",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "Which statement explains why plants have a lower rate of gaseous exchange than animals?",
+  "opts": [
+   "Plants have lungs",
+   "Plants do not respire",
+   "Plants have lower energy demands",
+   "Plants have no cells"
+  ],
+  "ans": 2,
+  "diff": "h",
+  "hint": "Compare.",
+  "exp": "Fewer active tissues.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-072",
+  "est": 80
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Capillaries have walls that are only one cell thick.",
+  "r": "This allows exchange of materials between blood and tissues.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Thin.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-073",
+  "est": 120
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Birds and mammals need a double circulation.",
+  "r": "They require a high amount of energy to maintain body temperature.",
+  "ans": 0,
+  "diff": "h",
+  "hint": "Warm-blooded.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-074",
+  "est": 155
+ },
+ {
+  "type": "word",
+  "q": "Name the pigment-containing cells that open and close stomata.",
+  "acc": [
+   "guard cells",
+   "guard cell"
+  ],
+  "ans": "guard cells",
+  "diff": "e",
+  "hint": "Stomata.",
+  "exp": "Guard cells.",
+  "sub": "S",
+  "ch": 5,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S05-075",
+  "est": 70
  }
 ]

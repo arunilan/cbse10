@@ -970,5 +970,233 @@
   "ref": "CBSE-style",
   "id": "S03-053",
   "est": 145
+ },
+ {
+  "type": "mcq",
+  "q": "A shiny metal X reacts with cold water slowly giving a gas that burns with a pop, and its oxide dissolves in water to form a basic solution. X is most likely …",
+  "opts": [
+   "gold",
+   "copper",
+   "calcium",
+   "sulphur"
+  ],
+  "ans": 2,
+  "diff": "h",
+  "hint": "Reactive metal.",
+  "exp": "Calcium reacts slowly with cold water.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-054",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "Metal M is placed in solutions of ZnSO₄ and CuSO₄ and deposits only on the copper sulphate. The correct order of reactivity is …",
+  "opts": [
+   "Cu > M > Zn",
+   "Zn > M > Cu",
+   "M > Zn > Cu",
+   "Zn > Cu > M"
+  ],
+  "ans": 1,
+  "diff": "h",
+  "hint": "Displacement.",
+  "exp": "M displaces Cu but not Zn.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-055",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A metal is found in nature in free state. It is most likely …",
+  "opts": [
+   "gold",
+   "sodium",
+   "aluminium",
+   "potassium"
+  ],
+  "ans": 0,
+  "diff": "e",
+  "hint": "Least reactive.",
+  "exp": "Gold.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-056",
+  "est": 50
+ },
+ {
+  "type": "mcq",
+  "q": "Why is it difficult to extract sodium by reducing its oxide with carbon?",
+  "opts": [
+   "Carbon is expensive",
+   "Sodium has a much greater affinity for oxygen than carbon",
+   "Sodium oxide is a gas",
+   "Sodium is a non-metal"
+  ],
+  "ans": 1,
+  "diff": "h",
+  "hint": "Reactivity series.",
+  "exp": "Carbon is not a strong enough reducing agent.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-057",
+  "est": 80
+ },
+ {
+  "type": "mcq",
+  "q": "A copper coin kept in a silver nitrate solution turns the solution …",
+  "opts": [
+   "colourless",
+   "green",
+   "red",
+   "blue, with a grey deposit on the coin"
+  ],
+  "ans": 3,
+  "diff": "m",
+  "hint": "Cu displaces Ag.",
+  "exp": "Cu²⁺ is blue; Ag deposits.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-058",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "When dilute HCl is added to a metal oxide MO, the oxide dissolves. MO could also dissolve in NaOH. It is therefore …",
+  "opts": [
+   "neutral",
+   "amphoteric",
+   "acidic",
+   "basic only"
+  ],
+  "ans": 1,
+  "diff": "m",
+  "hint": "Reacts with both.",
+  "exp": "ZnO, Al₂O₃.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-059",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Why are the ends of electrical wires coated with copper rather than iron?",
+  "opts": [
+   "Copper is a better conductor and does not rust easily",
+   "Copper is lighter",
+   "Iron is brittle",
+   "Iron is more expensive"
+  ],
+  "ans": 0,
+  "diff": "m",
+  "hint": "Properties.",
+  "exp": "Low resistivity.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-060",
+  "est": 60
+ },
+ {
+  "type": "mcq",
+  "q": "Which pair will conduct electricity in the molten state but not as solids?",
+  "opts": [
+   "C(graphite) and Al",
+   "NaCl and MgO",
+   "Cu and Fe",
+   "Diamond and sulphur"
+  ],
+  "ans": 1,
+  "diff": "h",
+  "hint": "Ionic.",
+  "exp": "Ions become free only when molten.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-061",
+  "est": 80
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Aluminium foil does not rust like iron.",
+  "r": "Aluminium forms a protective oxide layer.",
+  "ans": 0,
+  "diff": "m",
+  "hint": "Self-protection.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-062",
+  "est": 120
+ },
+ {
+  "type": "ar",
+  "q": null,
+  "a": "Copper ore can be reduced to metal by carbon but sodium ore cannot.",
+  "r": "Carbon is more reactive than copper but less than sodium.",
+  "ans": 0,
+  "diff": "h",
+  "hint": "Reactivity series.",
+  "exp": "R explains A.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-063",
+  "est": 155
+ },
+ {
+  "type": "word",
+  "q": "Name the alloy of copper and tin.",
+  "acc": [
+   "bronze"
+  ],
+  "ans": "bronze",
+  "diff": "e",
+  "hint": "Alloy.",
+  "exp": "Bronze.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-064",
+  "est": 70
+ },
+ {
+  "type": "word",
+  "q": "Name the reducing agent in the extraction of zinc from zinc oxide.",
+  "acc": [
+   "carbon",
+   "coke",
+   "c"
+  ],
+  "ans": "carbon",
+  "diff": "m",
+  "hint": "Reduction.",
+  "exp": "Carbon.",
+  "sub": "S",
+  "ch": 3,
+  "src": "CBSE-style",
+  "ref": "CBSE-style",
+  "id": "S03-065",
+  "est": 90
  }
 ]

@@ -2,7 +2,7 @@
 Format: id [diff·source·conf] question | options | ans | hint | exp | ref. diff e/m/h are estimated.
 
 
-## Ch1 Chemical Reactions (64)
+## Ch1 Chemical Reactions (75)
 - S01-001 [e·PYQ·low] When barium chloride solution is added to sodium sulphate solution, an insoluble product forms. This reaction is a | A) combination reaction B) decomposition reaction C) displacement reaction D) double displacement reaction | D | Two compounds swap partners. | BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl exchanges ions: double displacement. | CBSE 2025 · Science Compartment · Q5
 - S01-002 [e·CBSE-style·-] The reaction Fe + CuSO₄ → FeSO₄ + Cu is an example of a | A) combination reaction B) decomposition reaction C) displacement reaction D) double displacement reaction | C | One element replaces another in a compound. | Iron displaces copper from its salt solution. | CBSE-style
 - S01-003 [m·CBSE-style·-] When propane (C₃H₈) burns completely, the balanced equation is C₃H₈ + x O₂ → 3CO₂ + 4H₂O. The value of x is | A) 3 B) 4 C) 5 D) 7 | C | Count the oxygen atoms on the right side. | Right side: 3×2 + 4 = 10 O atoms, so x = 5. | CBSE-style
@@ -67,8 +67,19 @@ Format: id [diff·source·conf] question | options | ans | hint | exp | ref. dif
 - S01-062 [m·CBSE-style·-] A student collects 60 mL of gas at the cathode during electrolysis of water. What volume of gas, in mL, collects at the anode? | typed | 30 mL | H₂ : O₂ = 2 : 1. | Anode gas is O₂ = 60/2 = 30 mL. | CBSE-style
 - S01-063 [m·CBSE-style·-] When 12 g of carbon burns in excess oxygen, 44 g of CO₂ is formed. What mass of oxygen in g was consumed? | typed | 32 g | Conservation of mass. | 44 − 12 = 32 g. | CBSE-style
 - S01-064 [h·CBSE-style·-] In the reaction 2H₂ + O₂ → 2H₂O, how many grams of water form from 4 g of H₂ and 32 g of O₂ (complete reaction)? | typed | 36 g | 4 g H₂ needs 32 g O₂. | Total mass is conserved: 4 + 32 = 36 g. | CBSE-style
+- S01-065 [h·CBSE-style·-] A student adds zinc granules to copper sulphate solution and iron nails to zinc sulphate solution. She will see a change only in … | A) both test tubes B) neither test tube C) the first test tube D) the second test tube | C | Compare reactivity: Zn > Fe > Cu. | Zn displaces Cu, but Fe cannot displace the more reactive Zn. | CBSE-style
+- S01-066 [m·CBSE-style·-] A baker notices that a bright shiny copper-bottomed pan develops a black coating on heating in a flame. The coating is … | A) copper sulphate B) copper carbonate C) copper(II) oxide D) soot only | C | Copper heated in air. | 2Cu + O₂ → 2CuO, which is black. | CBSE-style
+- S01-067 [m·CBSE-style·-] A chips packet is flushed with nitrogen. If the same packet is instead filled with air, the chips will become rancid faster because … | A) oxygen in air oxidises the fats and oils B) nitrogen preserves the colour C) air is heavier D) air contains moisture only | A | Role of oxygen. | Oxidation of oils causes rancidity. | CBSE-style
+- S01-068 [m·CBSE-style·-] Which observation would prove that a gas evolved in a reaction is hydrogen? | A) It turns moist red litmus blue B) It burns with a pop sound near a flame C) It relights a glowing splinter D) It turns lime water milky | B | Test for H₂. | Hydrogen burns with a pop. | CBSE-style
+- S01-069 [h·CBSE-style·-] When ferrous sulphate crystals are heated, the colour changes from green to … and finally to … | A) white; brown B) brown; green C) blue; white D) white; black | A | First loss of water, then decomposition. | FeSO₄·7H₂O → FeSO₄ (white) → Fe₂O₃ (brown). | CBSE-style
+- S01-070 [m·CBSE-style·-] A reaction in which 2 g of hydrogen combines with 16 g of oxygen shows that mass of water formed is … | A) 18 g, as mass is conserved B) 16 g C) 14 g D) less than 18 g | A | Law of conservation of mass. | 2 + 16 = 18 g. | CBSE-style
+- S01-071 [m·CBSE-style·-] Which of the following is both a combination and an exothermic reaction? | A) Decomposition of CaCO₃ B) Electrolysis of water C) Burning of magnesium ribbon D) Heating of FeSO₄ | C | Joins and releases heat. | 2Mg + O₂ → 2MgO + heat. | CBSE-style
+- S01-072 [h·CBSE-style·-] The reaction Pb₃O₄ + 4H₂ → 3Pb + 4H₂O shows that hydrogen is acting as a … | A) catalyst B) oxidising agent C) solvent D) reducing agent | D | H₂ takes the oxygen. | Hydrogen is oxidised to water. | CBSE-style
+- S01-073 [h·CBSE-style·-] A: An iron knife dipped in copper sulphate solution for some time gets a brownish coating while the blue solution fades. R: Iron is more reactive than copper and displaces it from its salt solution. | std-AR | A | Displacement. | R explains A. | CBSE-style
+- S01-074 [h·CBSE-style·-] A: The reaction CaO + H₂O → Ca(OH)₂ is both a combination and an exothermic reaction. R: Heat is released when quicklime reacts with water. | std-AR | B | Is R an explanation of 'combination'? | Both true; R explains only the exothermic part, not the combination part. | CBSE-style
+- S01-075 [h·CBSE-style·-] Name the compound formed when carbon dioxide is passed through lime water for a long time? (formula of the soluble salt) | typed | ca(hco3)2 | Milky turns clear. | Ca(HCO₃)₂. | CBSE-style
 
-## Ch2 Acids, Bases, Salts (59)
+## Ch2 Acids, Bases, Salts (70)
 - S02-001 [m·PYQ·low] A few drops of turmeric solution turn a colourless liquid red. The liquid is | A) hydrochloric acid B) distilled water C) ammonium hydroxide D) lemon juice | C | Turmeric is a natural indicator that changes colour in one type of solution. | Turmeric turns red with bases; ammonium hydroxide is a base. | CBSE 2025 · Science Compartment · Q2
 - S02-002 [e·PYQ·low] Which acid is present in nettle leaves? | A) Acetic acid B) Methanoic acid C) Tartaric acid D) Citric acid | B | Think of the acid in ant stings too. | Nettle sting contains methanoic (formic) acid. | CBSE 2025 · Science Compartment · Q3
 - S02-003 [m·PYQ·low] In the reaction NaCl + NH₃ + H₂O + CO₂ → A + NH₄Cl, the compound A is | A) sodium carbonate B) ammonium carbonate C) sodium hydrogen carbonate D) ammonium hydrogen carbonate | C | This is the first step in making washing soda. | The Solvay process first gives sodium hydrogen carbonate, NaHCO₃. | CBSE 2025 · Science Compartment · Q6
@@ -128,8 +139,19 @@ Format: id [diff·source·conf] question | options | ans | hint | exp | ref. dif
 - S02-057 [h·CBSE-style·-] Solution A has pH 2 and solution B has pH 6. How many times is [H⁺] in A compared with B? | typed | 10000 | Difference of 4 units. | 10⁴ = 10000 times. | CBSE-style
 - S02-058 [h·CBSE-style·-] Milk has pH 6. If a little curd bacteria turns it to pH 4, by what factor does [H⁺] increase? | typed | 100 | Two units lower. | 10² = 100. | CBSE-style
 - S02-059 [h·CBSE-style·-] What mass of water of crystallisation is present in 286 g of washing soda (Na₂CO₃·10H₂O, molar mass 286; H₂O = 18)? | typed | 180 g | 10 water molecules per formula unit. | 10 × 18 = 180 g. | CBSE-style
+- S02-060 [m·CBSE-style·-] A student tests the pH of milk of magnesia and lemon juice. The values are most likely … | A) both about 7 B) about 2 and 10 C) about 10 and about 2 D) both about 13 | C | Base and acid. | Milk of magnesia is basic, lemon juice acidic. | CBSE-style
+- S02-061 [m·CBSE-style·-] A gardener finds hydrangea flowers turn blue in acidic soil and pink in basic soil. To get pink flowers, he should add … | A) slaked lime to the soil B) vinegar C) citric acid D) dilute sulphuric acid | A | Raise the pH. | Slaked lime is basic. | CBSE-style
+- S02-062 [h·CBSE-style·-] Dilute HCl is added to a test tube of sodium carbonate and the gas passed through lime water. The lime water first turns milky and then clear on passing excess gas because … | A) calcium chloride is formed B) the gas escapes C) calcium oxide is formed D) soluble calcium hydrogencarbonate is formed | D | CaCO₃ + CO₂ + H₂O. | CaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂. | CBSE-style
+- S02-063 [h·CBSE-style·-] Which of the following will give a salt solution with pH greater than 7? | A) Sodium carbonate in water B) Sodium chloride in water C) Potassium nitrate in water D) Ammonium chloride in water | A | Strong base + weak acid. | Na₂CO₃ is basic. | CBSE-style
+- S02-064 [m·CBSE-style·-] A solution X turns blue litmus red and gives a brisk effervescence with NaHCO₃. X could be … | A) ethanol B) sodium hydroxide C) ethanoic acid D) glucose solution | C | Acid test. | Acids release CO₂ from carbonates. | CBSE-style
+- S02-065 [m·CBSE-style·-] Why is plaster of Paris stored in a moisture-proof container? | A) It sets to gypsum on contact with moisture B) It turns blue C) It becomes a liquid D) It evaporates | A | Reaction with water. | CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O. | CBSE-style
+- S02-066 [m·CBSE-style·-] When a few drops of acid are added to a tube of NaOH containing phenolphthalein, the pink colour disappears because … | A) the solution becomes neutral B) the base becomes acid-forming only C) the base is removed D) the indicator breaks down | A | Neutralisation. | pH falls below 8.2. | CBSE-style
+- S02-067 [h·CBSE-style·-] A solution has pH 1. Its [H⁺] is how many times that of a solution of pH 3? | A) 2 B) 1000 C) 100 D) 10 | C | Two units. | 10² = 100 times. | CBSE-style
+- S02-068 [h·CBSE-style·-] A: A solution of pH 5 is diluted tenfold. Its pH becomes 6. R: On dilution [H⁺] becomes one-tenth. | std-AR | A | pH scale. | R explains A. | CBSE-style
+- S02-069 [m·CBSE-style·-] A: Antacids are not taken in large amounts. R: Excess of a base can make the stomach contents too alkaline. | std-AR | A | Overdosing. | R explains A. | CBSE-style
+- S02-070 [m·CBSE-style·-] Name the salt that is used to remove permanent hardness and whose formula is Na₂CO₃·10H₂O. | typed | washing soda | Hydrated. | Washing soda. | CBSE-style
 
-## Ch3 Metals and Non-metals (53)
+## Ch3 Metals and Non-metals (65)
 - S03-001 [h·CBSE-style·-] How many electrons are transferred in the formation of one formula unit of aluminium oxide, Al₂O₃, from its atoms? | typed | 6 | Each Al atom loses 3 electrons and each O atom gains 2. Count the atoms in Al₂O₃. | 2 Al atoms lose 2 × 3 = 6 electrons, which are gained by 3 O atoms (3 × 2 = 6). | CBSE-style
 - S03-002 [e·CBSE-style·-] A: Sodium is stored under kerosene oil. R: Sodium reacts vigorously with oxygen and water. | std-AR | A | What would happen if sodium were left in air? | Kerosene prevents contact with air and moisture. R is the reason. | CBSE-style
 - S03-003 [m·CBSE-style·-] A: Aluminium oxide is called an amphoteric oxide. R: Aluminium oxide reacts with both acids and bases to form salt and water. | std-AR | A | What does amphoteric mean? | Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O and Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O. R explains A. | CBSE-style
@@ -183,8 +205,20 @@ Format: id [diff·source·conf] question | options | ans | hint | exp | ref. dif
 - S03-051 [e·CBSE-style·-] How many electrons does a magnesium atom lose to achieve a stable octet? | typed | 2 | Atomic number 12. | Mg has electronic configuration 2,8,2 and loses 2 electrons. | CBSE-style
 - S03-052 [m·CBSE-style·-] A sample of ore contains 80% Fe₂O₃. What mass of Fe₂O₃ in kg is present in 50 kg of ore? | typed | 40 kg | Percentage of mass. | 80/100 × 50 = 40 kg. | CBSE-style
 - S03-053 [h·CBSE-style·-] In the thermite reaction 160 g of Fe₂O₃ gives 112 g of iron. How many grams of iron are obtained from 80 g of Fe₂O₃? | typed | 56 g | Proportion. | Half the mass gives half the iron: 56 g. | CBSE-style
+- S03-054 [h·CBSE-style·-] A shiny metal X reacts with cold water slowly giving a gas that burns with a pop, and its oxide dissolves in water to form a basic solution. X is most likely … | A) gold B) copper C) calcium D) sulphur | C | Reactive metal. | Calcium reacts slowly with cold water. | CBSE-style
+- S03-055 [h·CBSE-style·-] Metal M is placed in solutions of ZnSO₄ and CuSO₄ and deposits only on the copper sulphate. The correct order of reactivity is … | A) Cu > M > Zn B) Zn > M > Cu C) M > Zn > Cu D) Zn > Cu > M | B | Displacement. | M displaces Cu but not Zn. | CBSE-style
+- S03-056 [e·CBSE-style·-] A metal is found in nature in free state. It is most likely … | A) gold B) sodium C) aluminium D) potassium | A | Least reactive. | Gold. | CBSE-style
+- S03-057 [h·CBSE-style·-] Why is it difficult to extract sodium by reducing its oxide with carbon? | A) Carbon is expensive B) Sodium has a much greater affinity for oxygen than carbon C) Sodium oxide is a gas D) Sodium is a non-metal | B | Reactivity series. | Carbon is not a strong enough reducing agent. | CBSE-style
+- S03-058 [m·CBSE-style·-] A copper coin kept in a silver nitrate solution turns the solution … | A) colourless B) green C) red D) blue, with a grey deposit on the coin | D | Cu displaces Ag. | Cu²⁺ is blue; Ag deposits. | CBSE-style
+- S03-059 [m·CBSE-style·-] When dilute HCl is added to a metal oxide MO, the oxide dissolves. MO could also dissolve in NaOH. It is therefore … | A) neutral B) amphoteric C) acidic D) basic only | B | Reacts with both. | ZnO, Al₂O₃. | CBSE-style
+- S03-060 [m·CBSE-style·-] Why are the ends of electrical wires coated with copper rather than iron? | A) Copper is a better conductor and does not rust easily B) Copper is lighter C) Iron is brittle D) Iron is more expensive | A | Properties. | Low resistivity. | CBSE-style
+- S03-061 [h·CBSE-style·-] Which pair will conduct electricity in the molten state but not as solids? | A) C(graphite) and Al B) NaCl and MgO C) Cu and Fe D) Diamond and sulphur | B | Ionic. | Ions become free only when molten. | CBSE-style
+- S03-062 [m·CBSE-style·-] A: Aluminium foil does not rust like iron. R: Aluminium forms a protective oxide layer. | std-AR | A | Self-protection. | R explains A. | CBSE-style
+- S03-063 [h·CBSE-style·-] A: Copper ore can be reduced to metal by carbon but sodium ore cannot. R: Carbon is more reactive than copper but less than sodium. | std-AR | A | Reactivity series. | R explains A. | CBSE-style
+- S03-064 [e·CBSE-style·-] Name the alloy of copper and tin. | typed | bronze | Alloy. | Bronze. | CBSE-style
+- S03-065 [m·CBSE-style·-] Name the reducing agent in the extraction of zinc from zinc oxide. | typed | carbon | Reduction. | Carbon. | CBSE-style
 
-## Ch4 Carbon Compounds (62)
+## Ch4 Carbon Compounds (73)
 - S04-001 [m·PYQ·low] Which hydrocarbon has one carbon–carbon triple bond and one carbon–carbon single bond? | A) Ethyne B) Propyne C) Butyne D) Benzene | B | Draw the structures; count the C–C links. | Propyne CH₃–C≡CH has one C≡C and one C–C. | CBSE 2025 · Science Compartment · Q4
 - S04-002 [m·PYQ·low] A: Soap does not lather with hard water. R: Calcium and magnesium salts present in hard water react with soap to form scum. | std-AR | A | What is the scum made of? | Both true; the scum formation is why no lather forms. | CBSE 2025 · Science Compartment · Q17
 - S04-003 [m·PYQ·low] A: Carbon and its compounds are our major sources of fuels. R: Most of the carbon compounds on burning release a large amount of heat and light. | std-AR | A | What makes a good fuel? | Both true; releasing heat and light on burning is why they are used as fuels. | CBSE 2025 · Science · Outside Delhi Set 1 · Section A
@@ -247,8 +281,19 @@ Format: id [diff·source·conf] question | options | ans | hint | exp | ref. dif
 - S04-060 [m·CBSE-style·-] How many covalent bonds are present in one molecule of ethene (C₂H₄), counting a double bond as two? | typed | 6 | One C=C counts as two bonds, four C–H. | 2 + 4 = 6. | CBSE-style
 - S04-061 [m·CBSE-style·-] A hydrocarbon has 8 carbon atoms and is an alkane. How many hydrogen atoms does it have? | typed | 18 | CₙH₂ₙ₊₂. | 2×8+2 = 18. | CBSE-style
 - S04-062 [m·CBSE-style·-] The molecular mass of propane is 44. Find the mass in g of 2 mol of propane. | typed | 88 g | Moles × molar mass. | 2×44 = 88 g. | CBSE-style
+- S04-063 [m·CBSE-style·-] A compound burns with a sooty flame and decolourises bromine water. It is … | A) ionic B) an alcohol only C) saturated D) unsaturated | D | C=C. | Unsaturated hydrocarbon. | CBSE-style
+- S04-064 [m·CBSE-style·-] Which pair are structural isomers? | A) Propane and propene B) Butane and 2-methylpropane C) Methanol and ethanol D) Ethane and ethene | B | Same formula. | Both C₄H₁₀. | CBSE-style
+- S04-065 [h·CBSE-style·-] A student finds that one liquid mixes with water and turns acidified dichromate green, while another liquid does not mix. The first is most likely … | A) ethanol B) ethane C) paraffin D) hexane | A | Oxidation. | Cr₂O₇²⁻ is reduced to green Cr³⁺. | CBSE-style
+- S04-066 [e·CBSE-style·-] A soap solution is tested with 1 mL each of distilled water and hard water. Which will give less foam? | A) Hard water B) Neither forms foam C) Both equal D) Distilled water | A | Scum. | Ca²⁺ and Mg²⁺ form scum. | CBSE-style
+- S04-067 [m·CBSE-style·-] The reaction of ethanol with sodium produces … | A) oxygen B) ethene C) hydrogen gas and sodium ethoxide D) carbon dioxide | C | Active metal reaction. | 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂. | CBSE-style
+- S04-068 [m·CBSE-style·-] Ethanol is heated with excess conc. H₂SO₄ at 443 K. The product is … | A) ethanoic acid B) ethyl ethanoate C) ethane D) ethene | D | Dehydration. | C₂H₅OH → C₂H₄ + H₂O. | CBSE-style
+- S04-069 [m·CBSE-style·-] Which statement correctly explains why diamond and graphite have different properties? | A) Different atomic numbers B) Different number of electrons C) Different arrangement of carbon atoms D) Different elements | C | Allotropes. | Both carbon. | CBSE-style
+- S04-070 [m·CBSE-style·-] A vegetable oil is converted to ghee by … | A) adding oxygen B) adding hydrogen in the presence of nickel C) adding water D) removing carbon | B | Hydrogenation. | Unsaturated → saturated. | CBSE-style
+- S04-071 [m·CBSE-style·-] A: Ethanoic acid is a weak acid. R: It ionises only partially in water. | std-AR | A | Weak acid. | R explains A. | CBSE-style
+- S04-072 [m·CBSE-style·-] A: Cooking gas has a smell although LPG is odourless. R: A foul-smelling substance (ethanethiol) is added to detect leaks. | std-AR | A | Safety. | R explains A. | CBSE-style
+- S04-073 [h·CBSE-style·-] Name the reagent used to distinguish ethanol from ethanoic acid by the evolution of CO₂. | typed | sodium carbonate | Effervescence. | Carbonates react with acids. | CBSE-style
 
-## Ch5 Life Processes (64)
+## Ch5 Life Processes (75)
 - S05-001 [e·PYQ·low] The correct path of air during inhalation is | A) Nasal cavity → Pharynx → Larynx → Trachea → Bronchi → Alveoli B) Nasal cavity → Trachea → Larynx → Bronchi → Alveoli C) Nasal cavity → Bronchi → Pharynx → Trachea → Alveoli D) Nasal cavity → Larynx → Bronchi → Trachea → Alveoli | A | Air travels from the throat downward to the smallest air sacs. | The sequence of passages leads from the nose to the alveoli. | CBSE 2025 · Science Compartment · Q8
 - S05-002 [m·PYQ·low] In plants, waste products such as resins and gums are stored in | A) falling leaves B) old xylem C) phloem D) cellular vacuoles | B | Resins and gums are stored in dead, non-living tissue. | NCERT: resins and gums are stored in old xylem. | CBSE 2025 · Science Compartment · Q12
 - S05-003 [m·PYQ·low] A: Xylem tissue moves water and minerals obtained from the soil by the roots. R: Xylem tissue is found only in the roots of a plant. | std-AR | C | Where does xylem run besides roots? | A is true; R is false because xylem also runs through stems and leaves. | CBSE 2025 · Science · Outside Delhi Set 1 · Section A
@@ -313,8 +358,19 @@ Format: id [diff·source·conf] question | options | ans | hint | exp | ref. dif
 - S05-062 [m·CBSE-style·-] If one heartbeat pumps 70 mL of blood, how many litres of blood are pumped in 1 minute at 72 beats/min? (Round to 2 decimal places.) | typed | 5.04 L | Stroke volume × rate. | 70×72 = 5040 mL = 5.04 L. | CBSE-style
 - S05-063 [m·CBSE-style·-] One molecule of glucose gives 2 ATP in anaerobic respiration. How many ATP are formed from 15 glucose molecules? | typed | 30 | Multiply. | 15×2 = 30. | CBSE-style
 - S05-064 [m·CBSE-style·-] How many molecules of oxygen are needed to completely oxidise one molecule of glucose in aerobic respiration? | typed | 6 | C₆H₁₂O₆ + 6O₂ → ... | 6. | CBSE-style
+- S05-065 [m·CBSE-style·-] A potted plant is kept in a dark room for 2 days and then placed in sunlight for 4 hours. A leaf tested with iodine will … | A) turn colourless B) stay brown C) turn blue-black D) turn red | C | Starch. | Photosynthesis resumes in light. | CBSE-style
+- S05-066 [h·CBSE-style·-] A person with a damaged left ventricle will have the most difficulty in … | A) pumping oxygenated blood to the body B) filtering urine C) absorbing glucose D) sending blood to the lungs | A | Left ventricle. | It pumps through the aorta. | CBSE-style
+- S05-067 [m·CBSE-style·-] A leaf from a variegated plant (green and white patches) is tested for starch after sunlight exposure. Starch is found only in … | A) white patches B) both equally C) neither D) green patches | D | Chlorophyll. | Photosynthesis occurs only in green patches. | CBSE-style
+- S05-068 [m·CBSE-style·-] The correct sequence of the path of air in respiration is … | A) nostrils → pharynx → larynx → trachea → bronchi → alveoli B) larynx → alveoli → trachea C) pharynx → nostrils → larynx D) nostrils → trachea → pharynx → bronchi | A | Respiratory path. | Standard path. | CBSE-style
+- S05-069 [m·CBSE-style·-] A yeast culture is placed in a closed flask with sugar. A balloon on top inflates because of … | A) carbon dioxide B) hydrogen C) nitrogen D) oxygen | A | Fermentation. | CO₂. | CBSE-style
+- S05-070 [h·CBSE-style·-] In the nephron, which substance is NOT filtered in the glomerulus normally? | A) Salts B) Urea C) Blood cells and large proteins D) Glucose | C | Filter. | Too large. | CBSE-style
+- S05-071 [e·CBSE-style·-] A man climbs a mountain and gets tired quickly because the … | A) air has less oxygen B) air is warmer C) pressure is higher D) gravity is stronger | A | Altitude. | Oxygen supply is lower. | CBSE-style
+- S05-072 [h·CBSE-style·-] Which statement explains why plants have a lower rate of gaseous exchange than animals? | A) Plants have lungs B) Plants do not respire C) Plants have lower energy demands D) Plants have no cells | C | Compare. | Fewer active tissues. | CBSE-style
+- S05-073 [m·CBSE-style·-] A: Capillaries have walls that are only one cell thick. R: This allows exchange of materials between blood and tissues. | std-AR | A | Thin. | R explains A. | CBSE-style
+- S05-074 [h·CBSE-style·-] A: Birds and mammals need a double circulation. R: They require a high amount of energy to maintain body temperature. | std-AR | A | Warm-blooded. | R explains A. | CBSE-style
+- S05-075 [e·CBSE-style·-] Name the pigment-containing cells that open and close stomata. | typed | guard cells | Stomata. | Guard cells. | CBSE-style
 
-## Ch6 Control and Coordination (54)
+## Ch6 Control and Coordination (64)
 - S06-001 [e·PYQ·low] A doctor may advise an insulin injection because | A) the heart rate is slow B) haemoglobin is low C) the person is very thin D) the pancreas does not produce enough insulin | D | Which organ makes insulin? | Insulin comes from the pancreas and controls blood sugar. | CBSE 2025 · Science Compartment · Q9
 - S06-002 [e·CBSE-style·-] The part of the brain that maintains posture and balance is the | A) cerebrum B) cerebellum C) medulla D) pituitary | B | Its name means 'little brain'. | The cerebellum controls posture and balance. | CBSE-style
 - S06-003 [m·CBSE-style·-] A: Reflex actions are faster than voluntary actions. R: In a reflex action, the response is controlled by the spinal cord without waiting for a decision in the brain. | std-AR | A | Compare the length of the pathway of the two actions. | The reflex arc is shorter, so the response is quicker. R explains A. | CBSE-style
@@ -369,8 +425,18 @@ Format: id [diff·source·conf] question | options | ans | hint | exp | ref. dif
 - S06-052 [m·CBSE-style·-] Name the response of a plant to touch. | typed | thigmotropism | Tendrils. | Thigmotropism. | CBSE-style
 - S06-053 [m·CBSE-style·-] A nerve impulse travels at 100 m/s. How long, in seconds, does it take to travel 1.5 m from the brain to the foot? (Give your answer as a decimal.) | typed | 0.015 s | t = d / v. | 1.5 ÷ 100 = 0.015 s. | CBSE-style
 - S06-054 [h·CBSE-style·-] A reflex takes 0.02 s while a voluntary action takes 0.25 s. By how many times is the reflex faster? | typed | 12.5 | Ratio. | 0.25 ÷ 0.02 = 12.5. | CBSE-style
+- S06-055 [m·CBSE-style·-] A child touches a hot object and pulls away before feeling pain. Which part decides the action first? | A) Eyes B) Cerebrum C) Spinal cord D) Cerebellum | C | Reflex. | Spinal cord. | CBSE-style
+- S06-056 [m·CBSE-style·-] A plant placed near a window grows bending toward the window. The hormone concentration will be highest on the … | A) side away from the window B) tip of the root C) leaf D) side near the window | A | Auxin. | Auxin moves to the shaded side. | CBSE-style
+- S06-057 [m·CBSE-style·-] If the pancreas of a person does not secrete enough insulin, which test result is expected? | A) Low blood glucose B) Low pulse C) High blood glucose D) High blood pressure | C | Diabetes. | High glucose. | CBSE-style
+- S06-058 [m·CBSE-style·-] The stimulus for the secretion of insulin is … | A) sight of food B) a high blood sugar level C) stress D) a low blood sugar level | B | Feedback. | High sugar triggers insulin. | CBSE-style
+- S06-059 [m·CBSE-style·-] A person has damaged cerebellum. Which activity will be affected most? | A) Sleeping B) Riding a bicycle C) Heartbeat D) Memory | B | Coordination. | Cerebellum. | CBSE-style
+- S06-060 [m·CBSE-style·-] Why do we feel a sudden heartbeat increase when frightened? | A) Thyroxine rises slowly B) Adrenaline is released into the blood C) Oestrogen is released D) Insulin is released | B | Emergency hormone. | Adrenaline. | CBSE-style
+- S06-061 [m·CBSE-style·-] Which of the following is correct about the nervous and the endocrine systems? | A) Nervous responses are faster but shorter-lasting B) Nervous responses are chemical only C) Endocrine is faster D) Both act equally fast | A | Compare. | Electrical signals are quick. | CBSE-style
+- S06-062 [m·CBSE-style·-] A: Growth of a shoot toward light is advantageous to a plant. R: It enables it to receive more light for photosynthesis. | std-AR | A | Phototropism. | R explains A. | CBSE-style
+- S06-063 [e·CBSE-style·-] A: The brain is protected by the cranium and cerebrospinal fluid. R: The brain is a delicate organ. | std-AR | A | Protection. | R explains A. | CBSE-style
+- S06-064 [e·CBSE-style·-] Name the hormone that is called the emergency hormone. | typed | adrenaline | Stress. | Adrenaline. | CBSE-style
 
-## Ch7 How Organisms Reproduce (53)
+## Ch7 How Organisms Reproduce (62)
 - S07-001 [e·CBSE-style·-] In human beings, fertilisation normally takes place in the | A) uterus B) ovary C) fallopian tube D) vagina | C | The egg meets the sperm in the tube leading from the ovary. | Fertilisation occurs in the oviduct (fallopian tube). | CBSE-style
 - S07-002 [m·CBSE-style·-] A human body cell has 46 chromosomes. How many chromosomes does a human sperm cell have? | typed | 23 | Gametes carry half the chromosome number of body cells. | Meiosis halves the number, so sperm have 23 chromosomes. | CBSE-style
 - S07-003 [e·CBSE-style·-] A: Amoeba reproduces by binary fission. R: In binary fission a single parent divides into two daughter cells. | std-AR | A | How many parents are involved? | Binary fission is asexual with a single parent splitting into two. R explains A. | CBSE-style
@@ -424,8 +490,17 @@ Format: id [diff·source·conf] question | options | ans | hint | exp | ref. dif
 - S07-051 [m·CBSE-style·-] An amoeba divides by binary fission every 20 minutes. How many amoebae will be there after 1 hour starting from one? | typed | 8 | Doubling. | 2³ = 8. | CBSE-style
 - S07-052 [e·CBSE-style·-] A cell with 46 chromosomes divides by mitosis. How many chromosomes does each daughter cell have? | typed | 46 | Same number. | 46. | CBSE-style
 - S07-053 [e·CBSE-style·-] A human gamete has 23 chromosomes. How many chromosomes are there in the zygote? | typed | 46 | Fusion. | 23 + 23 = 46. | CBSE-style
+- S07-054 [m·CBSE-style·-] A farmer wants to grow a banana plant that is identical to the parent. He should use … | A) seeds B) vegetative propagation C) pollination D) spores | B | Clones. | Asexual method. | CBSE-style
+- S07-055 [h·CBSE-style·-] A pollen grain falls on a stigma. The correct order of events is … | A) entry → fusion → germination B) germination of the pollen tube → entry into the ovule → fusion of gametes C) fusion → germination → entry D) germination → fusion → entry | B | Order. | Pollen tube reaches ovule and delivers male gametes. | CBSE-style
+- S07-056 [m·CBSE-style·-] Which of the following methods would NOT lead to genetic variation? | A) Sexual reproduction in humans B) Fertilisation of an ovum by a sperm C) Seed formation after cross-pollination D) Budding in Hydra | D | Parents. | Budding is asexual. | CBSE-style
+- S07-057 [m·CBSE-style·-] A couple wishes to delay pregnancy but also protect against infection. The most suitable method is … | A) condom B) tubectomy C) copper-T D) oral pills | A | Barrier. | Prevents STDs also. | CBSE-style
+- S07-058 [m·CBSE-style·-] A planarian cut into two pieces regenerates two organisms. This shows that … | A) it is sexual B) regeneration is a type of asexual reproduction C) pollination occurs D) gametes form | B | Regeneration. | Each piece develops. | CBSE-style
+- S07-059 [m·CBSE-style·-] The embryo in humans receives nutrition from the mother through … | A) the amnion B) the umbilicus only C) the placenta D) the oviduct | C | Link. | Placenta. | CBSE-style
+- S07-060 [h·CBSE-style·-] A: Offspring of sexually reproducing organisms show variation. R: Gametes are formed by meiosis, which shuffles genes. | std-AR | A | Recombination. | R explains A. | CBSE-style
+- S07-061 [m·CBSE-style·-] A: Yeast reproduces rapidly in a sugar-rich medium. R: Yeast reproduces by budding. | std-AR | A | Asexual. | R explains A. | CBSE-style
+- S07-062 [e·CBSE-style·-] Name the male reproductive part of a flower that bears pollen grains. | typed | anther | Stamen. | Anther. | CBSE-style
 
-## Ch8 Heredity (47)
+## Ch8 Heredity (56)
 - S08-001 [m·CBSE-style·-] A tall pea plant (TT) is crossed with a short plant (tt). The F₂ generation shows a phenotypic ratio of | A) 1 : 1 B) 3 : 1 C) 1 : 2 : 1 D) 9 : 3 : 3 : 1 | B | Cross the F₁ plants (Tt × Tt) and look at appearance. | F₂ genotypes 1TT : 2Tt : 1tt give 3 tall : 1 short. | CBSE-style
 - S08-002 [m·CBSE-style·-] A cross between two heterozygous tall pea plants (Tt × Tt) produces 800 offspring. How many are expected to be tall? | typed | 600 | Use the 3 : 1 phenotypic ratio. | Tall : short = 3 : 1, so tall = 3/4 × 800 = 600. | CBSE-style
 - S08-003 [h·CBSE-style·-] A dihybrid cross RrYy × RrYy produces 160 plants. How many plants are expected to be round and yellow? | typed | 90 | Use the 9 : 3 : 3 : 1 ratio. | Round yellow = 9/16 × 160 = 90. | CBSE-style
@@ -473,8 +548,17 @@ Format: id [diff·source·conf] question | options | ans | hint | exp | ref. dif
 - S08-045 [m·CBSE-style·-] In a cross Tt × tt with 200 offspring, how many are expected to be dwarf? | typed | 100 | 1/2. | 1/2 × 200 = 100. | CBSE-style
 - S08-046 [h·CBSE-style·-] In a dihybrid cross with 160 plants in F₂, how many are expected to show both recessive traits? | typed | 10 | 1/16. | 160/16 = 10. | CBSE-style
 - S08-047 [e·CBSE-style·-] If a cell has 2n = 46 chromosomes, how many chromosomes does the sperm carry? | typed | 23 | Half. | 23. | CBSE-style
+- S08-048 [m·CBSE-style·-] A tall pea plant TT is crossed with a dwarf tt. In F₂, if 1200 plants are obtained, about how many are expected to be dwarf? | A) 300 B) 1200 C) 600 D) 900 | A | 1/4. | 1200/4. | CBSE-style
+- S08-049 [h·CBSE-style·-] A woman with blood group O and a man with blood group AB can have children with blood groups … | A) A, B, AB or O B) AB only C) A or B only D) O only | C | Genotypes. | IᴼIᴼ × IᴬIᴮ → IᴬIᴼ or IᴮIᴼ. | CBSE-style
+- S08-050 [m·CBSE-style·-] A round yellow pea plant (RrYy) is self-crossed. The fraction of offspring that are wrinkled and green is … | A) 1/16 B) 1/4 C) 3/16 D) 9/16 | A | Double recessive. | rryy = 1/16. | CBSE-style
+- S08-051 [m·CBSE-style·-] In a cross between Tt and Tt, the probability that an offspring is heterozygous is … | A) 3/4 B) 1 C) 1/2 D) 1/4 | C | Tt. | 2 of 4. | CBSE-style
+- S08-052 [m·CBSE-style·-] Which of the following statements about sex determination in humans is correct? | A) Temperature decides B) Mother decides C) The egg decides D) The sperm decides whether the child is a boy or a girl | D | XY. | The father's gamete. | CBSE-style
+- S08-053 [m·CBSE-style·-] A characteristic acquired during the lifetime of an individual … | A) is not inherited B) is always inherited C) changes DNA of germ cells D) is dominant | A | Lamarck. | Not passed. | CBSE-style
+- S08-054 [m·CBSE-style·-] A: F₂ progeny of a monohybrid cross shows a 3 : 1 phenotypic ratio. R: The dominant trait appears in 3/4 of the offspring. | std-AR | A | Mendel. | R explains A. | CBSE-style
+- S08-055 [h·CBSE-style·-] A: Two parents with a trait can have a child without the trait. R: The parents may be heterozygous carriers. | std-AR | A | Recessive. | R explains A. | CBSE-style
+- S08-056 [m·CBSE-style·-] What is the term for a gene pair with two identical alleles? | typed | homozygous | Genotype. | Homozygous. | CBSE-style
 
-## Ch9 Light (90)
+## Ch9 Light (101)
 - S09-001 [m·CBSE-style·-] The speed of light in air is 3 × 10⁸ m/s. In a medium of refractive index 1.5, its speed is | A) 1.5 × 10⁸ m/s B) 2 × 10⁸ m/s C) 3 × 10⁸ m/s D) 4.5 × 10⁸ m/s | B | Refractive index = c ÷ v. | v = c/n = 3×10⁸ / 1.5 = 2×10⁸ m/s. | CBSE-style
 - S09-002 [m·CBSE-style·-] The power of a lens of focal length −50 cm is | A) −2 D B) +2 D C) −0.5 D D) +0.5 D | A | Convert the focal length to metres first. | P = 1/f(m) = 1/(−0.5) = −2 D. | CBSE-style
 - S09-003 [h·CBSE-style·-] A concave mirror has a focal length of 15 cm. An object is placed 20 cm in front of it. Find the distance of the image from the mirror in cm (magnitude). | typed | 60 cm | Use 1/v + 1/u = 1/f with f = −15 cm and u = −20 cm. | 1/v = 1/f − 1/u = −1/15 + 1/20 = −1/60, so v = −60 cm. The image is 60 cm in front of the mirror (real). | CBSE-style
@@ -565,8 +649,19 @@ Format: id [diff·source·conf] question | options | ans | hint | exp | ref. dif
 - S09-088 [e·CBSE-style·-] Which mirror is used by shopkeepers in security mirrors? | typed | convex | Wide view. | Convex mirror. | CBSE-style
 - S09-089 [e·CBSE-style·-] Name the point at the geometric centre of a lens. | typed | optical centre | Rays pass undeviated. | Optical centre. | CBSE-style
 - S09-090 [e·CBSE-style·-] What is the nature of the image formed by a plane mirror? | typed | virtual and erect | Behind the mirror. | Virtual and erect. | CBSE-style
+- S09-091 [m·CBSE-style·-] Rays parallel to the principal axis fall on a convex mirror. After reflection, they appear to come from … | A) a point in front of the mirror B) infinity C) the pole D) a point behind the mirror | D | Virtual focus. | Diverging. | CBSE-style
+- S09-092 [m·CBSE-style·-] A student sees a magnified, erect image of her face in a mirror held close. The mirror must be … | A) convex B) none C) plane D) concave | D | Shaving mirror. | Within focus. | CBSE-style
+- S09-093 [e·CBSE-style·-] A coin at the bottom of a glass of water appears to be raised. This is due to … | A) refraction B) reflection C) scattering D) dispersion | A | Apparent depth. | Light bends at surface. | CBSE-style
+- S09-094 [h·CBSE-style·-] To get a real image twice the size of the object using a convex lens of focal length f, the object should be placed … | A) at 2f B) between f and 2f C) between f and the lens D) beyond 2f | B | Magnification. | Image beyond 2f. | CBSE-style
+- S09-095 [m·CBSE-style·-] A thin lens has power +5 D. Its focal length and nature are … | A) 5 m, concave B) 5 cm, convex C) 20 cm, concave D) 20 cm, convex | D | P = 1/f. | + means converging. | CBSE-style
+- S09-096 [h·CBSE-style·-] If a ray goes from glass (n = 1.5) to air, then at the critical angle the angle of refraction is … | A) 30° B) 45° C) 0° D) 90° | D | Definition. | At critical angle r = 90°. | CBSE-style
+- S09-097 [m·CBSE-style·-] Which of the following is NOT true for a real image? | A) It is inverted B) It can be obtained on a screen C) It is formed by actual convergence of rays D) It can be formed in a plane mirror | D | Mirror. | Plane mirror gives virtual image. | CBSE-style
+- S09-098 [m·CBSE-style·-] A lens produces a magnification of −0.5. The image is … | A) virtual and diminished B) real and enlarged C) virtual and erect D) real, inverted and diminished | D | Sign. | Negative → inverted. | CBSE-style
+- S09-099 [m·CBSE-style·-] A: A concave mirror is used as a head-light reflector. R: The bulb is placed at the focus to give a parallel beam. | std-AR | A | Reflector. | R explains A. | CBSE-style
+- S09-100 [e·CBSE-style·-] A: A convex lens is called a converging lens. R: It always converges a parallel beam to a point. | std-AR | A | Convex. | R explains A. | CBSE-style
+- S09-101 [e·CBSE-style·-] Name the type of lens used to correct hypermetropia. | typed | convex | Eye defects. | Convex. | CBSE-style
 
-## Ch10 Human Eye (52)
+## Ch10 Human Eye (62)
 - S10-001 [e·CBSE-style·-] The vision defect that is corrected using a concave lens is | A) hypermetropia B) myopia C) presbyopia D) cataract | B | Distant objects look blurred. | A concave lens corrects short-sightedness (myopia). | CBSE-style
 - S10-002 [h·CBSE-style·-] A person with hypermetropia has a near point of 50 cm. What is the power (in dioptres) of the lens needed so that he can read at the normal near point of 25 cm? | typed | 2 D | The lens must form a virtual image of a book at 25 cm at the person's near point, 50 cm away. | u = −25 cm, v = −50 cm. 1/f = 1/v − 1/u = −1/50 + 1/25 = 1/50, so f = +50 cm = 0.5 m and P = +2 D. | CBSE-style
 - S10-003 [h·CBSE-style·-] A person with myopia cannot see objects beyond 80 cm clearly. What is the power of the lens needed, in dioptres? | typed | -1.25 D | The lens must form a virtual image of a distant object at the far point. | f = −80 cm = −0.8 m, P = 1/f = −1.25 D. | CBSE-style
@@ -619,8 +714,18 @@ Format: id [diff·source·conf] question | options | ans | hint | exp | ref. dif
 - S10-050 [h·CBSE-style·-] A person's far point is at 80 cm. What power of lens (in dioptres) is needed to see distant objects? Give the value with its sign. | typed | -1.25 D | f = −far point distance. | P = 1/(−0.8) = −1.25 D. | CBSE-style
 - S10-051 [h·CBSE-style·-] A hypermetropic person has near point at 50 cm. What is the focal length in cm of the lens needed to read at 25 cm? Give magnitude. | typed | 50 cm | Object at 25 cm should form a virtual image at 50 cm. 1/v − 1/u = 1/f with v = −50, u = −25. | 1/f = −1/50 + 1/25 = 1/50, so f = 50 cm. | CBSE-style
 - S10-052 [h·CBSE-style·-] The angle of the prism is 60° and the angle of minimum deviation is 40°. Find the angle of incidence at the first face when the ray passes symmetrically, in degrees. | typed | 50 ° | δ = 2i − A. | i = (A + δ)/2 = 50°. | CBSE-style
+- S10-053 [m·CBSE-style·-] A student cannot read the board from the last bench but can read a book comfortably. He should use … | A) a concave lens B) a bifocal convex lens C) a convex lens D) a plane glass | A | Myopia. | Concave. | CBSE-style
+- S10-054 [h·CBSE-style·-] Colour of the sky at noon is blue, but the sun looks white because … | A) red is absorbed B) the sun is white C) only a small fraction of blue is scattered out and the rest reaches directly D) blue is absorbed | C | Scattering. | Direct beam has all colours. | CBSE-style
+- S10-055 [h·CBSE-style·-] Why does a star appear to twinkle while a planet does not? | A) Planets are brighter B) Stars are bigger C) The star is a point source, planets are extended sources D) Planets emit more light | C | Atmospheric refraction. | Averaging. | CBSE-style
+- S10-056 [h·CBSE-style·-] When white light passes through a glass slab with parallel faces, it … | A) becomes red B) emerges as white light with a lateral shift C) splits into colours D) gets absorbed | B | Slab. | Dispersion cancels. | CBSE-style
+- S10-057 [h·CBSE-style·-] A person who has had cataract surgery loses the eye lens. Which defect would be noticed most? | A) Difficulty in accommodation B) Colour blindness C) Night blindness D) Squint | A | Lens. | Cannot change focal length. | CBSE-style
+- S10-058 [m·CBSE-style·-] If the ciliary muscles relax, the lens becomes … | A) thicker B) opaque C) thinner and the focal length increases D) smaller | C | Distant objects. | Thin. | CBSE-style
+- S10-059 [m·CBSE-style·-] Which of the following is true about the eyeball in myopia? | A) It is shortened B) It has a smaller pupil C) It has no lens D) It is elongated | D | Image falls short. | Eyeball too long. | CBSE-style
+- S10-060 [m·CBSE-style·-] A: A rainbow is seen after a shower when the sun shines. R: Water droplets act as tiny prisms. | std-AR | A | Dispersion. | R explains A. | CBSE-style
+- S10-061 [m·CBSE-style·-] A: Danger signal lights are red. R: Red light is least scattered by fog and smoke. | std-AR | A | Visibility. | R explains A. | CBSE-style
+- S10-062 [m·CBSE-style·-] Name the phenomenon due to which the sun is seen a few minutes before actual sunrise. | typed | atmospheric refraction | Bent rays. | Atmospheric refraction. | CBSE-style
 
-## Ch11 Electricity (110)
+## Ch11 Electricity (121)
 - S11-001 [m·PYQ·low] Several appliances are connected to a single socket with a fixed current rating. As a result, | A) the total resistance increases B) the current from the source decreases C) the current exceeds the permitted value D) each appliance draws more current than needed | C | Appliances in a socket are in parallel. | Parallel branches add currents, so the total can exceed the rating (overloading). | CBSE 2025 · Science Compartment · Q14
 - S11-002 [m·CBSE-style·-·fig] In the circuit shown, three resistors of 2 Ω, 3 Ω and 5 Ω are connected in series to a 10 V battery. The current in the circuit is | A) 0.5 A B) 1 A C) 2 A D) 5 A | B | Add the resistances in series first. | R = 2 + 3 + 5 = 10 Ω. I = V/R = 10/10 = 1 A. | CBSE-style
 - S11-003 [h·CBSE-style·-] The length of a wire is doubled and its area of cross-section is halved. Its resistance becomes | A) the same B) 2 times C) 4 times D) 1/4 times | C | R depends directly on length and inversely on area. | R = ρl/A: ×2 for length and ×2 for area gives ×4. | CBSE-style
@@ -731,8 +836,19 @@ Format: id [diff·source·conf] question | options | ans | hint | exp | ref. dif
 - S11-108 [m·CBSE-style·-] Which wire is used for the fuse (material)? | typed | tin-lead alloy | Low melting point. | Tin-lead alloy. | CBSE-style
 - S11-109 [e·CBSE-style·-] Name the scientist after whom the law V = IR is named. | typed | ohm | Law. | Ohm. | CBSE-style
 - S11-110 [m·CBSE-style·-] What is the SI unit of resistivity? | typed | ohm metre | ρ = RA/L. | Ω m. | CBSE-style
+- S11-111 [h·CBSE-style·-] Two bulbs of 40 W and 100 W are rated 220 V. When connected in series to a 220 V supply … | A) both glow equally B) the 100 W bulb glows brighter C) neither glows D) the 40 W bulb glows brighter | D | Higher resistance. | R = V²/P is larger for the 40 W bulb, so I²R is more. | CBSE-style
+- S11-112 [h·CBSE-style·-] A wire is cut into 3 equal pieces and the pieces are connected in parallel. The equivalent resistance becomes … | A) same B) 3 times C) 1/3 D) 1/9 of the original | D | Each R/3; parallel of three. | (R/3)/3 = R/9. | CBSE-style
+- S11-113 [m·CBSE-style·-] A 2 kW heater is used for 2 hours daily. The energy used in 5 days is … | A) 20 kWh B) 4 kWh C) 10 kWh D) 40 kWh | A | P×t. | 2×2×5 = 20. | CBSE-style
+- S11-114 [m·CBSE-style·-] The brightness of a bulb in a circuit decreases when a rheostat is adjusted. This shows that the current … | A) has increased B) has decreased as the resistance increased C) is zero D) remains same | B | Variable. | I = V/R. | CBSE-style
+- S11-115 [e·CBSE-style·-] The electric fuse rated 5 A will blow when the current exceeds … | A) 1 A B) 5 A C) 10 A D) 0.5 A | B | Rating. | Safe limit. | CBSE-style
+- S11-116 [m·CBSE-style·-] Which graph represents Ohm's law for a metallic conductor? | A) A curve B) A vertical line C) A horizontal line D) A straight line through the origin in V–I graph | D | Linear. | V ∝ I. | CBSE-style
+- S11-117 [m·CBSE-style·-] A battery supplies 2 A to a resistance for 5 min. The charge that flows is … | A) 10 C B) 300 C C) 120 C D) 600 C | D | Q = It. | 2 × 300 = 600. | CBSE-style
+- S11-118 [h·CBSE-style·-] An electric kettle labelled 220 V, 1100 W is used. Its resistance is … | A) 20 Ω B) 5 Ω C) 44 Ω D) 50 Ω | C | R = V²/P. | 220²/1100 = 44. | CBSE-style
+- S11-119 [m·CBSE-style·-] A: Series connection is not used for house wiring. R: If one appliance fails, all would stop working. | std-AR | A | Domestic. | R explains A. | CBSE-style
+- S11-120 [m·CBSE-style·-] A: The thin wire has more resistance than the thick wire of the same material and length. R: Resistance is inversely proportional to the cross-sectional area. | std-AR | A | R = ρL/A. | R explains A. | CBSE-style
+- S11-121 [h·CBSE-style·-] Name the device used to maintain a constant potential difference across a component and measure current in a lab (with a rheostat). | typed | ammeter | Current measurement. | Ammeter. | CBSE-style
 
-## Ch12 Magnetic Effects (56)
+## Ch12 Magnetic Effects (67)
 - S12-001 [m·PYQ·low] A: No two magnetic field lines are found to cross each other. R: The compass needle cannot point towards two directions at the point of intersection of two field lines. | std-AR | A | What does the needle show at any point? | Both true; a single point has only one field direction, so lines cannot cross. | CBSE 2025 · Science 31/1/3 · Section A
 - S12-002 [e·CBSE-style·-] The direction of force on a current-carrying conductor placed in a magnetic field is given by | A) Fleming's right-hand rule B) Fleming's left-hand rule C) Right-hand thumb rule D) Ampere's rule | B | This rule is used for motors. | Fleming's left-hand rule gives the force direction. | CBSE-style
 - S12-003 [m·CBSE-style·-] The AC supplied to homes in India has a frequency of 50 Hz. How many times does the current change its direction in 1 second? | typed | 100 | Each cycle has two reversals. | 50 cycles per second × 2 = 100 changes of direction. | CBSE-style
@@ -789,8 +905,19 @@ Format: id [diff·source·conf] question | options | ans | hint | exp | ref. dif
 - S12-054 [m·CBSE-style·-] What is the unit of magnetic field strength? | typed | tesla | SI. | Tesla. | CBSE-style
 - S12-055 [e·CBSE-style·-] Name the colour of the earth wire insulation in India. | typed | green | Colour code. | Green. | CBSE-style
 - S12-056 [e·CBSE-style·-] Name the device that converts electrical energy into mechanical energy. | typed | electric motor | Left hand. | Motor. | CBSE-style
+- S12-057 [m·CBSE-style·-] A current-carrying wire is placed perpendicular to a magnetic field. If the current is reversed, the force … | A) reverses direction B) is zero C) doubles D) is unchanged | A | Left hand. | Force reverses. | CBSE-style
+- S12-058 [m·CBSE-style·-] In a DC motor, if the number of turns of the coil is increased, the speed … | A) decreases B) does not change C) becomes zero D) increases | D | Torque. | More force. | CBSE-style
+- S12-059 [m·CBSE-style·-] A coil is connected to a galvanometer. When a bar magnet is moved into the coil, the needle deflects. The deflection becomes zero when … | A) the magnet is reversed B) the magnet is at rest in the coil C) the coil is rotated D) the magnet is moving faster | B | Induction. | No change in flux. | CBSE-style
+- S12-060 [m·CBSE-style·-] The role of the split ring in a motor is to … | A) increase the voltage B) reduce friction C) reverse the current every half rotation D) stop the rotation | C | Commutator. | Keeps torque in same sense. | CBSE-style
+- S12-061 [e·CBSE-style·-] The magnetic field is strongest where the field lines are … | A) parallel only B) farthest apart C) closest together D) straight | C | Density. | Crowding. | CBSE-style
+- S12-062 [h·CBSE-style·-] Which of the following is NOT a source of a magnetic field? | A) A stationary charge B) A current-carrying wire C) A moving charge D) A bar magnet | A | Moving charges. | Stationary charge has none. | CBSE-style
+- S12-063 [m·CBSE-style·-] A fuse is connected to the … | A) live wire B) neutral wire C) all wires D) earth wire | A | Safety. | Live wire. | CBSE-style
+- S12-064 [h·CBSE-style·-] A transformer works only on … | A) direct current B) alternating current C) both AC and DC D) neither | B | Changing flux. | AC. | CBSE-style
+- S12-065 [m·CBSE-style·-] A: An electric motor can be reversed by reversing the current. R: The force on a conductor depends on the direction of the current. | std-AR | A | Left hand. | R explains A. | CBSE-style
+- S12-066 [m·CBSE-style·-] A: The earth wire is connected to the metal body of appliances. R: It provides a low resistance path for leakage current. | std-AR | A | Safety. | R explains A. | CBSE-style
+- S12-067 [m·CBSE-style·-] Name the effect due to which a current-carrying conductor in a magnetic field experiences a force. | typed | motor effect | Left hand rule. | Motor effect. | CBSE-style
 
-## Ch13 Our Environment (51)
+## Ch13 Our Environment (61)
 - S13-001 [e·PYQ·low] Biomagnification is the | A) increase in body weight B) increase in plant tissue growth C) increase in the concentration of harmful chemicals at each trophic level D) increase in the number of plants and animals | C | It is about harmful chemicals in a food chain. | Non-degradable chemicals build up at successive trophic levels. | CBSE 2025 · Science Compartment · Q16
 - S13-002 [m·PYQ·low] A: An ozone molecule is formed from three oxygen atoms. R: Ozone protects life on Earth from harmful ultraviolet radiation. | std-AR | B | Is R the reason the molecule has three atoms? | Both statements are true, but R does not explain how ozone is formed. | CBSE 2025 · Science Compartment · Q20
 - S13-003 [e·CBSE-style·-] Which of the following is non-biodegradable? | A) vegetable peels B) plastic bag C) cotton cloth D) dry leaves | B | Which one do microbes not break down? | Plastic cannot be decomposed by microbes. | CBSE-style
@@ -842,3 +969,13 @@ Format: id [diff·source·conf] question | options | ans | hint | exp | ref. dif
 - S13-049 [m·CBSE-style·-] If the producers fix 20,000 J of energy, how many joules reach the secondary consumers (2 steps up)? | typed | 200 J | 10% twice. | 20000 × 0.1 × 0.1 = 200 J. | CBSE-style
 - S13-050 [h·CBSE-style·-] If the tertiary consumers in a food chain get 5 J, how many joules did the producers have originally? (3 steps) | typed | 5000 J | Reverse 10% thrice. | 5 × 10³ = 5000 J. | CBSE-style
 - S13-051 [e·CBSE-style·-] A food chain has 4 trophic levels. How many times is energy lost (transfers)? | typed | 3 | Between levels. | 3. | CBSE-style
+- S13-052 [m·CBSE-style·-] In the food chain grass → insect → frog → snake, if the DDT concentration in grass is 1 unit, the highest concentration is expected in the … | A) frog B) grass C) insect D) snake | D | Biomagnification. | Top. | CBSE-style
+- S13-053 [m·CBSE-style·-] If all the decomposers in an ecosystem were removed, the likely result would be … | A) accumulation of dead matter and loss of nutrient recycling B) no change C) more producers D) more oxygen | A | Role. | Nutrients locked. | CBSE-style
+- S13-054 [m·CBSE-style·-] A farmer burns paddy stubble in the field. The most serious environmental effect is … | A) ozone formation in the stratosphere B) greater rainfall C) air pollution with smoke and CO₂ D) higher soil fertility only | C | Pollution. | Smoke, CO₂. | CBSE-style
+- S13-055 [h·CBSE-style·-] A forest in which tigers have been removed will show … | A) fall in herbivores B) rise in producers C) no change D) a rise in herbivores and overgrazing | D | Balance. | Population changes. | CBSE-style
+- S13-056 [m·CBSE-style·-] The 10% law implies that a food chain cannot have many trophic levels because … | A) producers are few B) animals are scarce C) very little energy is left at higher levels D) decomposers consume it | C | Energy. | Lost as heat. | CBSE-style
+- S13-057 [e·CBSE-style·-] Which of the following contributes least to reduction of non-biodegradable waste? | A) Using cloth bags B) Burning plastics in the open C) Recycling D) Reusing containers | B | 3Rs. | Burning pollutes. | CBSE-style
+- S13-058 [e·CBSE-style·-] A pond ecosystem has algae, small fish, big fish and bacteria. The bacteria are … | A) decomposers B) secondary consumers C) primary consumers D) producers | A | Role. | Decomposers. | CBSE-style
+- S13-059 [m·CBSE-style·-] A: Top carnivores are fewer in number. R: Energy available at higher trophic levels is much less. | std-AR | A | Pyramid. | R explains A. | CBSE-style
+- S13-060 [e·CBSE-style·-] A: Using paper bags is better than plastic bags. R: Paper is biodegradable. | std-AR | A | Waste. | R explains A. | CBSE-style
+- S13-061 [m·CBSE-style·-] Name the term for the increase in concentration of toxic chemicals along a food chain. | typed | biomagnification | DDT. | Biomagnification. | CBSE-style
