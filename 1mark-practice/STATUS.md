@@ -1,13 +1,13 @@
 # STATUS
 Target: 1000 per subject. Counts per chapter (PYQ / other).
 
-## Mathematics (Standard): 324 / 1000 · PYQ 31 · other 293
+## Mathematics (Standard): 623 / 1000 · PYQ 31 · other 592
 | Ch | Name | PYQ | Other |
 |---|---|---|---|
-| 1 | Real Numbers | 5 | 12 |
-| 2 | Polynomials | 2 | 12 |
-| 3 | Pair of Linear Equations | 2 | 13 |
-| 4 | Quadratic Equations | 1 | 12 |
+| 1 | Real Numbers | 5 | 86 |
+| 2 | Polynomials | 2 | 92 |
+| 3 | Pair of Linear Equations | 2 | 81 |
+| 4 | Quadratic Equations | 1 | 89 |
 | 5 | Arithmetic Progressions | 1 | 30 |
 | 6 | Coordinate Geometry | 2 | 27 |
 | 7 | Triangles | 2 | 28 |
