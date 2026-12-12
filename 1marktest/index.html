@@ -81,14 +81,13 @@ const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()
 const nextTest=()=>DB.testNo+1;
 function status(q){const r=DB.q[q.id];if(!r)return"new";if(r.r)return"retired";return r.el<=nextTest()?"due":"waiting"}
 function counts(sub,chs){const c={new:0,due:0,waiting:0,retired:0};BANK.filter(q=>q.sub===sub&&(!chs||chs.has(q.ch))).forEach(q=>c[status(q)]++);return c}
-let cfg={sub:"M",chs:new Set(),n:10,hint:true,draft:null,limit:0};
+let cfg={sub:"M",chs:new Set(),want:10,hint:true,draft:null,limit:0};
 let tab="home";
 
 /* ---------- HOME ---------- */
 function home(){
   const sub=cfg.sub,present=[...new Set(BANK.filter(q=>q.sub===sub).map(q=>q.ch))].sort((a,b)=>a-b);
   const c=counts(sub,cfg.chs.size?cfg.chs:null),avail=c.new+c.due;
-  if(cfg.n>avail)cfg.n=Math.max(1,Math.min(cfg.n,avail||1));
   const bk=DB.lastBackup?new Date(DB.lastBackup).toLocaleDateString():"never";
   let h=`<h1>1-Mark Practice</h1><div class="mut">CBSE Class 10 · ${BANK.length} questions in bank</div>
   <div class="tabs"><button class="btn ${tab=="home"?"on":""}" onclick="tab='home';render()">Start test</button><button class="btn ${tab=="assess"?"on":""}" onclick="tab='assess';render()">Assessment</button><button class="btn ${tab=="backup"?"on":""}" onclick="tab='backup';render()">Backup</button></div>`;
@@ -99,8 +98,9 @@ function home(){
   h+=`<div class="card"><div class="mut">Subject</div><div class="seg"><button class="btn ${sub=="M"?"on":""}" onclick="setSub('M')">Maths</button><button class="btn ${sub=="S"?"on":""}" onclick="setSub('S')">Science</button></div>
   <div class="mut" style="margin-top:12px">Chapters (none selected = mixed, all chapters)</div><div class="row" style="margin-top:8px">`;
   present.forEach(ch=>{const cc=counts(sub,new Set([ch]));h+=`<button class="chip ${cfg.chs.has(ch)?"on":""}" onclick="togCh(${ch})">${ch}. ${CH[sub][ch]} <small>${cc.new+cc.due} left</small></button>`});
-  h+=`</div></div><div class="card"><div class="mut">Number of questions <span class="mut">(available now: ${avail})</span></div>
-  <div class="stepper" style="margin-top:6px"><button class="btn sm" onclick="setN(-5)">−5</button><button class="btn sm" onclick="setN(-1)">−</button><b>${cfg.n}</b><button class="btn sm" onclick="setN(1)">+</button><button class="btn sm" onclick="setN(5)">+5</button></div>
+  h+=`</div></div><div class="card"><div class="mut">Number of questions you want</div>
+  <div class="stepper" style="margin-top:6px"><button class="btn sm" onclick="setN(-5)">−5</button><button class="btn sm" onclick="setN(-1)">−</button><b>${cfg.want}</b><button class="btn sm" onclick="setN(1)">+</button><button class="btn sm" onclick="setN(5)">+5</button></div>
+  <div class="${avail<cfg.want?"banner":"mut"}" style="margin-top:8px">${avail<cfg.want?`Only <b>${avail}</b> question(s) can be asked in this selection right now, so the test will have ${avail}. The rest are retired, waiting out their gap, or not in the bank yet.`:`${avail} questions available in this selection.`}</div>
   <div class="mut" style="margin-top:14px">Hint</div><div class="seg"><button class="btn ${cfg.hint?"on":""}" onclick="cfg.hint=true;render()">Show hint button</button><button class="btn ${!cfg.hint?"on":""}" onclick="cfg.hint=false;render()">No hints</button></div>
   <div class="mut" style="margin-top:10px">Student code</div><input type="text" id="stu" value="${esc(DB.student)}" placeholder="e.g. first name" onchange="DB.student=this.value.trim();save()"></div>
   <div class="mut">Waiting out a gap: ${c.waiting} · Retired: ${c.retired}</div>
@@ -110,15 +110,15 @@ function home(){
 }
 function setSub(s){cfg.sub=s;cfg.chs=new Set();render()}
 function togCh(c){cfg.chs.has(c)?cfg.chs.delete(c):cfg.chs.add(c);render()}
-function setN(d){const c=counts(cfg.sub,cfg.chs.size?cfg.chs:null);cfg.n=Math.max(1,Math.min(c.new+c.due||1,cfg.n+d));render()}
+function setN(d){cfg.want=Math.max(1,Math.min(500,cfg.want+d));render()}
 function pick(){
   const pool=BANK.filter(q=>q.sub===cfg.sub&&(!cfg.chs.size||cfg.chs.has(q.ch)));
   const due=shuffle(pool.filter(q=>status(q)=="due")),nw=shuffle(pool.filter(q=>status(q)=="new"));
-  return due.concat(nw).slice(0,cfg.n);
+  return due.concat(nw).slice(0,cfg.want);
 }
 function prepare(){const d=shuffle(pick());if(!d.length)return;cfg.draft=d;cfg.base=Math.ceil(d.reduce((s,q)=>s+(q.est||60),0)/60);cfg.limit=cfg.base;render()}
 function confirmScreen(){
-  const d=cfg.draft,short=d.length<cfg.n?`<div class="banner">Only ${d.length} eligible questions were available.</div>`:"";
+  const d=cfg.draft,short=d.length<cfg.want?`<div class="banner">You asked for ${cfg.want}, but only ${d.length} eligible question(s) were available.</div>`:"";
   return `<div class="card"><h2 style="margin-top:0">Ready: ${d.length} questions</h2>${short}
   <div class="mut">Default time is calculated from question type and difficulty: <b>${cfg.base} min</b>. Change it if you like.</div>
   <div class="stepper" style="margin:12px 0"><button class="btn sm" onclick="setT(-5)">−5</button><button class="btn sm" onclick="setT(-1)">−</button><b>${cfg.limit}</b><span class="mut">min</span><button class="btn sm" onclick="setT(1)">+</button><button class="btn sm" onclick="setT(5)">+5</button></div>
