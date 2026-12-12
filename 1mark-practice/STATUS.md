@@ -19,7 +19,7 @@ Target: 1000 per subject. Counts per chapter (PYQ / other).
 | 13 | Statistics | 4 | 21 |
 | 14 | Probability | 2 | 23 |
 
-## Science: 163 / 1000 · PYQ 15 · other 148
+## Science: 253 / 1000 · PYQ 15 · other 238
 | Ch | Name | PYQ | Other |
 |---|---|---|---|
 | 1 | Chemical Reactions | 1 | 21 |
@@ -30,10 +30,10 @@ Target: 1000 per subject. Counts per chapter (PYQ / other).
 | 6 | Control and Coordination | 1 | 17 |
 | 7 | How Organisms Reproduce | 0 | 16 |
 | 8 | Heredity | 0 | 16 |
-| 9 | Light | 0 | 2 |
-| 10 | Human Eye | 0 | 1 |
-| 11 | Electricity | 1 | 2 |
-| 12 | Magnetic Effects | 1 | 1 |
-| 13 | Our Environment | 2 | 1 |
+| 9 | Light | 0 | 23 |
+| 10 | Human Eye | 0 | 17 |
+| 11 | Electricity | 1 | 26 |
+| 12 | Magnetic Effects | 1 | 16 |
+| 13 | Our Environment | 2 | 15 |
 
 Notes: PYQ wording comes from third-party copies of board papers (conf sec) or unconfirmed paper code (conf low); official CBSE PDFs were unreachable.
